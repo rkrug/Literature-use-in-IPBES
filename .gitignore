@@ -1,0 +1,10 @@
+.Rproj.user/
+.Rhistory
+.DS_Store
+_targets/
+# snapshot data: only snapshot.json (with checksums) is in git
+input/snapshot/*
+!input/snapshot/snapshot.json
+# outputs: only the published reports
+output/*
+!output/reports/

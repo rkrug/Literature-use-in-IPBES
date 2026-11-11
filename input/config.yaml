@@ -1,0 +1,41 @@
+# Settings of the analysis.
+#
+# The snapshot in input/snapshot/ is made by update_snapshot() (R/update_snapshot.R),
+# by hand, never by the pipeline. `snapshot` here only says where it comes from.
+
+snapshot:
+  # output/ of a working copy of IPBES.LiteratureReport, after its tar_make()
+  report_output: ~/GitHub/IPBES-Data/IPBES.LiteratureReport/output
+  # GitHub repository with the IPBES Linked Open Data (TTL files; Archive/ is skipped)
+  lod_repo: IPBES-Data/IPBES_LOD
+
+# Zotero groups (as in IPBES.LiteratureReport input/config.yaml).
+# in_total: counted in "All IPBES"; false for the ILK library, which collects
+# ILK references of several assessments.
+groups:
+  - {name: NFF,  id: 4937409, in_total: true}
+  - {name: PAND, id: 2499181, in_total: true}
+  - {name: AFA,  id: 2333070, in_total: true}
+  - {name: AMA,  id: 2333011, in_total: true}
+  - {name: APA,  id: 2333075, in_total: true}
+  - {name: ECA,  id: 2345951, in_total: true}
+  - {name: GA1,  id: 2333077, in_total: true}
+  - {name: IAS,  id: 2352922, in_total: true}
+  - {name: ILK,  id: 2344322, in_total: false}
+  - {name: LDR,  id: 2333076, in_total: true}
+  - {name: PPA,  id: 2333088, in_total: true}
+  - {name: SCM,  id: 2333079, in_total: true}
+  - {name: SUA,  id: 2344805, in_total: true}
+  - {name: VA,   id: 2345372, in_total: true}
+  - {name: IPCC, id: 2603670, in_total: true}
+  - {name: TCA,  id: 4589462, in_total: true}
+
+# Metrics, one function each in R/met_<name>.R; one target and one report
+# section each, in this order.
+metrics:
+  - met_bib_countries
+  - met_bib_journals
+  - met_bib_oa
+  - met_bib_theses
+  - met_bib_nodoi
+  - met_use_citations

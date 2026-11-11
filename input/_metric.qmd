@@ -1,0 +1,34 @@
+```{r}
+result <- metrics[[m]]
+doc <- strsplit(metric_doc(m), "\n")[[1]]
+tables <- Filter(is.data.frame, result)
+```
+
+## `r doc[1]`
+
+```{r}
+#| results: asis
+cat(doc[-1], sep = "\n")
+```
+
+*Code: `R/`r m`.R`, function `` `r m`() ``.*
+
+```{r}
+DT::datatable(
+  result$summary,
+  rownames = FALSE,
+  filter = "top",
+  options = list(pageLength = 20, scrollX = TRUE)
+) |>
+  DT::formatRound(names(Filter(is.double, result$summary)), 1)
+```
+
+```{r}
+#| fig-width: 8
+#| fig-height: 6
+plot_fun <- get0(paste0("plot_", m))
+if (!is.null(plot_fun)) print(plot_fun(result))
+```
+
+**Tables for review (CSV):**
+`r paste0("[", names(tables), " (", vapply(tables, nrow, 1L), " rows)](data/", m, "_", names(tables), ".csv)", collapse = " · ")`

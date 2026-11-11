@@ -1,0 +1,54 @@
+---
+title: "Literature use in IPBES assessments"
+subtitle: "Supplementary Material"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    embed-resources: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+snapshot <- targets::tar_read(snapshot)
+metrics <- targets::tar_read(metrics)
+for (f in list.files("R", "\\.R$", full.names = TRUE)) source(f)
+```
+
+## Data
+
+All metrics are calculated from one snapshot of the data, taken on
+`r snapshot$date`:
+
+- the Zotero libraries of the IPBES assessments and the works found in
+  OpenAlex for their DOIs (IPBES.LiteratureReport, commit
+  `r substr(snapshot$report_repository$commit, 1, 7)`, openalexPro
+  `r snapshot$openalexPro`);
+- the IPBES Linked Open Data (`r snapshot$lod$repository`, commit
+  `r substr(snapshot$lod$commit, 1, 7)`): `r paste(snapshot$lod$files, collapse = ", ")`.
+
+```{r}
+tibble::tibble(
+  group = names(snapshot$groups),
+  `Zotero downloaded` = vapply(snapshot$groups, `[[`, "", "zotero_downloaded"),
+  `Zotero items` = vapply(snapshot$groups, function(g) as.integer(g$items), 1L),
+  `OpenAlex works` = vapply(snapshot$groups, function(g) as.integer(g$works), 1L)
+) |>
+  knitr::kable()
+```
+
+"All IPBES" combines all groups except the ILK library. Each metric says
+whether a work cited in several assessments is counted once or per assessment.
+
+Each metric below gives its definition, the summary table, a figure, and the
+tables as CSV for review.
+
+```{r}
+#| results: asis
+for (m in names(metrics)) {
+  cat(knitr::knit_child("input/_metric.qmd", envir = environment(), quiet = TRUE))
+}
+```
