@@ -1,0 +1,278 @@
+"group","source","language","n","pc"
+"PPA","OpenAlex","en",1898,98.9572471324296
+"PPA","OpenAlex","es",7,0.364963503649635
+"PPA","OpenAlex","fr",3,0.156412930135558
+"PPA","OpenAlex","pt",3,0.156412930135558
+"PPA","OpenAlex","de",2,0.104275286757039
+"PPA","OpenAlex","he",1,0.0521376433785193
+"PPA","OpenAlex","hr",1,0.0521376433785193
+"PPA","OpenAlex","nl",1,0.0521376433785193
+"PPA","OpenAlex","no",1,0.0521376433785193
+"PPA","OpenAlex","sv",1,0.0521376433785193
+"PPA","Zotero","en",1349,99.4104642593957
+"PPA","Zotero","de",2,0.147383935151069
+"PPA","Zotero","pt",2,0.147383935151069
+"PPA","Zotero","fr",1,0.0736919675755343
+"PPA","Zotero","ja",1,0.0736919675755343
+"PPA","Zotero","ru",1,0.0736919675755343
+"PPA","Zotero","zh",1,0.0736919675755343
+"SCM","OpenAlex","en",818,99.0314769975787
+"SCM","OpenAlex","es",3,0.36319612590799
+"SCM","OpenAlex","fr",2,0.242130750605327
+"SCM","OpenAlex","pt",2,0.242130750605327
+"SCM","OpenAlex","hu",1,0.121065375302663
+"SCM","Zotero","en",241,99.5867768595041
+"SCM","Zotero","es",1,0.413223140495868
+"AFA","OpenAlex","en",954,98.2492276004119
+"AFA","OpenAlex","fr",10,1.02986611740474
+"AFA","OpenAlex","es",3,0.308959835221421
+"AFA","OpenAlex","pt",2,0.205973223480947
+"AFA","OpenAlex","nl",1,0.102986611740474
+"AFA","OpenAlex","sk",1,0.102986611740474
+"AFA","Zotero","en",880,99.4350282485876
+"AFA","Zotero","fr",3,0.338983050847458
+"AFA","Zotero","other",1,0.112994350282486
+"AFA","Zotero","zh",1,0.112994350282486
+"AMA","OpenAlex","en",2459,98.1245011971269
+"AMA","OpenAlex","es",28,1.11731843575419
+"AMA","OpenAlex","pt",15,0.598563447725459
+"AMA","OpenAlex","fr",2,0.0798084596967279
+"AMA","OpenAlex","hr",1,0.0399042298483639
+"AMA","OpenAlex","lv",1,0.0399042298483639
+"AMA","Zotero","en",621,99.8392282958199
+"AMA","Zotero","fr",1,0.160771704180064
+"APA","OpenAlex","en",1633,99.2705167173252
+"APA","OpenAlex","de",2,0.121580547112462
+"APA","OpenAlex","es",2,0.121580547112462
+"APA","OpenAlex","fr",2,0.121580547112462
+"APA","OpenAlex","hr",1,0.060790273556231
+"APA","OpenAlex","it",1,0.060790273556231
+"APA","OpenAlex","nl",1,0.060790273556231
+"APA","OpenAlex","pl",1,0.060790273556231
+"APA","OpenAlex","pt",1,0.060790273556231
+"APA","OpenAlex","sv",1,0.060790273556231
+"APA","Zotero","en",368,100
+"ECA","OpenAlex","en",2802,99.3969492727918
+"ECA","OpenAlex","de",4,0.141894288754878
+"ECA","OpenAlex","pt",3,0.106420716566158
+"ECA","OpenAlex","ca",2,0.0709471443774388
+"ECA","OpenAlex","es",2,0.0709471443774388
+"ECA","OpenAlex","fr",2,0.0709471443774388
+"ECA","OpenAlex","ru",2,0.0709471443774388
+"ECA","OpenAlex","sv",2,0.0709471443774388
+"ECA","Zotero","en",145,98.6394557823129
+"ECA","Zotero","in",1,0.680272108843537
+"ECA","Zotero","ru",1,0.680272108843537
+"LDR","OpenAlex","en",3123,99.0799492385787
+"LDR","OpenAlex","fr",16,0.50761421319797
+"LDR","OpenAlex","pt",6,0.190355329949239
+"LDR","OpenAlex","es",4,0.126903553299492
+"LDR","OpenAlex","de",1,0.0317258883248731
+"LDR","OpenAlex","it",1,0.0317258883248731
+"LDR","OpenAlex","pl",1,0.0317258883248731
+"LDR","Zotero","en",175,96.1538461538462
+"LDR","Zotero","fr",7,3.84615384615385
+"GA1","OpenAlex","en",5841,99.5398773006135
+"GA1","OpenAlex","fr",8,0.136332651670075
+"GA1","OpenAlex","es",6,0.102249488752556
+"GA1","OpenAlex","pl",4,0.0681663258350375
+"GA1","OpenAlex","de",3,0.0511247443762781
+"GA1","OpenAlex","ru",3,0.0511247443762781
+"GA1","OpenAlex","ca",1,0.0170415814587594
+"GA1","OpenAlex","et",1,0.0170415814587594
+"GA1","OpenAlex","pt",1,0.0170415814587594
+"GA1","Zotero","en",3322,98.5756676557863
+"GA1","Zotero","fr",19,0.56379821958457
+"GA1","Zotero","es",8,0.237388724035608
+"GA1","Zotero","it",5,0.148367952522255
+"GA1","Zotero","pt",5,0.148367952522255
+"GA1","Zotero","de",3,0.0890207715133531
+"GA1","Zotero","nl",3,0.0890207715133531
+"GA1","Zotero","et",2,0.0593471810089021
+"GA1","Zotero","fy",1,0.029673590504451
+"GA1","Zotero","in",1,0.029673590504451
+"GA1","Zotero","no",1,0.029673590504451
+"PAND","OpenAlex","en",520,99.047619047619
+"PAND","OpenAlex","fr",3,0.571428571428571
+"PAND","OpenAlex","es",2,0.380952380952381
+"PAND","Zotero","en",177,99.438202247191
+"PAND","Zotero","other",1,0.561797752808989
+"IPCC","OpenAlex","en",1107,99.7297297297297
+"IPCC","OpenAlex","pt",3,0.27027027027027
+"IPCC","Zotero","en",789,99.3702770780856
+"IPCC","Zotero","pt",3,0.377833753148615
+"IPCC","Zotero","es",1,0.125944584382872
+"IPCC","Zotero","other",1,0.125944584382872
+"SUA","OpenAlex","en",2966,98.8666666666667
+"SUA","OpenAlex","fr",13,0.433333333333333
+"SUA","OpenAlex","es",12,0.4
+"SUA","OpenAlex","pt",5,0.166666666666667
+"SUA","OpenAlex","de",2,0.0666666666666667
+"SUA","OpenAlex","fi",1,0.0333333333333333
+"SUA","OpenAlex","sv",1,0.0333333333333333
+"SUA","Zotero","en",3468,93.8057884771436
+"SUA","Zotero","fr",95,2.56965106843387
+"SUA","Zotero","pt",45,1.2172031376792
+"SUA","Zotero","es",42,1.13605626183392
+"SUA","Zotero","it",20,0.540979172301866
+"SUA","Zotero","de",5,0.135244793075467
+"SUA","Zotero","nl",5,0.135244793075467
+"SUA","Zotero","other",5,0.135244793075467
+"SUA","Zotero","et",3,0.08114687584528
+"SUA","Zotero","cs",2,0.0540979172301866
+"SUA","Zotero","pl",2,0.0540979172301866
+"SUA","Zotero","sv",2,0.0540979172301866
+"SUA","Zotero","in",1,0.0270489586150933
+"SUA","Zotero","no",1,0.0270489586150933
+"SUA","Zotero","tr",1,0.0270489586150933
+"VA","OpenAlex","en",1983,98.6076578816509
+"VA","OpenAlex","es",17,0.845350571854799
+"VA","OpenAlex","fr",4,0.198906016907011
+"VA","OpenAlex","pt",3,0.149179512680259
+"VA","OpenAlex","de",2,0.0994530084535057
+"VA","OpenAlex","nl",1,0.0497265042267529
+"VA","OpenAlex","tl",1,0.0497265042267529
+"VA","Zotero","en",2554,97.4437237695536
+"VA","Zotero","es",46,1.75505532239603
+"VA","Zotero","pt",6,0.228920259442961
+"VA","Zotero","fr",3,0.11446012972148
+"VA","Zotero","other",3,0.11446012972148
+"VA","Zotero","de",2,0.0763067531476536
+"VA","Zotero","ja",2,0.0763067531476536
+"VA","Zotero","pl",2,0.0763067531476536
+"VA","Zotero","ge",1,0.0381533765738268
+"VA","Zotero","nl",1,0.0381533765738268
+"VA","Zotero","no",1,0.0381533765738268
+"IAS","OpenAlex","en",4031,99.2124046271228
+"IAS","OpenAlex","es",15,0.36918533103618
+"IAS","OpenAlex","fr",7,0.172286487816884
+"IAS","OpenAlex","pt",6,0.147674132414472
+"IAS","OpenAlex","de",2,0.049224710804824
+"IAS","OpenAlex","ca",1,0.024612355402412
+"IAS","OpenAlex","id",1,0.024612355402412
+"IAS","Zotero","en",3223,99.0168970814132
+"IAS","Zotero","es",15,0.460829493087558
+"IAS","Zotero","pt",5,0.153609831029186
+"IAS","Zotero","fr",4,0.122887864823349
+"IAS","Zotero","de",2,0.0614439324116743
+"IAS","Zotero","other",2,0.0614439324116743
+"IAS","Zotero","zh",2,0.0614439324116743
+"IAS","Zotero","id",1,0.0307219662058372
+"IAS","Zotero","ru",1,0.0307219662058372
+"NFF","OpenAlex","en",150,100
+"NFF","Zotero","en",173,99.4252873563218
+"NFF","Zotero","ja",1,0.574712643678161
+"NXS","OpenAlex","en",5159,99.2115384615385
+"NXS","OpenAlex","es",21,0.403846153846154
+"NXS","OpenAlex","fr",8,0.153846153846154
+"NXS","OpenAlex","pt",6,0.115384615384615
+"NXS","OpenAlex","de",2,0.0384615384615385
+"NXS","OpenAlex","et",1,0.0192307692307692
+"NXS","OpenAlex","hu",1,0.0192307692307692
+"NXS","OpenAlex","it",1,0.0192307692307692
+"NXS","OpenAlex","sl",1,0.0192307692307692
+"NXS","Zotero","en",5707,99.5986038394415
+"NXS","Zotero","es",13,0.226876090750436
+"NXS","Zotero","ja",4,0.0698080279232112
+"NXS","Zotero","other",2,0.0349040139616056
+"NXS","Zotero","pt",2,0.0349040139616056
+"NXS","Zotero","de",1,0.0174520069808028
+"NXS","Zotero","zh",1,0.0174520069808028
+"TCA","OpenAlex","en",1802,99.448123620309
+"TCA","OpenAlex","fr",4,0.22075055187638
+"TCA","OpenAlex","es",3,0.165562913907285
+"TCA","OpenAlex","pt",2,0.11037527593819
+"TCA","OpenAlex","no",1,0.0551876379690949
+"TCA","Zotero","en",1652,95.2161383285303
+"TCA","Zotero","es",49,2.82420749279539
+"TCA","Zotero","fr",13,0.749279538904899
+"TCA","Zotero","pt",4,0.230547550432277
+"TCA","Zotero","ja",3,0.172910662824208
+"TCA","Zotero","nl",3,0.172910662824208
+"TCA","Zotero","de",2,0.115273775216138
+"TCA","Zotero","zh",2,0.115273775216138
+"TCA","Zotero","ca",1,0.0576368876080692
+"TCA","Zotero","da",1,0.0576368876080692
+"TCA","Zotero","it",1,0.0576368876080692
+"TCA","Zotero","nb",1,0.0576368876080692
+"TCA","Zotero","no",1,0.0576368876080692
+"TCA","Zotero","other",1,0.0576368876080692
+"TCA","Zotero","sv",1,0.0576368876080692
+"BBA","OpenAlex","en",1046,99.6190476190476
+"BBA","OpenAlex","fr",3,0.285714285714286
+"BBA","OpenAlex","pt",1,0.0952380952380952
+"BBA","Zotero","en",1179,97.7611940298507
+"BBA","Zotero","other",24,1.99004975124378
+"BBA","Zotero","fr",2,0.165837479270315
+"BBA","Zotero","pt",1,0.0829187396351575
+"ILK","OpenAlex","en",6803,97.9130685089234
+"ILK","OpenAlex","es",62,0.892343120322395
+"ILK","OpenAlex","fr",47,0.676453655728267
+"ILK","OpenAlex","pt",22,0.316637881404721
+"ILK","OpenAlex","de",3,0.0431778929188256
+"ILK","OpenAlex","fa",2,0.0287852619458837
+"ILK","OpenAlex","pl",2,0.0287852619458837
+"ILK","OpenAlex","azb",1,0.0143926309729419
+"ILK","OpenAlex","jbo",1,0.0143926309729419
+"ILK","OpenAlex","no",1,0.0143926309729419
+"ILK","OpenAlex","ru",1,0.0143926309729419
+"ILK","OpenAlex","sk",1,0.0143926309729419
+"ILK","OpenAlex","tl",1,0.0143926309729419
+"ILK","OpenAlex","tr",1,0.0143926309729419
+"ILK","Zotero","en",4932,96.0280373831776
+"ILK","Zotero","es",101,1.96651090342679
+"ILK","Zotero","fr",43,0.837227414330218
+"ILK","Zotero","pt",28,0.545171339563863
+"ILK","Zotero","other",22,0.428348909657321
+"ILK","Zotero","zh",4,0.0778816199376947
+"ILK","Zotero","nl",2,0.0389408099688473
+"ILK","Zotero","ar",1,0.0194704049844237
+"ILK","Zotero","de",1,0.0194704049844237
+"ILK","Zotero","no",1,0.0194704049844237
+"ILK","Zotero","sl",1,0.0194704049844237
+"All Assessments","OpenAlex","en",31427,99.0762925598991
+"All Assessments","OpenAlex","es",107,0.337326607818411
+"All Assessments","OpenAlex","fr",82,0.258511979823455
+"All Assessments","OpenAlex","pt",46,0.145018915510719
+"All Assessments","OpenAlex","de",18,0.0567465321563682
+"All Assessments","OpenAlex","pl",6,0.0189155107187894
+"All Assessments","OpenAlex","ru",5,0.0157629255989912
+"All Assessments","OpenAlex","sv",5,0.0157629255989912
+"All Assessments","OpenAlex","nl",4,0.0126103404791929
+"All Assessments","OpenAlex","ca",3,0.0094577553593947
+"All Assessments","OpenAlex","hr",3,0.0094577553593947
+"All Assessments","OpenAlex","hu",2,0.00630517023959647
+"All Assessments","OpenAlex","it",2,0.00630517023959647
+"All Assessments","OpenAlex","no",2,0.00630517023959647
+"All Assessments","OpenAlex","et",1,0.00315258511979823
+"All Assessments","OpenAlex","fi",1,0.00315258511979823
+"All Assessments","OpenAlex","he",1,0.00315258511979823
+"All Assessments","OpenAlex","id",1,0.00315258511979823
+"All Assessments","OpenAlex","lv",1,0.00315258511979823
+"All Assessments","OpenAlex","sk",1,0.00315258511979823
+"All Assessments","OpenAlex","sl",1,0.00315258511979823
+"All Assessments","OpenAlex","tl",1,0.00315258511979823
+"All Assessments","Zotero","en",21791,97.6868247635271
+"All Assessments","Zotero","es",168,0.753126821177209
+"All Assessments","Zotero","fr",140,0.627605684314341
+"All Assessments","Zotero","pt",69,0.309319944412068
+"All Assessments","Zotero","other",38,0.170350114313892
+"All Assessments","Zotero","it",24,0.107589545882458
+"All Assessments","Zotero","de",17,0.0762092616667414
+"All Assessments","Zotero","nl",12,0.0537947729412292
+"All Assessments","Zotero","ja",11,0.0493118751961268
+"All Assessments","Zotero","zh",7,0.031380284215717
+"All Assessments","Zotero","et",5,0.0224144887255122
+"All Assessments","Zotero","no",4,0.0179315909804097
+"All Assessments","Zotero","pl",4,0.0179315909804097
+"All Assessments","Zotero","in",3,0.0134486932353073
+"All Assessments","Zotero","ru",3,0.0134486932353073
+"All Assessments","Zotero","sv",3,0.0134486932353073
+"All Assessments","Zotero","ca",1,0.00448289774510243
+"All Assessments","Zotero","cs",1,0.00448289774510243
+"All Assessments","Zotero","da",1,0.00448289774510243
+"All Assessments","Zotero","fy",1,0.00448289774510243
+"All Assessments","Zotero","ge",1,0.00448289774510243
+"All Assessments","Zotero","id",1,0.00448289774510243
+"All Assessments","Zotero","nb",1,0.00448289774510243
+"All Assessments","Zotero","tr",1,0.00448289774510243

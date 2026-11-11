@@ -8,7 +8,7 @@
 #' Only assessments with LOD, and only references the LOD links to a Zotero
 #' item. Per group: number of references, mean, median and maximum number of
 #' subchapters, and how many references are cited in 1, 2, 3, 4 and 5 or more
-#' subchapters. "All IPBES" adds up the groups (a reference cited in two
+#' subchapters. "All Assessments" adds up the groups (a reference cited in two
 #' assessments counts in each).
 #'
 #' @param data The data of the pipeline (`groups`, `zotero`, `lod`).
@@ -59,13 +59,31 @@ met_use_citations <- function(
 }
 
 #' Figure: number of subchapters citing a reference, per group
+#'
+#' @param sort Order of the groups: as selected, or by the share of
+#'   references cited in several subchapters (the coloured part of the bar),
+#'   or by the mean number of subchapters, largest at the top.
 plot_met_use_citations <- function(
-  result
+  result,
+  sort = c("None" = "none", "Cited in several subchapters" = "several", "Mean subchapters" = "mean")
 ) {
-  d <- dplyr::mutate(result$items, cited = pmin(subchapters, 5))
-  ggplot2::ggplot(d, ggplot2::aes(factor(group, levels = rev(levels(group))), fill = factor(cited))) +
-    ggplot2::geom_bar(position = "fill") +
+  sort <- match.arg(sort)
+  d <- result$items |>
+    dplyr::mutate(cited = pmin(subchapters, 5))
+  value <- switch(sort, none = NULL, several = d$subchapters > 1, mean = d$subchapters)
+  d$bar <- droplevels(bar_groups(d$group, value, mean))
+  # shares per bar (for the mouse over), several subchapters at the left
+  s <- d |>
+    dplyr::mutate(cited = factor(cited, levels = 1:5, labels = c(1:4, "5+"))) |>
+    dplyr::count(bar, group, cited) |>
+    dplyr::mutate(pc = 100 * n / sum(n), .by = bar)
+  ggplot2::ggplot(s, ggplot2::aes(bar, pc, fill = cited, text = paste0(
+    group, "<br>cited in ", cited, " subchapter", ifelse(cited == "1", "", "s"), ": ",
+    round(pc, 1), " % (", n, ")"
+  ))) +
+    ggplot2::geom_col() +
+    highlight_all(s$bar) +
     ggplot2::coord_flip() +
-    ggplot2::scale_fill_brewer(palette = "Blues", labels = c(1:4, "5+")) +
-    ggplot2::labs(x = NULL, y = "Share of references", fill = "Subchapters")
+    ggplot2::scale_fill_brewer(palette = "Blues") +
+    ggplot2::labs(x = NULL, y = "% of references", fill = "Subchapters")
 }

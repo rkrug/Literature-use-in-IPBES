@@ -2,7 +2,7 @@
 
 Analysis of the literature cited in the IPBES assessments, for a paper. A
 `targets` pipeline calculates one metric per assessment (Zotero group), plus
-"All IPBES", and renders the Supplementary Material to `output/reports/`.
+"All Assessments", and renders the Supplementary Material to `output/reports/`.
 
 ## Run
 
@@ -14,6 +14,14 @@ targets::tar_visnetwork()
 
 The report is `output/reports/index.html`. The tables behind each metric are
 in `output/reports/data/` as CSV.
+
+The same results as a Shiny app, with one tab per metric and a choice of one
+assessment, or two side by side, each from Zotero or OpenAlex where the metric
+has both (after `tar_make()`):
+
+```r
+shiny::runApp()
+```
 
 ## Data
 
@@ -31,6 +39,19 @@ The snapshot is only changed by calling `update_snapshot()` (in
 for (f in list.files("R", "[.]R$", full.names = TRUE)) source(f)
 update_snapshot()      # then targets::tar_make()
 ```
+
+By default the Zotero and OpenAlex data are copied from a local working copy
+of IPBES.LiteratureReport (run its `tar_make()` first). With
+`source = "github"` they are downloaded from the release asset
+`snapshot_data.zip` of IPBES.LiteratureReport instead. `rev` fixes the
+revision (release, tag, branch or commit) of each repository:
+
+```r
+update_snapshot(source = "github", rev = c(report = "v0.6.0", lod = "v1.0"))
+```
+
+Without `rev`, the latest release of IPBES.LiteratureReport and the current
+commit of the LOD are used.
 
 The data files are not in git (about 330 MB). `input/snapshot/snapshot.json`
 is: it records the sources, commits, versions, counts and an MD5 checksum per

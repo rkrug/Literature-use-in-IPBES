@@ -13,7 +13,7 @@
 #'   in two countries gives two pairs).
 #'
 #' Countries are ISO 3166-1 alpha-2 codes, as given by OpenAlex. Works without
-#' any country (no affiliation known) are counted separately. In "All IPBES" a
+#' any country (no affiliation known) are counted separately. In "All Assessments" a
 #' work cited in several assessments counts once.
 #'
 #' @param data The data of the pipeline (`groups`, `works`).
@@ -67,15 +67,19 @@ met_bib_countries <- function(
   list(summary = summary, items = items, no_country = no_country)
 }
 
-#' Figure: the 20 most frequent countries in all IPBES assessments
+#' Figure: the 20 most frequent countries, one panel per group
+#'
+#' @param order Countries per panel or the same in all, see `top_bars()`.
 plot_met_bib_countries <- function(
-  result
+  result,
+  order = bar_orders
 ) {
+  order <- match.arg(order)
   d <- result$summary |>
-    dplyr::filter(group == "All IPBES") |>
-    dplyr::slice_max(works, n = 20)
-  ggplot2::ggplot(d, ggplot2::aes(stats::reorder(country, pc_works), pc_works)) +
+    top_bars("country", "pc_works", order = order)
+  ggplot2::ggplot(d, ggplot2::aes(pc_works, y, text = paste0(group, "<br>", country, ": ", round(pc_works, 1), " % (", works, " works)"))) +
     ggplot2::geom_col() +
-    ggplot2::coord_flip() +
-    ggplot2::labs(x = NULL, y = "% of works with an author in the country (All IPBES)")
+    ggplot2::scale_y_discrete(labels = strip_within) +
+    ggplot2::facet_wrap(~group, scales = if (attr(d, "free")) "free_y" else "fixed") +
+    ggplot2::labs(y = NULL, x = "% of works with an author in the country")
 }
