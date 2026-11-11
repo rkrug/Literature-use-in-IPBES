@@ -1,5 +1,30 @@
 # Changelog
 
+## Unreleased
+
+- Overlap of references: choice of Euler diagram or UpSet chart (Euler only for 2 to 5 groups), and order of the groups by size (references only in that group).
+
+- New metric overlap of references (by DOI) between the selected assessments, All Assessments included: area-proportional Euler diagram (eulerr) for two to five, UpSet chart for more; table of the pairwise overlap.
+
+- The assessments are defined by the snapshot: `update_snapshot()` adds new ones to the configuration and removes those no longer in the data (`snapshot$exclude` for test libraries); `year` (approval) and `title` per group; groups sorted by year everywhere; titles shown on mouse over in the app.
+
+- App: interactive figures (plotly) with values on mouse over; SDG selector (check boxes left of the figure): unselected SDGs are shown together as "other SDGs", sorting by the selected SDGs.
+
+- New metric Sustainable Development Goals (OpenAlex): share of each SDG per assessment, counting only the first (highest score) or all SDGs of a work; sortable by the share with an SDG or of SDG 14 and 15.
+
+- "All IPBES" is renamed "All Assessments". In the charts with one bar per assessment, its bar is framed.
+
+- App: open access, items without DOI and citations in the assessment take any number of assessments (check boxes); selected assessments without data (e.g. without LOD) are named under the figure. Their figures can be sorted (option `sort` of the plot functions: none, or by the length of a coloured part of the bars).
+- Info tab in the app and Data section of the report: per assessment the Zotero references, references in the LOD and found in OpenAlex, references with DOI, with an explanation of the three sources (`data_overview()`, target `overview`).
+- `update_snapshot()` reports its progress.
+- Zotero and OpenAlex as sources: journals and theses are now calculated from both; new metrics from both: publication years, document types, authors per reference, language; new metric citation counts (references per assessment from both, citations received from OpenAlex). In the app, each of the two sides has its own source (Zotero or OpenAlex).
+- Zotero child items (annotations, notes, attachments) are no longer counted as references (1193 annotations, mostly TCA).
+- In "All Assessments", Zotero items with the same DOI count once in the new and changed metrics.
+- The report shows All Assessments in the figures (one panel per source), and long summary tables only for All Assessments (all in the CSV).
+- Posit Connect Cloud: deployment configuration in `.posit/` (uploads `R/` and the results from the targets store).
+- Shiny app (`app.R`): one tab per metric with figure, tables and definition; one assessment, or two side by side (the same one twice is shown twice). The plot functions take `groups`; author countries and journals also `order`: each panel its own top 20, or the same 20 in both, sorted combined, as left or as right.
+- `update_snapshot()`: `source = "github"` downloads the data of IPBES.LiteratureReport from its release asset `snapshot_data.zip`; `rev` fixes the release, tag, branch or commit of IPBES.LiteratureReport and of the IPBES LOD. The new snapshot replaces the old one only when complete.
+
 ## 0.1.0
 
 - Project set up: snapshot of Zotero, OpenAlex and IPBES LOD data (`update_snapshot()`), targets pipeline, Supplementary Material with one section per metric.

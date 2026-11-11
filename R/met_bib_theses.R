@@ -1,7 +1,10 @@
 #' Theses
 #'
-#' Theses cited (Zotero item type `thesis`), their level, and whether they
-#' were written by an author of the assessment.
+#' Theses cited, their level, and whether they were written by an author of
+#' the assessment, from both sources:
+#' - Zotero: items of type `thesis`;
+#' - OpenAlex: works of type `dissertation` (OpenAlex has few theses: most
+#'   have no DOI).
 #'
 #' - `level`: from the Zotero field "Type", checked in this order: `MSc` if it
 #'   mentions master, MSc, MA, MPhil, magister, diploma, mestrado, maestría or
@@ -9,28 +12,32 @@
 #'   doctorado, Dr. or dissertation (so "Master dissertation" and "Dissertação
 #'   de Mestrado" are MSc, "Dissertation" alone is PhD); `BSc` if it mentions
 #'   bachelor, BSc, honours or licenciatura; otherwise `unknown` (field empty or
-#'   not recognised; listed in `items` for review).
-#' - `assessment_author`: the thesis author has the same last name and first
-#'   initial (ignoring case, accents and punctuation) as an author of the
-#'   assessment in the IPBES Linked Open Data (any role, any chapter). `NA` for
-#'   groups without LOD. Name matches can be wrong for common names; the
-#'   matched person is listed in `matched` for review.
+#'   not recognised; listed in `items` for review). OpenAlex has no level: all
+#'   `unknown`.
+#' - `assessment_author`: the thesis author (Zotero: first author; OpenAlex:
+#'   first authorship) has the same last name and first initial (ignoring case,
+#'   accents and punctuation) as an author of the assessment in the IPBES Linked
+#'   Open Data (any role, any chapter). `NA` for groups without LOD. Name
+#'   matches can be wrong for common names; the matched person is listed in
+#'   `matched` for review.
 #'
-#' Per group: number of items, theses, their share, and theses per level and by
-#' assessment authors. "All IPBES" adds up the groups (items cannot be matched
-#' across groups without DOI).
+#' Per group and source: number of references (Zotero items, OpenAlex works),
+#' theses, their share, and theses per level and by assessment authors. In "All
+#' Assessments" a reference cited in several assessments counts once (Zotero: items
+#' with the same DOI).
 #'
-#' @param data The data of the pipeline (`groups`, `zotero`, `lod`).
+#' @param data The data of the pipeline (`groups`, `zotero`, `works`, `lod`).
 #'
 #' @return A list with
-#' - `summary`: `group`, `items`, `theses`, `pc`, `PhD`, `MSc`, `BSc`,
-#'   `unknown`, `by_assessment_author`
-#' - `items`: one row per thesis (`group`, `key`, `year`, `author`, `title`,
-#'   `type_field`, `level`, `assessment_author`, `matched`)
+#' - `summary`: `group`, `source`, `items`, `theses`, `pc`, `PhD`, `MSc`,
+#'   `BSc`, `unknown`, `by_assessment_author`
+#' - `items`: one row per thesis (`group`, `source`, `id`, `year`, `author`,
+#'   `title`, `type_field`, `level`, `assessment_author`, `matched`)
 met_bib_theses <- function(
   data
 ) {
   z <- data$zotero
+  w <- data$works
   level <- function(type) {
     t <- tolower(iconv(type, to = "ASCII//TRANSLIT"))
     dplyr::case_when(
@@ -41,19 +48,41 @@ met_bib_theses <- function(
     )
   }
   norm <- function(x) gsub("[^a-z]", "", tolower(iconv(x, to = "ASCII//TRANSLIT")))
+  name_key <- function(last, first) ifelse(is.na(last), NA, paste(norm(last), substr(norm(first), 1, 1)))
 
-  # thesis author: first author in Zotero's "Last, First; ..." format
-  first_author <- sub(";.*$", "", z$Author)
-  theses <- tibble::tibble(
-    group = z$group,
-    key = z$Key,
-    year = suppressWarnings(as.integer(z$Publication.Year)),
-    author = first_author,
-    title = z$Title,
-    type_field = z$Type,
-    level = level(z$Type),
-    name = paste(norm(sub(",.*$", "", first_author)), substr(norm(sub("^[^,]*,?", "", first_author)), 1, 1))
-  )[z$Item.Type == "thesis", ]
+  # Zotero: first author in the format "Last, First; ..."
+  zt <- z[z$Item.Type == "thesis", ]
+  z_author <- sub(";.*$", "", zt$Author)
+  # OpenAlex: first authorship, "First Last"
+  wt <- w[w$type %in% "dissertation", ]
+  w_author <- vapply(
+    wt$authorships,
+    function(a) if (is.null(a) || nrow(a) == 0) NA_character_ else a$author$display_name[1],
+    ""
+  )
+  theses <- dplyr::bind_rows(
+    Zotero = tibble::tibble(
+      group = zt$group,
+      id = zt$item_id,
+      year = suppressWarnings(as.integer(zt$Publication.Year)),
+      author = z_author,
+      title = zt$Title,
+      type_field = zt$Type,
+      level = level(zt$Type),
+      name = name_key(sub(",.*$", "", z_author), sub("^[^,]*,?", "", z_author))
+    ),
+    OpenAlex = tibble::tibble(
+      group = wt$group,
+      id = wt$id,
+      year = wt$year,
+      author = w_author,
+      title = wt$title,
+      type_field = NA_character_,
+      level = "unknown",
+      name = name_key(sub("^.* ", "", w_author), w_author)
+    ),
+    .id = "source"
+  )
 
   # assessment authors from the LOD, per group
   a <- data$lod$authors |>
@@ -70,14 +99,17 @@ met_bib_theses <- function(
       dplyr::summarise(a, matched = paste(unique(matched), collapse = "; "), .by = c(group, name)),
       by = c("group", "name")
     ) |>
-    dplyr::mutate(
-      assessment_author = dplyr::if_else(group %in% with_lod, !is.na(matched), NA)
-    ) |>
+    dplyr::mutate(assessment_author = dplyr::if_else(group %in% with_lod, !is.na(matched), NA)) |>
     dplyr::select(-name) |>
-    with_all(data$groups)
+    with_all(data$groups, id = c("source", "id")) |>
+    dplyr::relocate(group, source)
 
-  totals <- with_all(dplyr::select(z, group), data$groups) |>
-    dplyr::count(group, name = "items")
+  totals <- both_sources(
+    tibble::tibble(group = z$group, id = z$item_id),
+    tibble::tibble(group = w$group, id = w$id),
+    data$groups
+  ) |>
+    dplyr::count(group, source, name = "items")
 
   summary <- items |>
     dplyr::summarise(
@@ -87,28 +119,30 @@ met_bib_theses <- function(
       BSc = sum(level == "BSc"),
       unknown = sum(level == "unknown"),
       by_assessment_author = sum(assessment_author, na.rm = TRUE),
-      .by = group
+      .by = c(group, source)
     ) |>
-    dplyr::right_join(totals, by = "group") |>
+    dplyr::right_join(totals, by = c("group", "source")) |>
     dplyr::mutate(
       dplyr::across(theses:by_assessment_author, ~ dplyr::coalesce(.x, 0L)),
       pc = 100 * theses / items
     ) |>
-    dplyr::relocate(group, items, theses, pc) |>
-    dplyr::arrange(group)
+    dplyr::relocate(group, source, items, theses, pc) |>
+    dplyr::arrange(group, source)
 
   list(summary = summary, items = items)
 }
 
-#' Figure: theses per decade of publication and level, all IPBES
+#' Figure: theses per decade of publication and level, one panel per group
+#'
 plot_met_bib_theses <- function(
   result
 ) {
   d <- result$items |>
-    dplyr::filter(group == "All IPBES", !is.na(year)) |>
+    dplyr::filter(!is.na(year)) |>
     dplyr::mutate(decade = 10 * (year %/% 10))
   ggplot2::ggplot(d, ggplot2::aes(decade, fill = level)) +
     ggplot2::geom_bar() +
     ggplot2::scale_fill_brewer(palette = "Set2") +
-    ggplot2::labs(x = "Decade of publication", y = "Theses cited (All IPBES)", fill = "Level")
+    ggplot2::facet_wrap(~group, scales = "free_y") +
+    ggplot2::labs(x = "Decade of publication", y = "Theses cited", fill = "Level")
 }

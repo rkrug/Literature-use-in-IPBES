@@ -6,36 +6,54 @@
 snapshot:
   # output/ of a working copy of IPBES.LiteratureReport, after its tar_make()
   report_output: ~/GitHub/IPBES-Data/IPBES.LiteratureReport/output
+  # or (update_snapshot(source = "github")) the release asset snapshot_data.zip of
+  report_repo: IPBES-Data/IPBES.LiteratureReport
   # GitHub repository with the IPBES Linked Open Data (TTL files; Archive/ is skipped)
   lod_repo: IPBES-Data/IPBES_LOD
+  # Zotero groups in the data that are not assessments (e.g. test libraries)
+  exclude: [Safe_Edit_Test]
 
-# Zotero groups (as in IPBES.LiteratureReport input/config.yaml).
-# in_total: counted in "All IPBES"; false for the ILK library, which collects
-# ILK references of several assessments.
+# Zotero groups: the assessments in the snapshot. update_snapshot() adds new ones
+# (in_total: true, year: null) and removes those no longer in the data.
+# year: approved by the IPBES plenary (workshop reports: published); the groups
+# are sorted by year, then name, in all tables and figures (no year: last).
+# title: full name, shown on mouse over in the app.
+# in_total: counted in "All Assessments"; false for the ILK library, which collects
+# ILK references of several assessments, and for the workshop reports (PAND, IPCC).
+# update_snapshot() never changes year, in_total or title of an existing group.
 groups:
-  - {name: NFF,  id: 4937409, in_total: true}
-  - {name: PAND, id: 2499181, in_total: true}
-  - {name: AFA,  id: 2333070, in_total: true}
-  - {name: AMA,  id: 2333011, in_total: true}
-  - {name: APA,  id: 2333075, in_total: true}
-  - {name: ECA,  id: 2345951, in_total: true}
-  - {name: GA1,  id: 2333077, in_total: true}
-  - {name: IAS,  id: 2352922, in_total: true}
-  - {name: ILK,  id: 2344322, in_total: false}
-  - {name: LDR,  id: 2333076, in_total: true}
-  - {name: PPA,  id: 2333088, in_total: true}
-  - {name: SCM,  id: 2333079, in_total: true}
-  - {name: SUA,  id: 2344805, in_total: true}
-  - {name: VA,   id: 2345372, in_total: true}
-  - {name: IPCC, id: 2603670, in_total: true}
-  - {name: TCA,  id: 4589462, in_total: true}
+  - {name: PPA,  id: 2333088, year: 2016, in_total: true, title: "Assessment on pollinators, pollination and food production"}
+  - {name: SCM,  id: 2333079, year: 2016, in_total: true, title: "Methodological assessment of scenarios and models of biodiversity and ecosystem services"}
+  - {name: AFA,  id: 2333070, year: 2018, in_total: true, title: "Regional assessment for Africa"}
+  - {name: AMA,  id: 2333011, year: 2018, in_total: true, title: "Regional assessment for the Americas"}
+  - {name: APA,  id: 2333075, year: 2018, in_total: true, title: "Regional assessment for Asia and the Pacific"}
+  - {name: ECA,  id: 2345951, year: 2018, in_total: true, title: "Regional assessment for Europe and Central Asia"}
+  - {name: LDR,  id: 2333076, year: 2018, in_total: true, title: "Assessment on land degradation and restoration"}
+  - {name: GA1,  id: 2333077, year: 2019, in_total: true, title: "Global assessment on biodiversity and ecosystem services"}
+  - {name: PAND, id: 2499181, year: 2020, in_total: false, title: "Workshop report on biodiversity and pandemics"}
+  - {name: IPCC, id: 2603670, year: 2021, in_total: false, title: "IPBES-IPCC co-sponsored workshop report on biodiversity and climate change"}
+  - {name: SUA,  id: 2344805, year: 2022, in_total: true, title: "Assessment on the sustainable use of wild species"}
+  - {name: VA,   id: 2345372, year: 2022, in_total: true, title: "Methodological assessment of the diverse values and valuation of nature"}
+  - {name: IAS,  id: 2352922, year: 2023, in_total: true, title: "Assessment on invasive alien species and their control"}
+  - {name: NFF,  id: 4937409, year: 2023, in_total: true, title: "Nature Futures Framework"}
+  - {name: NXS,  id: 4596166, year: 2024, in_total: true, title: "Thematic assessment of the interlinkages among biodiversity, water, food and health (nexus assessment)"}
+  - {name: TCA,  id: 4589462, year: 2024, in_total: true, title: "Transformative change assessment"}
+  - {name: BBA,  id: 5081872, year: 2025, in_total: true, title: "Methodological assessment of the impact and dependence of business on biodiversity and nature's contributions to people (business and biodiversity assessment)"}
+  - {name: ILK,  id: 2344322, year: null, in_total: false, title: "Indigenous and local knowledge library (references of several assessments)"}
 
 # Metrics, one function each in R/met_<name>.R; one target and one report
 # section each, in this order.
 metrics:
   - met_bib_countries
   - met_bib_journals
+  - met_bib_overlap
   - met_bib_oa
+  - met_bib_sdgs
+  - met_bib_citations
+  - met_bib_years
+  - met_bib_types
+  - met_bib_authors
+  - met_bib_language
   - met_bib_theses
   - met_bib_nodoi
   - met_use_citations

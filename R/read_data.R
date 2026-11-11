@@ -26,7 +26,8 @@ read_zotero <- function(
 #'
 #' @param config The configuration (`input/config.yaml`).
 #'
-#' @return A tibble with `group` (name), `group_id`, `in_total` and `folder`
+#' @return A tibble with `group` (name), `group_id`, `in_total`, `title` (full
+#'   name; the name if none) and `folder`
 #'   (`IPBES_<name>_<id>`).
 read_groups <- function(
   config
@@ -34,7 +35,8 @@ read_groups <- function(
   tibble::tibble(
     group = vapply(config$groups, `[[`, "", "name"),
     group_id = vapply(config$groups, function(g) as.character(g$id), ""),
-    in_total = vapply(config$groups, `[[`, TRUE, "in_total")
+    in_total = vapply(config$groups, `[[`, TRUE, "in_total"),
+    title = vapply(config$groups, function(g) if (is.null(g$title)) g$name else g$title, "")
   ) |>
     dplyr::mutate(folder = paste0("IPBES_", group, "_", group_id))
 }
@@ -44,7 +46,13 @@ read_groups <- function(
 #' Column names as in IPBES.LiteratureReport (`make.names()`: `Item Type` ->
 #' `Item.Type`). Added: `group`, `doi` (valid DOI, lower case, from the DOI
 #' field; where OpenAlex has the work under another DOI, that DOI, from the
-#' DOI check of IPBES.LiteratureReport).
+#' DOI check of IPBES.LiteratureReport), and `item_id`: the DOI, or for items
+#' without DOI `<group> <Key>`, so that an item with a DOI cited in several
+#' assessments counts once in "All Assessments".
+#'
+#' Zotero child items (item types `annotation`, `note`, `attachment`: PDF
+#' highlights and notes, without title or author) are not references and are
+#' left out.
 #'
 #' @param groups From [read_groups()].
 #' @param dir The snapshot directory.
@@ -64,7 +72,13 @@ read_zotero_all <- function(
       alias <- alias[alias$found %in% TRUE & alias$oa_doi != alias$doi, ]
       z$doi <- dplyr::coalesce(tolower(alias$oa_doi[match(z$doi, alias$doi)]), z$doi)
     }
-    dplyr::mutate(z, group = groups$group[i], .before = 1)
+    z <- z[!z$Item.Type %in% c("annotation", "note", "attachment"), ]
+    dplyr::mutate(
+      z,
+      group = groups$group[i],
+      item_id = dplyr::coalesce(doi, paste(groups$group[i], Key)),
+      .before = 1
+    )
   }) |>
     dplyr::bind_rows()
 }
@@ -78,26 +92,44 @@ read_zotero_all <- function(
 #' @param groups From [read_groups()].
 #' @param dir The snapshot directory.
 #'
-#' @return A tibble with `group`, `id`, `doi`, `year`, `type`, `oa_status`,
-#'   `source_id`, `source`, `source_type`, `authorships`, `funders`.
+#' @return A tibble with `group`, `id`, `doi`, `title`, `year`, `type`,
+#'   `language`, `oa_status`, `source_id`, `source`, `source_type`,
+#'   `cited_by_count`, `percentile` (citation percentile among works of the
+#'   same year and field, 0-1), `top_1`, `top_10` (in the top 1 % / 10 %),
+#'   `sdgs` (SDGs assigned by OpenAlex: `id`, `score`, `display_name`, highest
+#'   score first), `authorships`, `funders`.
 read_works_all <- function(
   groups,
   dir = "input/snapshot"
 ) {
   lapply(seq_len(nrow(groups)), function(i) {
     w <- arrow::open_dataset(file.path(dir, "zotero_works", groups$folder[i])) |>
-      dplyr::select(id, doi, publication_year, type, open_access, primary_location, authorships, funders) |>
+      dplyr::select(
+        id, doi, title, publication_year, type, language, open_access, primary_location,
+        cited_by_count, citation_normalized_percentile, sustainable_development_goals,
+        authorships, funders
+      ) |>
       dplyr::collect()
     tibble::tibble(
       group = groups$group[i],
       id = w$id,
       doi = tolower(openalexPro::extract_doi(w$doi, non_doi_value = NA_character_, what = "doi")),
+      title = w$title,
       year = as.integer(w$publication_year),
       type = w$type,
+      language = w$language,
       oa_status = w$open_access$oa_status,
       source_id = w$primary_location$source$id,
       source = w$primary_location$source$display_name,
       source_type = w$primary_location$source$type,
+      cited_by_count = as.integer(w$cited_by_count),
+      percentile = w$citation_normalized_percentile$value,
+      top_1 = w$citation_normalized_percentile$is_in_top_1_percent,
+      top_10 = w$citation_normalized_percentile$is_in_top_10_percent,
+      # same column order in all groups (the parquet files differ)
+      sdgs = lapply(w$sustainable_development_goals, function(x) {
+        if (is.null(x)) NULL else tibble::as_tibble(x)[c("id", "score", "display_name")]
+      }),
       authorships = w$authorships,
       funders = w$funders
     ) |>
@@ -106,18 +138,18 @@ read_works_all <- function(
     dplyr::bind_rows()
 }
 
-#' Add "All IPBES" to per-group rows
+#' Add "All Assessments" to per-group rows
 #'
 #' Appends the rows of all groups with `in_total` (config) as group
-#' `All IPBES`. With `id`, rows with the same id (e.g. the same OpenAlex work
+#' `All Assessments`. With `id`, rows with the same id (e.g. the same OpenAlex work
 #' cited in several assessments) are counted once.
 #'
 #' @param x Rows with a column `group`.
 #' @param groups From [read_groups()].
 #' @param id Optional: column identifying the same record across groups.
 #'
-#' @return `x` with the `All IPBES` rows added; `group` is a factor in config
-#'   order, `All IPBES` last.
+#' @return `x` with the `All Assessments` rows added; `group` is a factor in config
+#'   order, `All Assessments` last.
 with_all <- function(
   x,
   groups,
@@ -127,8 +159,29 @@ with_all <- function(
   if (!is.null(id)) {
     all <- dplyr::distinct(all, dplyr::across(dplyr::all_of(id)), .keep_all = TRUE)
   }
-  all$group <- "All IPBES"
+  all$group <- "All Assessments"
   x <- dplyr::bind_rows(x, all)
-  x$group <- factor(x$group, levels = c(groups$group, "All IPBES"))
+  x$group <- factor(x$group, levels = c(groups$group, "All Assessments"))
   x
+}
+
+#' Rows of a metric from both sources, with "All Assessments"
+#'
+#' Binds the Zotero and the OpenAlex rows of a metric with a column `source`
+#' (`Zotero`, `OpenAlex`) and adds "All Assessments" per source: rows with the same
+#' `id` (Zotero: `item_id`, the DOI where there is one; OpenAlex: the work)
+#' count once.
+#'
+#' @param zotero,openalex Rows with `group` and `id`.
+#' @param groups From [read_groups()].
+#'
+#' @return The rows of both, with `source` first and the "All Assessments" rows.
+both_sources <- function(
+  zotero,
+  openalex,
+  groups
+) {
+  dplyr::bind_rows(Zotero = zotero, OpenAlex = openalex, .id = "source") |>
+    with_all(groups, id = c("source", "id")) |>
+    dplyr::relocate(group, source)
 }

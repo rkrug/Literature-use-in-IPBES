@@ -9,7 +9,7 @@
 #'
 #' Per group: number of items, items without DOI and their share (`pc`); per
 #' item type the number without DOI and whether it is grey literature. "All
-#' IPBES" adds up the groups (items without DOI cannot be matched across
+#' Assessments" adds up the groups (items without DOI cannot be matched across
 #' groups).
 #'
 #' @param data The data of the pipeline (`groups`, `zotero`).
@@ -62,15 +62,25 @@ met_bib_nodoi <- function(
 }
 
 #' Figure: share of items without DOI per group, grey literature or not
+#'
+#' @param sort Order of the groups: as selected, or by the share without DOI
+#'   (the whole bar) or of grey literature without DOI, largest at the top.
 plot_met_bib_nodoi <- function(
-  result
+  result,
+  sort = c("None" = "none", "Without DOI" = "nodoi", "Grey literature" = "grey")
 ) {
+  sort <- match.arg(sort)
   d <- result$summary |>
     dplyr::mutate(other = pc * (1 - pc_grey / 100), grey = pc * pc_grey / 100) |>
-    tidyr::pivot_longer(c(grey, other), names_to = "kind", values_to = "share")
-  ggplot2::ggplot(d, ggplot2::aes(factor(group, levels = rev(levels(group))), share, fill = kind)) +
-    ggplot2::geom_col() +
+    tidyr::pivot_longer(c(grey, other), names_to = "kind", values_to = "share") |>
+    dplyr::mutate(kind = factor(kind, levels = c("grey", "other"), labels = c("grey literature", "other types"))) # grey at the left
+  value <- switch(sort, none = NULL, nodoi = d$share, grey = d$share * (d$kind == "grey literature"))
+  d$bar <- droplevels(bar_groups(d$group, value))
+  d$text <- paste0(d$group, "<br>", d$kind, ": ", round(d$share, 1), " % of the items")
+  ggplot2::ggplot(d, ggplot2::aes(bar, share, fill = kind, text = text)) +
+    ggplot2::geom_col(position = ggplot2::position_stack(reverse = TRUE)) +
+    highlight_all(d$bar, max(tapply(d$share, d$bar, sum), na.rm = TRUE)) +
     ggplot2::coord_flip() +
-    ggplot2::scale_fill_brewer(palette = "Set2", labels = c(grey = "grey literature", other = "other types")) +
+    ggplot2::scale_fill_manual(values = c("grey literature" = "grey55", "other types" = "#4A7FB0")) +
     ggplot2::labs(x = NULL, y = "% of items without DOI", fill = NULL)
 }

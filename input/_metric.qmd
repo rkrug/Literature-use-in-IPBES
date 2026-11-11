@@ -14,20 +14,32 @@ cat(doc[-1], sep = "\n")
 *Code: `R/`r m`.R`, function `` `r m`() ``.*
 
 ```{r}
+# long tables: only All Assessments here (the full table is in the CSV below)
+shown <- result$summary
+long <- nrow(shown) > 1000
+if (long) shown <- shown[shown$group == "All Assessments", ]
+```
+
+`r if (long) "*Summary for All Assessments only; all assessments are in the CSV file below.*"`
+
+```{r}
 DT::datatable(
-  result$summary,
+  shown,
   rownames = FALSE,
   filter = "top",
   options = list(pageLength = 20, scrollX = TRUE)
 ) |>
-  DT::formatRound(names(Filter(is.double, result$summary)), 1)
+  DT::formatRound(names(Filter(is.double, shown)), 1)
 ```
 
 ```{r}
 #| fig-width: 8
 #| fig-height: 6
-plot_fun <- get0(paste0("plot_", m))
-if (!is.null(plot_fun)) print(plot_fun(result))
+# All Assessments, one panel per source of the metric
+plot_fun <- get0(paste0("plot_", m), mode = "function")
+src <- intersect(c("OpenAlex", "Zotero"), unlist(lapply(tables, `[[`, "source")))
+if (!length(src)) src <- "OpenAlex"
+if (!is.null(plot_fun)) print(plot_fun(panels(result, data.frame(group = "All Assessments", source = src))))
 ```
 
 **Tables for review (CSV):**

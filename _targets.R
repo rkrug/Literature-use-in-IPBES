@@ -46,11 +46,16 @@ list(
     as.call(c(quote(list), stats::setNames(lapply(sub("^met_", "", metric_names), as.symbol), metric_names)))
   ),
 
-  tar_target(metric_code, file.path("R", paste0(metric_names, ".R")), format = "file"),
+  # the Info tab of the app and the Data section of the report (target name
+  # differs from the function: a target named like a function it calls would
+  # depend on itself)
+  tar_target(overview, data_overview(data, snapshot)),
+
+  tar_target(metric_code, file.path("R", c(paste0(metric_names, ".R"), "data_overview.R")), format = "file"),
   tar_target(report_files, c("input/supplement.qmd", "input/_metric.qmd"), format = "file"),
   tar_target(
     report,
-    render_report(metrics, snapshot, metric_code, report_files),
+    render_report(metrics, snapshot, overview, metric_code, report_files),
     format = "file"
   )
 )
