@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Overlap of references: choice of Euler diagram or UpSet chart (Euler only for 2 to 5 groups), and order of the groups by size (references only in that group).
+
 - New metric overlap of references (by DOI) between the selected assessments, All Assessments included: area-proportional Euler diagram (eulerr) for two to five, UpSet chart for more; table of the pairwise overlap.
 
 - The assessments are defined by the snapshot: `update_snapshot()` adds new ones to the configuration and removes those no longer in the data (`snapshot$exclude` for test libraries); `year` (approval) and `title` per group; groups sorted by year everywhere; titles shown on mouse over in the app.

@@ -46,18 +46,41 @@ met_bib_overlap <- function(
 
 #' Figure: overlap of the selected groups (area-proportional Euler diagram
 #' for 2 to 5, UpSet chart otherwise)
+#'
+#' @param chart Euler diagram (for 2 to 5 groups; otherwise always the UpSet
+#'   chart) or UpSet chart.
+#' @param sort Order of the groups: as selected, or by size: the number of
+#'   references only in that group (its single black dot; "All Assessments",
+#'   which contains the assessments, is not counted as a second group),
+#'   largest first.
 plot_met_bib_overlap <- function(
-  result
+  result,
+  chart = c("Euler (Venn)" = "euler", "UpSet" = "upset"),
+  sort = c("None" = "none", "Size" = "size")
 ) {
+  chart <- match.arg(chart)
+  sort <- match.arg(sort)
   d <- dplyr::distinct(result$items, id, group)
   sets <- levels(droplevels(d$group))
+  if (sort == "size") {
+    # the own column of a group: the group alone, plus "All Assessments" if
+    # the group is part of it
+    all_ids <- d$id[d$group == "All Assessments"]
+    own <- vapply(sets, function(g) {
+      in_all <- g != "All Assessments" && length(all_ids) > 0 && all(d$id[d$group == g] %in% all_ids)
+      setdiff(c(g, if (in_all) "All Assessments"), character(0)) |> sort() |> paste(collapse = " & ")
+    }, "")
+    key <- tapply(as.character(d$group), d$id, function(g) paste(sort(g), collapse = " & "))
+    size <- vapply(own, function(k) sum(key == k), 1)
+    sets <- sets[order(-size)]
+  }
   # references per combination: in exactly these of the selected groups
   combos <- d |>
     dplyr::summarise(key = paste(sort(match(as.character(group), sets)), collapse = ","), .by = id) |>
     dplyr::count(key)
   combos$members <- lapply(strsplit(combos$key, ","), as.integer)
   combos$label <- vapply(combos$members, function(i) paste(sets[i], collapse = " & "), "")
-  if (length(sets) %in% 2:5) euler_plot(combos, sets) else upset_plot(combos, sets)
+  if (chart == "euler" && length(sets) %in% 2:5) euler_plot(combos, sets) else upset_plot(combos, sets)
 }
 
 #' Area-proportional Euler diagram of two to five sets

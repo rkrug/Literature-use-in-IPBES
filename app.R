@@ -40,7 +40,7 @@ is_multi <- function(x) inherits(x, "AsIs")
 option_label <- function(o) if (is.na(option_labels[o])) o else option_labels[[o]]
 option_labels <- c(
   order = "Sorting of the bars", view = "Show", sort = "Order of the assessments",
-  counting = "Count", sdgs = "SDGs shown"
+  counting = "Count", sdgs = "SDGs shown", chart = "Chart (Euler: 2 to 5 groups)"
 )
 
 # Info: the data of all assessments, not filtered by the selection
