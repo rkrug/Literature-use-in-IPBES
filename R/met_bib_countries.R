@@ -77,9 +77,11 @@ plot_met_bib_countries <- function(
   order <- match.arg(order)
   d <- result$summary |>
     top_bars("country", "pc_works", order = order)
-  ggplot2::ggplot(d, ggplot2::aes(pc_works, y, text = paste0(group, "<br>", country, ": ", round(pc_works, 1), " % (", works, " works)"))) +
+  p <- ggplot2::ggplot(d, ggplot2::aes(pc_works, y, text = paste0(group, "<br>", country, ": ", round(pc_works, 1), " % (", works, " works)"))) +
     ggplot2::geom_col() +
     ggplot2::scale_y_discrete(labels = strip_within) +
-    ggplot2::facet_wrap(~group, ncol = 1, scales = if (attr(d, "free")) "free_y" else "fixed") +
+    ggplot2::facet_wrap(~group, nrow = 1, scales = if (attr(d, "free")) "free_y" else "fixed") +
     ggplot2::labs(y = NULL, x = "% of works with an author in the country")
+  attr(p, "mirror") <- TRUE # app: labels of a second panel at its right
+  p
 }

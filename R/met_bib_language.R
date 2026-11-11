@@ -83,9 +83,11 @@ plot_met_bib_language <- function(
 ) {
   order <- match.arg(order)
   d <- top_bars(result$summary, "language", "pc", n = 10, order = order)
-  ggplot2::ggplot(d, ggplot2::aes(pc, y, text = paste0(group, "<br>", language, ": ", round(pc, 1), " % (", n, " references)"))) +
+  p <- ggplot2::ggplot(d, ggplot2::aes(pc, y, text = paste0(group, "<br>", language, ": ", round(pc, 1), " % (", n, " references)"))) +
     ggplot2::geom_col() +
     ggplot2::scale_y_discrete(labels = strip_within) +
-    ggplot2::facet_wrap(~group, ncol = 1, scales = if (attr(d, "free")) "free_y" else "fixed") +
+    ggplot2::facet_wrap(~group, nrow = 1, scales = if (attr(d, "free")) "free_y" else "fixed") +
     ggplot2::labs(y = NULL, x = "% of references with a language")
+  attr(p, "mirror") <- TRUE # app: labels of a second panel at its right
+  p
 }

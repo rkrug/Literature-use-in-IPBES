@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Top-20 charts (countries, journals, document types, language): panels below each other and names shortened to 40 characters (full name on mouse-over), as plotly squeezed side-by-side panels with long labels.
+- Top-20 charts (countries, journals, document types, language): names shortened to 40 characters (full name on mouse-over); in the app, the labels of the second panel are at its right, as plotly squeezed side-by-side panels with long labels.
 
 - Overlap of references: choice of Euler diagram or UpSet chart (Euler only for 2 to 5 groups), and order of the groups by size (references only in that group).
 

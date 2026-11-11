@@ -107,8 +107,9 @@ top_bars <- function(
 #' Axis labels of `top_bars()`: the label without the group suffix, at most
 #' 40 characters
 #'
-#' Panels with these labels go below each other (`facet_wrap(ncol = 1)`):
-#' plotly cannot place long labels between panels side by side.
+#' In the app, the labels of the second of two panels side by side are put
+#' at its right (`mirror_panels()`): plotly leaves no room for long labels
+#' between panels.
 #'
 #' @param x Levels of `y`.
 strip_within <- function(
@@ -201,4 +202,53 @@ highlight_all <- function(
     xmin = i - 0.5, xmax = i + 0.5, ymin = 0, ymax = ymax,
     fill = NA, colour = "black", linewidth = 0.9
   )
+}
+
+#' Two panels side by side in plotly, the labels of the second at its right
+#'
+#' plotly places the y labels of a second panel between the panels and, with
+#' long labels (journal names), squeezes both panels to slivers. Here each
+#' panel gets half of the width, the first with its labels at the left, the
+#' second at the right; strip titles and shapes are moved along.
+#'
+#' @param w A plotly figure from `ggplotly()` with one row of two panels.
+#'
+#' @return The built figure.
+mirror_panels <- function(
+  w
+) {
+  b <- plotly::plotly_build(w)
+  l <- b$x$layout
+  if (is.null(l$xaxis2) || !is.null(l$xaxis3)) {
+    return(b)
+  }
+  old <- list(l$xaxis$domain, l$xaxis2$domain)
+  new <- list(c(0, 0.48), c(0.52, 1))
+  remap <- function(x) {
+    for (i in 1:2) {
+      if (x >= old[[i]][1] - 1e-6 && x <= old[[i]][2] + 1e-6) {
+        return(new[[i]][1] + (x - old[[i]][1]) / diff(old[[i]]) * diff(new[[i]]))
+      }
+    }
+    x
+  }
+  b$x$layout$xaxis$domain <- new[[1]]
+  b$x$layout$xaxis2$domain <- new[[2]]
+  b$x$layout$yaxis$automargin <- TRUE
+  if (!is.null(l$yaxis2)) {
+    b$x$layout$yaxis2$side <- "right"
+    b$x$layout$yaxis2$automargin <- TRUE
+  }
+  b$x$layout$shapes <- lapply(b$x$layout$shapes, function(s) {
+    if (identical(s$xref, "paper")) {
+      s$x0 <- remap(s$x0)
+      s$x1 <- remap(s$x1)
+    }
+    s
+  })
+  b$x$layout$annotations <- lapply(b$x$layout$annotations, function(a) {
+    if (identical(a$xref, "paper") && !is.null(a$x)) a$x <- remap(a$x)
+    a
+  })
+  b
 }

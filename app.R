@@ -204,7 +204,8 @@ server <- function(input, output, session) {
       has_text <- !is.null(p$mapping$text) || any(vapply(p$layers, function(l) !is.null(l$mapping$text), TRUE))
       plotly::ggplotly(p, tooltip = if (has_text) "text" else "all") |>
         # small legend, so that long ones (19 SDG entries) fit without scrolling
-        plotly::layout(legend = list(font = list(size = 9), tracegroupgap = 0, itemsizing = "constant"))
+        plotly::layout(legend = list(font = list(size = 9), tracegroupgap = 0, itemsizing = "constant")) |>
+        (\(w) if (isTRUE(attr(p, "mirror"))) mirror_panels(w) else w)()
     })
     for (t in names(Filter(is.data.frame, metrics[[m]]))) local({
       t <- t
