@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Top-20 charts (countries, journals, document types, language): panels below each other and names shortened to 40 characters (full name on mouse-over), as plotly squeezed side-by-side panels with long labels.
+
 - Overlap of references: choice of Euler diagram or UpSet chart (Euler only for 2 to 5 groups), and order of the groups by size (references only in that group).
 
 - New metric overlap of references (by DOI) between the selected assessments, All Assessments included: area-proportional Euler diagram (eulerr) for two to five, UpSet chart for more; table of the pairwise overlap.

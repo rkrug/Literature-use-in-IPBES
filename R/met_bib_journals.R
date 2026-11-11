@@ -62,6 +62,6 @@ plot_met_bib_journals <- function(
   ggplot2::ggplot(d, ggplot2::aes(pc, y, text = paste0(group, "<br>", journal, ": ", round(pc, 1), " % (", n, " references)"))) +
     ggplot2::geom_col() +
     ggplot2::scale_y_discrete(labels = strip_within) +
-    ggplot2::facet_wrap(~group, scales = if (attr(d, "free")) "free_y" else "fixed") +
+    ggplot2::facet_wrap(~group, ncol = 1, scales = if (attr(d, "free")) "free_y" else "fixed") +
     ggplot2::labs(y = NULL, x = "% of references with a journal")
 }

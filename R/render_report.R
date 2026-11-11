@@ -104,13 +104,19 @@ top_bars <- function(
   d
 }
 
-#' Axis labels of `top_bars()`: the label without the group suffix
+#' Axis labels of `top_bars()`: the label without the group suffix, at most
+#' 40 characters
+#'
+#' Panels with these labels go below each other (`facet_wrap(ncol = 1)`):
+#' plotly cannot place long labels between panels side by side.
 #'
 #' @param x Levels of `y`.
 strip_within <- function(
   x
 ) {
-  sub("___.*$", "", x)
+  x <- sub("___.*$", "", x)
+  # long names (journals) shortened; the full name is in the mouse-over
+  ifelse(nchar(x) > 40, paste0(substr(x, 1, 38), "\u2026"), x)
 }
 
 #' Panels: the selected group and source per side
