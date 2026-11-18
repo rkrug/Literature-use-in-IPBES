@@ -10,8 +10,8 @@ id = "01a1caac-972e-320e-f3c4-d870fadfafd3"
 dashboard_url = "https://connect.posit.cloud/rmkrug/content/01a1caac-972e-320e-f3c4-d870fadfafd3"
 direct_url = "https://01a1caac-972e-320e-f3c4-d870fadfafd3.share.connect.posit.cloud"
 logs_url = "https://connect.posit.cloud/rmkrug/content/01a1caac-972e-320e-f3c4-d870fadfafd3/history"
-deployed_at = "2026-11-11T15:22:35.729Z"
-bundle_id = "01a1cb33-cdd0-d9c9-8184-44fdb4760d13"
+deployed_at = "2026-11-17T14:12:07.016Z"
+bundle_id = "01a1e9d9-7052-f719-f95e-88828b0ad283"
 files = [
     ".posit/publish/Literature use in IPBES-V2Q4.toml",
     ".posit/publish/deployments/deployment-P4HB.toml",

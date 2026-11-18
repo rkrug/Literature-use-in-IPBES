@@ -44,8 +44,8 @@
 #' @param rev Revision to take, as a named character vector with the elements
 #'   `report` and/or `lod`: a release tag, another tag, a branch or a commit.
 #'   `report` needs `source = "github"` and must point to a commit with a
-#'   release; missing means the latest release. Missing `lod` means the current
-#'   commit of the default branch. Example:
+#'   release; missing or `"latest"` means the latest release. Missing or
+#'   `"latest"` `lod` means the current commit of the default branch. Example:
 #'   `rev = c(report = "v0.5.0", lod = "v1.0")`.
 #'
 #' @return The path of `snapshot.json`, invisibly.
@@ -60,6 +60,7 @@ update_snapshot <- function(
   stopifnot(!is.null(names(rev)), all(names(rev) %in% c("report", "lod")))
   revs <- c(report = NA_character_, lod = NA_character_)
   revs[names(rev)] <- as.character(rev)
+  revs[revs %in% "latest"] <- NA
 
   new <- paste0(dir, ".new")
   unlink(new, recursive = TRUE)
@@ -135,6 +136,11 @@ update_snapshot <- function(
     )
   }
 
+  # funders: the works give only id and name; the country from OpenAlex
+  message("Looking up the funders in OpenAlex ...")
+  funders <- lookup_funders(file.path(new, "zotero_works"))
+  utils::write.csv(funders, file.path(new, "funders.csv"), row.names = FALSE, na = "")
+
   # LOD: all TTL files at one commit
   lod_repo <- config$snapshot$lod_repo
   lod_commit <- github_api(lod_repo, paste0("commits/", if (is.na(revs[["lod"]])) "HEAD" else revs[["lod"]]))$sha
@@ -158,6 +164,7 @@ update_snapshot <- function(
       files = basename(ttl)
     ),
     openalexPro = as.character(utils::packageVersion("openalexPro")),
+    funders = list(funders = nrow(funders), with_country = sum(!is.na(funders$country))),
     groups = groups,
     md5 = as.list(tools::md5sum(file.path(new, files)) |> stats::setNames(files))
   )
@@ -169,6 +176,38 @@ update_snapshot <- function(
   file.rename(new, dir)
   message("Done. Next: targets::tar_make()")
   invisible(file.path(dir, "snapshot.json"))
+}
+
+#' Country of the funders of the works
+#'
+#' The funders of all works in the snapshot, looked up in OpenAlex (with the
+#' API key of openalexPro, `pro_api_key()`), as of the date of the snapshot.
+#'
+#' @param dir `zotero_works` of the new snapshot.
+#'
+#' @return A tibble with `funder_id`, `funder`, `country` (`NA` where OpenAlex
+#'   has none).
+lookup_funders <- function(
+  dir
+) {
+  # per group: the parquet schemas differ between groups
+  ids <- lapply(list.files(dir, full.names = TRUE), function(g) {
+    f <- dplyr::collect(dplyr::select(arrow::open_dataset(g), funders))$funders
+    unlist(lapply(f, function(x) x$id))
+  })
+  ids <- unique(unlist(ids))
+  folder <- tempfile()
+  on.exit(unlink(folder, recursive = TRUE))
+  q <- openalexPro::pro_query("funders", id = sub("^.*/", "", ids), select = c("id", "display_name", "country_code"))
+  f <- openalexPro::pro_fetch(q, project_folder = folder, progress = FALSE) |>
+    arrow::open_dataset() |>
+    dplyr::collect()
+  missing <- setdiff(ids, f$id)
+  if (length(missing)) warning(length(missing), " funders not found in OpenAlex.")
+  # merged funders come back more than once
+  tibble::tibble(funder_id = f$id, funder = f$display_name, country = f$country_code) |>
+    dplyr::distinct(funder_id, .keep_all = TRUE) |>
+    dplyr::arrange(funder_id)
 }
 
 #' Call the GitHub API

@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-11 15:54:46 CET",
+  "date": "2026-11-18 10:59:12 CET",
   "report_repository": {
     "source": "github",
     "repository": "IPBES-Data/IPBES.LiteratureReport",
@@ -9,101 +9,105 @@
   },
   "lod": {
     "repository": "IPBES-Data/IPBES_LOD",
-    "rev": null,
+    "rev": "6a4442295c4803bf74843d81c4cd731ad3caf147",
     "commit": "6a4442295c4803bf74843d81c4cd731ad3caf147",
     "files": ["BBA_v01.ttl", "ECA_v01.ttl", "GA1_v11.ttl", "IAS_v05.ttl", "LDR_v03.ttl", "NXS_v01.ttl", "PPA_v01.ttl", "SCM_v01.ttl", "SUA_v03.ttl", "TCA_v02.ttl", "VA_v05.ttl"]
   },
   "openalexPro": "0.14.1",
+  "funders": {
+    "funders": 4705,
+    "with_country": 4651
+  },
   "groups": {
     "PPA": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 2790,
       "works": 1918
     },
     "SCM": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 1156,
       "works": 826
     },
     "AFA": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 1822,
       "works": 971
     },
     "AMA": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 3610,
       "works": 2506
     },
     "APA": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 3152,
       "works": 1645
     },
     "ECA": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 4367,
       "works": 2819
     },
     "LDR": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 4264,
       "works": 3152
     },
     "GA1": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 7973,
       "works": 5868
     },
     "PAND": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 737,
       "works": 525
     },
     "IPCC": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 1309,
       "works": 1110
     },
     "SUA": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 6258,
       "works": 3000
     },
     "VA": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 3109,
       "works": 2011
     },
     "IAS": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 5251,
       "works": 4063
     },
     "NFF": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 309,
       "works": 150
     },
+    "NXS": {
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
+      "items": 8007,
+      "works": 5200
+    },
     "TCA": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 3942,
       "works": 1812
     },
     "BBA": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 1914,
       "works": 1050
     },
     "ILK": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
+      "zotero_downloaded": "2026-11-18 10:54:59 CET",
       "items": 10946,
       "works": 6948
-    },
-    "NXS": {
-      "zotero_downloaded": "2026-11-11 15:54:08 CET",
-      "items": 8007,
-      "works": 5200
     }
   },
   "md5": {
@@ -125,6 +129,7 @@
     "doi_check/IPBES_SUA_2344805.rds": "4071172ab9deda65698862aacac8ce0f",
     "doi_check/IPBES_TCA_4589462.rds": "00133ffd48f1ca8e2845495c46c2024b",
     "doi_check/IPBES_VA_2345372.rds": "c205bc1cbb65cef3dad3b6acffbcb1d8",
+    "funders.csv": "fd05e1950078d77cb4c2756c4fcd16c6",
     "lod/BBA_v01.ttl": "7c4b35648045ca72b0551373107bad60",
     "lod/ECA_v01.ttl": "4d28e879ec92ee2815519288fe74124e",
     "lod/GA1_v11.ttl": "1f732cab2b29d82f2b369782980d5945",

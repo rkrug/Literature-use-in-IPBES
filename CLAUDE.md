@@ -29,7 +29,7 @@ There are no tests. Check a metric by comparing a group with IPBES.LiteratureRep
 - One metric = one file `R/met_<area>_<name>.R` (areas: `bib`, `ilk`, `content`, `use`), listed under `metrics` in [input/config.yaml](input/config.yaml). `_targets.R` makes one target per entry.
   - The target name is the function name without `met_`, because a target named like a function it calls would depend on itself.
 - The roxygen block is the published definition. `metric_doc()` ([R/render_report.R](R/render_report.R)) shows it in the report, so write it for readers. Say how "All Assessments" treats works cited in several assessments.
-- Signature `met_x(data)`. `data` is a list with `groups`, `zotero`, `works` and `lod`.
+- Signature `met_x(data)`. `data` is a list with `groups`, `zotero`, `works`, `lod` and `funders`.
   - It returns a list of tibbles: `summary` (shown as a table) and `items` (the rows behind it), plus optional further tables.
   - Every tibble is written as CSV to `output/reports/data/<metric>_<table>.csv` and linked from the report.
   - `plot_met_<area>_<name>(result, <options>)` in the same file draws the figure (optional; `_metric.qmd` and `app.R` find it with `get0(paste0("plot_", m))`, so the full function name including `met_` is required). It draws every `group` in `result`, one panel or bar each, in the order of the factor levels: the caller selects them with `panels()` first.
@@ -53,7 +53,8 @@ There are no tests. Check a metric by comparing a group with IPBES.LiteratureRep
   - the Zotero CSVs, OpenAlex works and DOI checks of IPBES.LiteratureReport:
     - `source = "local"` (default): copied from `output/` of the working copy set in the config (run `tar_make()` there first, or the data is old);
     - `source = "github"`: from the release asset `snapshot_data.zip` (a zip of `zotero_groups/`, `zotero_works/`, `doi_check/` of its `output/`; that data is not in its git);
-  - the TTL files of `IPBES-Data/IPBES_LOD` (without `Archive/`), via the GitHub API.
+  - the TTL files of `IPBES-Data/IPBES_LOD` (without `Archive/`), via the GitHub API;
+  - `funders.csv`: the country of every funder of the works, looked up in OpenAlex (`lookup_funders()`, ~3 min; the works give only id and name).
   - `rev = c(report = , lod = )` pins a release, tag, branch or commit per repository. `report` needs `source = "github"`, and a commit or tag must have a release.
   - The new snapshot is built in `input/snapshot.new/` and replaces the old one only when complete.
   - The data files are git-ignored. `snapshot.json` (sources, commits, versions, counts, MD5 per file) is in git, and `check_snapshot()` stops the pipeline when the files don't match it.
@@ -63,7 +64,8 @@ There are no tests. Check a metric by comparing a group with IPBES.LiteratureRep
 
 - **Zotero:** column names via `make.names()` (`Item.Type`, `Publication.Year`). All columns are strings; empty is `""`. `doi` is the valid lower-case DOI, or OpenAlex's DOI where the report repo's DOI check found one. Child items (`annotation`, `note`, `attachment`: empty PDF highlights, 1161 of them in TCA) are dropped when reading. Fields are messy: `Language` in many spellings (`language_code()` in [R/met_bib_language.R](R/met_bib_language.R)), `Author` sometimes "X et al.".
 - **R from Claude's shell:** prefix `LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8`, otherwise renv writes octal escapes into `renv.lock` (invalid JSON, breaks the Posit deploy).
-- **OpenAlex works:** one row per work and group. `authorships` and `funders` are list columns.
+- **OpenAlex works:** one row per work and group. `authorships`, `funders`, `keywords` and `sdgs` are list columns; `domain`/`field`/`subfield`/`topic` are the primary topic. The parquet files have 55 columns; `read_works_all()` reads only those the metrics use.
+- **Maps:** `country_map()` ([R/render_report.R](R/render_report.R)) draws countries (ISO alpha-2) with the outlines of the package `maps` (no `sf`: keeps the Posit deploy free of GDAL). Heatmaps of the top labels across assessments: `top_heatmap()`.
 - **LOD** ([R/read_lod.R](R/read_lod.R)): rdflib.
   - Read all triples with one SPARQL query and select in R: SPARQL joins or filters in redland take minutes per file.
   - The `ipbes:` prefix is `http://ontology.ipbes.net/report` without a trailing slash, so predicates look like `…/reportSubChapter`.
@@ -74,10 +76,9 @@ There are no tests. Check a metric by comparing a group with IPBES.LiteratureRep
 ## Planned
 
 - Baselines: OpenAlex `works_count` per journal, institution and funder; `group_by` for OA status and work types, restricted to the same years.
-- Funders and institutions.
+- Funders: baseline (`works_count` per funder); top institutions.
 - Chapters from Zotero tags. The formats differ per group (`Chapter 3`, `A_GA_Ch3`), so they need regex rules per group in the config.
 - ILK metrics. The ILK library is group 2344322, tagged `A_<assessment>`.
-- SDG, topics and keywords.
 - Study sites.
 - LLM classifiers: one interface in `R/classify.R`, model chosen later. Output for review goes to `output/review/`, the gold standard to `input/gold/`.
 - Indigenous territories, by country or continent first.

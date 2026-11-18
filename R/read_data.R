@@ -97,7 +97,9 @@ read_zotero_all <- function(
 #'   `cited_by_count`, `percentile` (citation percentile among works of the
 #'   same year and field, 0-1), `top_1`, `top_10` (in the top 1 % / 10 %),
 #'   `sdgs` (SDGs assigned by OpenAlex: `id`, `score`, `display_name`, highest
-#'   score first), `authorships`, `funders`.
+#'   score first), `fwci` (field-weighted citation impact), `domain`, `field`,
+#'   `subfield`, `topic` (names of the primary topic and its parents),
+#'   `keywords` (`display_name`, `score`), `authorships`, `funders`.
 read_works_all <- function(
   groups,
   dir = "input/snapshot"
@@ -107,7 +109,7 @@ read_works_all <- function(
       dplyr::select(
         id, doi, title, publication_year, type, language, open_access, primary_location,
         cited_by_count, citation_normalized_percentile, sustainable_development_goals,
-        authorships, funders
+        fwci, primary_topic, keywords, authorships, funders
       ) |>
       dplyr::collect()
     tibble::tibble(
@@ -130,12 +132,42 @@ read_works_all <- function(
       sdgs = lapply(w$sustainable_development_goals, function(x) {
         if (is.null(x)) NULL else tibble::as_tibble(x)[c("id", "score", "display_name")]
       }),
+      fwci = as.numeric(w$fwci),
+      domain = w$primary_topic$domain$display_name,
+      field = w$primary_topic$field$display_name,
+      subfield = w$primary_topic$subfield$display_name,
+      topic = w$primary_topic$display_name,
+      keywords = lapply(w$keywords, function(x) {
+        if (is.null(x)) NULL else tibble::as_tibble(x)[c("display_name", "score")]
+      }),
       authorships = w$authorships,
       funders = w$funders
     ) |>
       dplyr::distinct(id, .keep_all = TRUE)
   }) |>
     dplyr::bind_rows()
+}
+
+#' Funders of the works, with their country
+#'
+#' Looked up in OpenAlex by `update_snapshot()` (the works give only the
+#' funder's id and name). An older snapshot without the lookup gives an empty
+#' table: funder countries are then unknown.
+#'
+#' @param dir The snapshot directory.
+#'
+#' @return A tibble with `funder_id`, `funder`, `country` (ISO 3166-1
+#'   alpha-2).
+read_funders <- function(
+  dir = "input/snapshot"
+) {
+  file <- file.path(dir, "funders.csv")
+  if (!file.exists(file)) {
+    warning("No funders.csv in the snapshot: run update_snapshot() for funder countries.")
+    return(tibble::tibble(funder_id = character(), funder = character(), country = character()))
+  }
+  utils::read.csv(file, colClasses = "character", na.strings = "") |>
+    tibble::as_tibble()
 }
 
 #' Add "All Assessments" to per-group rows

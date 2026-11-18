@@ -45,11 +45,17 @@ groups:
 # section each, in this order.
 metrics:
   - met_bib_countries
+  - met_bib_institution_types
+  - met_bib_funders
+  - met_bib_funded
   - met_bib_journals
   - met_bib_overlap
   - met_bib_oa
+  - met_bib_topics
+  - met_bib_keywords
   - met_bib_sdgs
   - met_bib_citations
+  - met_bib_fwci
   - met_bib_years
   - met_bib_types
   - met_bib_authors

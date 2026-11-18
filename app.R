@@ -25,7 +25,9 @@ sources <- c("OpenAlex", "Zotero")
 
 # metrics drawn as one bar per assessment: any number of assessments can be
 # selected (check boxes instead of the two sides)
-multi_tabs <- c("met_bib_overlap", "met_bib_oa", "met_bib_sdgs", "met_bib_nodoi", "met_use_citations")
+multi_tabs <- c(
+  "met_bib_overlap", "met_bib_oa", "met_bib_sdgs", "met_bib_institution_types", "met_bib_funded",
+  "met_bib_topics", "met_bib_keywords", "met_bib_fwci", "met_bib_nodoi", "met_use_citations")
 multi_js <- paste0("[", paste0("'", multi_tabs, "'", collapse = ","), "].includes(input.tab)")
 
 # options of a plot function: its arguments with a choice of values as default,

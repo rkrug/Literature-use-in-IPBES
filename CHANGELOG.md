@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Author countries: as a map (new default) or bars, and for all or only the corresponding authors.
+- New metrics: funders (top funders; funder countries as a map), funded works (one, several or no funder), institution types (education, facility, government, ...), topics (OpenAlex primary topic as domain, field, subfield or topic; heatmap of the 30 largest across the assessments), keywords (heatmap of the 30 largest), field-weighted citation impact (boxplot, world average marked).
+- `update_snapshot()` looks up the country of the funders in OpenAlex (`funders.csv` in the snapshot); `rev` accepts `"latest"`.
+- New dependency: `maps` (country outlines).
+
 - Top-20 charts (countries, journals, document types, language): names shortened to 40 characters (full name on mouse-over); in the app, the labels of the second panel are at its right, as plotly squeezed side-by-side panels with long labels.
 
 - Overlap of references: choice of Euler diagram or UpSet chart (Euler only for 2 to 5 groups), and order of the groups by size (references only in that group).

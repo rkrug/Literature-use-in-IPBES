@@ -252,3 +252,90 @@ mirror_panels <- function(
   })
   b
 }
+
+#' World map with one panel per group
+#'
+#' Countries filled by a value (log scale), for charts of countries (ISO
+#' 3166-1 alpha-2, as in OpenAlex). Outlines from the package maps, without
+#' Antarctica; countries without data are grey. Territories that maps draws as
+#' part of another country (Hong Kong in China) are not shown separately.
+#'
+#' @param d Table with `group` (factor; its levels are the panels), `country`,
+#'   the value column and `text` (mouse-over, after the country name).
+#' @param value Name of the value column.
+#' @param legend Title of the colour legend.
+#'
+#' @return A ggplot.
+country_map <- function(
+  d,
+  value,
+  legend
+) {
+  m <- world_outlines()
+  d$fill <- d[[value]]
+  m <- dplyr::cross_join(tibble::tibble(group = factor(levels(d$group), levels(d$group))), m) |>
+    dplyr::left_join(dplyr::select(d, group, country, fill, text), by = c("group", "country")) |>
+    dplyr::mutate(text = paste0(region, ": ", dplyr::coalesce(text, "none"))) |>
+    dplyr::arrange(group, poly, order)
+  ggplot2::ggplot(m, ggplot2::aes(long, lat, group = poly, fill = fill, text = text)) +
+    ggplot2::geom_polygon(colour = "white", linewidth = 0.1) +
+    ggplot2::coord_quickmap() +
+    ggplot2::facet_wrap(~group, ncol = 1) +
+    ggplot2::scale_fill_viridis_c(option = "mako", direction = -1, trans = "log10", na.value = "grey85") +
+    ggplot2::labs(fill = legend) +
+    ggplot2::theme_void() +
+    ggplot2::theme(plot.background = ggplot2::element_rect(fill = "white", colour = NA))
+}
+
+#' Country outlines for `country_map()`
+#'
+#' From the package maps, without Antarctica, with ISO alpha-2 codes. Every
+#' third point of the larger polygons only (small islands complete): a third
+#' of the points, so that the interactive map is drawn faster. Made once per R
+#' session.
+world_outlines <- local({
+  outlines <- NULL
+  function() {
+    if (is.null(outlines)) {
+      m <- ggplot2::map_data("world")
+      m$country <- maps::iso.alpha(m$region, n = 2)
+      m <- m[!is.na(m$country) & m$country != "AQ", ]
+      m <- m[m$order %% 3 == 1 | stats::ave(m$order, m$group, FUN = length) < 30, ]
+      outlines <<- dplyr::transmute(m, long = round(long, 2), lat = round(lat, 2), poly = group, order, region, country)
+    }
+    outlines
+  }
+})
+
+#' Heatmap of the most frequent labels: groups across, labels down
+#'
+#' The same `n` labels for all groups (`top_bars()`, `order = "combined"`: by
+#' the sum of their shares, each group counting the same), the most frequent at
+#' the top. Labels a group does not have are blank.
+#'
+#' @param d Table with `group` (factor; its levels are the columns), the label
+#'   and the value columns and `text` (mouse-over).
+#' @param label,value Names of the label and value columns.
+#' @param n Number of labels.
+#' @param legend Title of the colour legend.
+#'
+#' @return A ggplot.
+top_heatmap <- function(
+  d,
+  label,
+  value,
+  n = 30,
+  legend = value
+) {
+  d <- top_bars(d, label, value, n = n, order = "combined")
+  d$fill <- d[[value]]
+  ggplot2::ggplot(d, ggplot2::aes(group, y, fill = fill, text = text)) +
+    ggplot2::geom_tile(colour = "white") +
+    ggplot2::geom_text(ggplot2::aes(label = round(fill)), size = 2.5, colour = "grey20") +
+    ggplot2::scale_y_discrete(labels = strip_within) +
+    # light colours: the numbers stay readable on every tile
+    ggplot2::scale_fill_gradient(low = "#EEF6F9", high = "#4A9BBB") +
+    ggplot2::labs(x = NULL, y = NULL, fill = legend) +
+    ggplot2::theme_minimal() +
+    ggplot2::theme(axis.text.x = ggplot2::element_text(angle = 45, hjust = 1), panel.grid = ggplot2::element_blank())
+}
