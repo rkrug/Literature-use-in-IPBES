@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- Data overview: new column `duplicates` (Zotero items whose DOI is also in another item of the library; for All Assessments the items not counted because their DOI is already counted), and the definition explains that single assessments count every Zotero item while All Assessments counts each DOI once.
+
 ## 0.2.0
 
 - Snapshot of IPBES.LiteratureReport v0.8.0. openalexPro 0.20.0 (0.14.1 is no longer on r-universe); `RemoteSubdir` removed from openalexStandard in `renv.lock`, as Posit Connect Cloud applies it to the r-universe package and fails.
