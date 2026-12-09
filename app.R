@@ -8,6 +8,10 @@ for (f in list.files("R", "\\.R$", full.names = TRUE)) source(f)
 metrics <- targets::tar_read(metrics)
 snapshot <- targets::tar_read(snapshot)
 overview <- targets::tar_read(overview)
+# shown in the sidebar, to see which version is deployed: app version and the
+# time the results were computed (last tar_make() that changed them)
+version <- readLines("VERSION", warn = FALSE)[1]
+computed <- format(targets::tar_meta(metrics, time)$time, "%Y-%m-%d %H:%M %Z")
 choices <- levels(metrics[[1]]$summary$group)
 
 # full names of the assessments, shown on mouse over in the selectors
@@ -156,6 +160,7 @@ ui <- bslib::page_navbar(
     ),
     shiny::p(
       shiny::tags$small(
+        "Version ", version, ", results of ", computed, ". ",
         "Snapshot of ", snapshot$date, ". IPBES.LiteratureReport ",
         substr(snapshot$report_repository$commit, 1, 7), ", LOD ",
         substr(snapshot$lod$commit, 1, 7), "."

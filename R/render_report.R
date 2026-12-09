@@ -127,7 +127,9 @@ strip_within <- function(
 #' bar) per side, in the order of `sides`. The label is the group, plus
 #' ` · <source>` for metrics with a column `source`; a label used twice (the
 #' same selection on both sides) gets ` (2)`. Tables without `source` ignore
-#' the source of the sides.
+#' the source of the sides. A table without `group` but with `assessments`
+#' (one row per reference, the groups citing it separated by ", ") keeps the
+#' rows cited in at least one of the sides.
 #'
 #' @param result The result of a metric.
 #' @param sides Data frame with `group` and `source`, one row per side.
@@ -142,7 +144,13 @@ panels <- function(
   label <- if (has_source) paste(sides$group, sides$source, sep = " · ") else as.character(sides$group)
   label <- ifelse(duplicated(label), paste(label, "(2)"), label)
   lapply(result, function(t) {
-    if (!is.data.frame(t) || !"group" %in% names(t)) {
+    if (!is.data.frame(t)) {
+      return(t)
+    }
+    if (!"group" %in% names(t)) {
+      if ("assessments" %in% names(t)) {
+        t <- t[vapply(strsplit(t$assessments, ", ", fixed = TRUE), function(a) any(a %in% sides$group), TRUE), ]
+      }
       return(t)
     }
     out <- dplyr::bind_rows(lapply(seq_len(nrow(sides)), function(i) {

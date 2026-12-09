@@ -8,6 +8,7 @@ title = "Literature use in IPBES - TSU"
 files = [
     "/app.R",
     "/renv.lock",
+    "/VERSION",
     "/R",
     "/_targets/meta/meta",
     "/_targets/objects/metrics",
@@ -21,3 +22,7 @@ validate = true
 product_type = "connect_cloud"
 
 [r]
+
+[connect_cloud.access_control]
+public_access = true
+organization_access = "viewer"

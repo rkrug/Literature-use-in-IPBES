@@ -21,6 +21,13 @@
 #'   (share of the references of `group`)
 #' - `items`: one row per reference and group (`group`, `id`: the DOI, or
 #'   `<group> <Key>` without DOI)
+#' - `references`: one row per reference, most widely cited first: `id`,
+#'   `author`, `year`, `title` (from the first Zotero record of the reference
+#'   that has a title), `n` (number of assessments citing it, every Zotero
+#'   group counted, also those not in "All Assessments"), `assessments` (the
+#'   groups citing it, with "All Assessments" if one of them is counted in
+#'   it). In the app it lists the references cited in at least one of the
+#'   selected assessments.
 met_bib_overlap <- function(
   data
 ) {
@@ -41,7 +48,21 @@ met_bib_overlap <- function(
     dplyr::mutate(pc = 100 * shared / references) |>
     dplyr::arrange(group, dplyr::desc(shared))
 
-  list(summary = summary, items = items)
+  meta <- tibble::tibble(id = z$item_id, author = z$Author, year = z$Publication.Year, title = z$Title) |>
+    dplyr::arrange(title == "") |>
+    dplyr::distinct(id, .keep_all = TRUE)
+  references <- items |>
+    dplyr::arrange(group) |>
+    dplyr::summarise(
+      n = sum(group != "All Assessments"),
+      assessments = paste(group, collapse = ", "),
+      .by = id
+    ) |>
+    dplyr::left_join(meta, by = "id") |>
+    dplyr::select(id, author, year, title, n, assessments) |>
+    dplyr::arrange(dplyr::desc(n), id)
+
+  list(summary = summary, items = items, references = references)
 }
 
 #' Figure: overlap of the selected groups (area-proportional Euler diagram

@@ -1,17 +1,19 @@
 "group","source","type","n","pc"
-"PPA","OpenAlex","article",1663,86.7049009384776
-"PPA","OpenAlex","review",172,8.96767466110532
-"PPA","OpenAlex","book-chapter",25,1.30344108446298
-"PPA","OpenAlex","book",18,0.938477580813347
-"PPA","OpenAlex","editorial",9,0.469238790406674
-"PPA","OpenAlex","conference-paper",7,0.364963503649635
-"PPA","OpenAlex","other",7,0.364963503649635
-"PPA","OpenAlex","book-review",5,0.260688216892596
-"PPA","OpenAlex","preprint",4,0.208550573514077
-"PPA","OpenAlex","erratum",3,0.156412930135558
-"PPA","OpenAlex","dissertation",2,0.104275286757039
-"PPA","OpenAlex","reference-entry",2,0.104275286757039
-"PPA","OpenAlex","letter",1,0.0521376433785193
+"PPA","OpenAlex","article",1739,84.9951124144673
+"PPA","OpenAlex","review",176,8.60215053763441
+"PPA","OpenAlex","book-chapter",50,2.44379276637341
+"PPA","OpenAlex","book",37,1.80840664711632
+"PPA","OpenAlex","editorial",10,0.488758553274682
+"PPA","OpenAlex","conference-paper",8,0.391006842619746
+"PPA","OpenAlex","book-review",5,0.244379276637341
+"PPA","OpenAlex","preprint",5,0.244379276637341
+"PPA","OpenAlex","dissertation",4,0.195503421309873
+"PPA","OpenAlex","other",3,0.146627565982405
+"PPA","OpenAlex","report",3,0.146627565982405
+"PPA","OpenAlex","erratum",2,0.0977517106549365
+"PPA","OpenAlex","reference-entry",2,0.0977517106549365
+"PPA","OpenAlex","dataset",1,0.0488758553274682
+"PPA","OpenAlex","letter",1,0.0488758553274682
 "PPA","Zotero","journalArticle",2191,78.5304659498208
 "PPA","Zotero","report",225,8.06451612903226
 "PPA","Zotero","book",169,6.0573476702509
@@ -25,20 +27,17 @@
 "PPA","Zotero","magazineArticle",2,0.0716845878136201
 "PPA","Zotero","preprint",1,0.03584229390681
 "PPA","Zotero","presentation",1,0.03584229390681
-"SCM","OpenAlex","article",672,81.3559322033898
-"SCM","OpenAlex","review",82,9.9273607748184
-"SCM","OpenAlex","book-review",18,2.17917675544794
-"SCM","OpenAlex","book",16,1.93704600484262
-"SCM","OpenAlex","book-chapter",16,1.93704600484262
-"SCM","OpenAlex","editorial",6,0.726392251815981
-"SCM","OpenAlex","dissertation",3,0.36319612590799
-"SCM","OpenAlex","other",3,0.36319612590799
-"SCM","OpenAlex","report",3,0.36319612590799
-"SCM","OpenAlex","conference-paper",2,0.242130750605327
-"SCM","OpenAlex","reference-entry",2,0.242130750605327
-"SCM","OpenAlex","erratum",1,0.121065375302663
-"SCM","OpenAlex","paratext",1,0.121065375302663
-"SCM","OpenAlex","preprint",1,0.121065375302663
+"SCM","OpenAlex","article",701,80.9468822170901
+"SCM","OpenAlex","review",86,9.93071593533487
+"SCM","OpenAlex","book",25,2.88683602771363
+"SCM","OpenAlex","book-chapter",23,2.65588914549654
+"SCM","OpenAlex","book-review",14,1.61662817551963
+"SCM","OpenAlex","editorial",6,0.69284064665127
+"SCM","OpenAlex","report",4,0.46189376443418
+"SCM","OpenAlex","preprint",3,0.346420323325635
+"SCM","OpenAlex","conference-paper",2,0.23094688221709
+"SCM","OpenAlex","erratum",1,0.115473441108545
+"SCM","OpenAlex","other",1,0.115473441108545
 "SCM","Zotero","journalArticle",877,75.8650519031142
 "SCM","Zotero","book",137,11.8512110726644
 "SCM","Zotero","report",105,9.08304498269896
@@ -46,21 +45,22 @@
 "SCM","Zotero","conferencePaper",2,0.173010380622837
 "SCM","Zotero","thesis",1,0.0865051903114187
 "SCM","Zotero","webpage",1,0.0865051903114187
-"AFA","OpenAlex","article",815,83.9340885684861
-"AFA","OpenAlex","review",69,7.10607621009269
-"AFA","OpenAlex","book-chapter",33,3.39855818743563
-"AFA","OpenAlex","book",30,3.08959835221421
-"AFA","OpenAlex","reference-entry",5,0.514933058702369
-"AFA","OpenAlex","book-review",4,0.411946446961895
-"AFA","OpenAlex","dissertation",3,0.308959835221421
-"AFA","OpenAlex","editorial",3,0.308959835221421
-"AFA","OpenAlex","other",3,0.308959835221421
-"AFA","OpenAlex","data-paper",2,0.205973223480947
-"AFA","OpenAlex","letter",2,0.205973223480947
-"AFA","OpenAlex","report",2,0.205973223480947
-"AFA","Zotero","journalArticle",1063,58.3424807903403
+"AFA","OpenAlex","article",829,80.0966183574879
+"AFA","OpenAlex","review",69,6.66666666666667
+"AFA","OpenAlex","book",56,5.41062801932367
+"AFA","OpenAlex","book-chapter",48,4.63768115942029
+"AFA","OpenAlex","report",8,0.772946859903382
+"AFA","OpenAlex","reference-entry",6,0.579710144927536
+"AFA","OpenAlex","book-review",4,0.386473429951691
+"AFA","OpenAlex","other",4,0.386473429951691
+"AFA","OpenAlex","editorial",3,0.289855072463768
+"AFA","OpenAlex","data-paper",2,0.193236714975845
+"AFA","OpenAlex","dissertation",2,0.193236714975845
+"AFA","OpenAlex","letter",2,0.193236714975845
+"AFA","OpenAlex","preprint",2,0.193236714975845
+"AFA","Zotero","journalArticle",1062,58.2875960482986
 "AFA","Zotero","report",471,25.8507135016465
-"AFA","Zotero","bookSection",128,7.02524698133919
+"AFA","Zotero","bookSection",129,7.0801317233809
 "AFA","Zotero","book",101,5.54335894621295
 "AFA","Zotero","dataset",13,0.713501646542261
 "AFA","Zotero","conferencePaper",11,0.603732162458836
@@ -73,59 +73,58 @@
 "AFA","Zotero","preprint",2,0.109769484083425
 "AFA","Zotero","computerProgram",1,0.0548847420417124
 "AFA","Zotero","magazineArticle",1,0.0548847420417124
-"AMA","OpenAlex","article",2115,84.3974461292897
-"AMA","OpenAlex","review",197,7.86113328012769
-"AMA","OpenAlex","book-chapter",86,3.4317637669593
-"AMA","OpenAlex","book",42,1.67597765363128
-"AMA","OpenAlex","book-review",21,0.837988826815642
-"AMA","OpenAlex","editorial",16,0.638467677573823
-"AMA","OpenAlex","other",6,0.239425379090184
-"AMA","OpenAlex","letter",4,0.159616919393456
-"AMA","OpenAlex","reference-entry",4,0.159616919393456
-"AMA","OpenAlex","report",3,0.119712689545092
-"AMA","OpenAlex","conference-paper",2,0.0798084596967279
-"AMA","OpenAlex","data-paper",2,0.0798084596967279
-"AMA","OpenAlex","dataset",2,0.0798084596967279
-"AMA","OpenAlex","dissertation",2,0.0798084596967279
-"AMA","OpenAlex","erratum",2,0.0798084596967279
-"AMA","OpenAlex","paratext",1,0.0399042298483639
-"AMA","OpenAlex","preprint",1,0.0399042298483639
-"AMA","Zotero","journalArticle",2554,70.7479224376731
-"AMA","Zotero","report",464,12.8531855955679
-"AMA","Zotero","book",293,8.11634349030471
-"AMA","Zotero","bookSection",247,6.8421052631579
+"AMA","OpenAlex","article",2162,82.2053231939164
+"AMA","OpenAlex","review",201,7.6425855513308
+"AMA","OpenAlex","book-chapter",127,4.82889733840304
+"AMA","OpenAlex","book",66,2.50950570342205
+"AMA","OpenAlex","editorial",16,0.608365019011407
+"AMA","OpenAlex","book-review",14,0.532319391634981
+"AMA","OpenAlex","report",14,0.532319391634981
+"AMA","OpenAlex","other",8,0.304182509505703
+"AMA","OpenAlex","dissertation",4,0.152091254752852
+"AMA","OpenAlex","dataset",3,0.114068441064639
+"AMA","OpenAlex","letter",3,0.114068441064639
+"AMA","OpenAlex","preprint",3,0.114068441064639
+"AMA","OpenAlex","reference-entry",3,0.114068441064639
+"AMA","OpenAlex","conference-paper",2,0.0760456273764259
+"AMA","OpenAlex","data-paper",2,0.0760456273764259
+"AMA","OpenAlex","erratum",2,0.0760456273764259
+"AMA","Zotero","journalArticle",2552,70.6925207756233
+"AMA","Zotero","report",462,12.797783933518
+"AMA","Zotero","book",292,8.08864265927978
+"AMA","Zotero","bookSection",251,6.95290858725762
 "AMA","Zotero","dataset",12,0.332409972299169
 "AMA","Zotero","conferencePaper",9,0.249307479224377
 "AMA","Zotero","document",9,0.249307479224377
-"AMA","Zotero","thesis",6,0.166204986149584
+"AMA","Zotero","thesis",7,0.193905817174515
 "AMA","Zotero","manuscript",5,0.138504155124654
 "AMA","Zotero","webpage",5,0.138504155124654
 "AMA","Zotero","magazineArticle",2,0.0554016620498615
 "AMA","Zotero","preprint",2,0.0554016620498615
 "AMA","Zotero","computerProgram",1,0.0277008310249307
 "AMA","Zotero","newspaperArticle",1,0.0277008310249307
-"APA","OpenAlex","article",1375,83.5866261398176
-"APA","OpenAlex","review",118,7.17325227963526
-"APA","OpenAlex","book-chapter",50,3.03951367781155
-"APA","OpenAlex","book",45,2.7355623100304
-"APA","OpenAlex","reference-entry",15,0.911854103343465
-"APA","OpenAlex","editorial",8,0.486322188449848
-"APA","OpenAlex","report",8,0.486322188449848
-"APA","OpenAlex","letter",6,0.364741641337386
-"APA","OpenAlex","book-review",4,0.243161094224924
-"APA","OpenAlex","other",3,0.182370820668693
-"APA","OpenAlex","preprint",3,0.182370820668693
-"APA","OpenAlex","conference-paper",2,0.121580547112462
-"APA","OpenAlex","dissertation",2,0.121580547112462
-"APA","OpenAlex","erratum",2,0.121580547112462
-"APA","OpenAlex","paratext",2,0.121580547112462
-"APA","OpenAlex","data-paper",1,0.060790273556231
-"APA","OpenAlex","dataset",1,0.060790273556231
-"APA","Zotero","journalArticle",1881,59.6763959390863
-"APA","Zotero","report",525,16.6560913705584
-"APA","Zotero","book",445,14.1180203045685
-"APA","Zotero","bookSection",196,6.21827411167513
-"APA","Zotero","manuscript",55,1.74492385786802
+"APA","OpenAlex","article",1486,79.4652406417112
+"APA","OpenAlex","review",130,6.95187165775401
+"APA","OpenAlex","book-chapter",83,4.43850267379679
+"APA","OpenAlex","book",81,4.33155080213904
+"APA","OpenAlex","report",29,1.55080213903743
+"APA","OpenAlex","reference-entry",22,1.17647058823529
+"APA","OpenAlex","editorial",9,0.481283422459893
+"APA","OpenAlex","preprint",7,0.374331550802139
+"APA","OpenAlex","dissertation",5,0.267379679144385
+"APA","OpenAlex","letter",5,0.267379679144385
+"APA","OpenAlex","conference-paper",3,0.160427807486631
+"APA","OpenAlex","other",3,0.160427807486631
+"APA","OpenAlex","book-review",2,0.106951871657754
+"APA","OpenAlex","paratext",2,0.106951871657754
+"APA","OpenAlex","data-paper",1,0.053475935828877
+"APA","OpenAlex","dataset",1,0.053475935828877
+"APA","OpenAlex","erratum",1,0.053475935828877
+"APA","Zotero","journalArticle",1879,59.6129441624365
+"APA","Zotero","report",526,16.6878172588832
+"APA","Zotero","book",442,14.0228426395939
+"APA","Zotero","bookSection",201,6.37690355329949
+"APA","Zotero","manuscript",54,1.71319796954315
 "APA","Zotero","conferencePaper",32,1.01522842639594
 "APA","Zotero","dataset",5,0.158629441624365
 "APA","Zotero","document",5,0.158629441624365
@@ -134,27 +133,26 @@
 "APA","Zotero","webpage",2,0.0634517766497462
 "APA","Zotero","newspaperArticle",1,0.0317258883248731
 "APA","Zotero","presentation",1,0.0317258883248731
-"ECA","OpenAlex","article",2387,84.6754168144732
-"ECA","OpenAlex","review",198,7.02376729336644
-"ECA","OpenAlex","book-chapter",75,2.66051791415396
-"ECA","OpenAlex","book",74,2.62504434196524
-"ECA","OpenAlex","book-review",23,0.815892160340546
-"ECA","OpenAlex","editorial",18,0.638524299396949
-"ECA","OpenAlex","reference-entry",13,0.461156438453352
-"ECA","OpenAlex","other",6,0.212841433132316
-"ECA","OpenAlex","report",5,0.177367860943597
-"ECA","OpenAlex","erratum",4,0.141894288754878
-"ECA","OpenAlex","dissertation",3,0.106420716566158
-"ECA","OpenAlex","preprint",3,0.106420716566158
-"ECA","OpenAlex","conference-paper",2,0.0709471443774388
-"ECA","OpenAlex","data-paper",2,0.0709471443774388
-"ECA","OpenAlex","dataset",2,0.0709471443774388
-"ECA","OpenAlex","letter",2,0.0709471443774388
-"ECA","OpenAlex","paratext",2,0.0709471443774388
-"ECA","Zotero","journalArticle",2946,67.4604991985345
-"ECA","Zotero","book",616,14.1057934508816
+"ECA","OpenAlex","article",2441,83.7105624142661
+"ECA","OpenAlex","review",203,6.96159122085048
+"ECA","OpenAlex","book-chapter",110,3.77229080932785
+"ECA","OpenAlex","book",86,2.94924554183813
+"ECA","OpenAlex","editorial",20,0.685871056241427
+"ECA","OpenAlex","book-review",15,0.51440329218107
+"ECA","OpenAlex","reference-entry",10,0.342935528120713
+"ECA","OpenAlex","report",7,0.240054869684499
+"ECA","OpenAlex","dissertation",5,0.171467764060357
+"ECA","OpenAlex","erratum",4,0.137174211248285
+"ECA","OpenAlex","other",4,0.137174211248285
+"ECA","OpenAlex","preprint",4,0.137174211248285
+"ECA","OpenAlex","conference-paper",2,0.0685871056241427
+"ECA","OpenAlex","data-paper",2,0.0685871056241427
+"ECA","OpenAlex","letter",2,0.0685871056241427
+"ECA","OpenAlex","dataset",1,0.0342935528120713
+"ECA","Zotero","journalArticle",2945,67.4376001831921
+"ECA","Zotero","book",615,14.0828944355393
 "ECA","Zotero","report",464,10.6251431188459
-"ECA","Zotero","bookSection",254,5.81634989695443
+"ECA","Zotero","bookSection",256,5.86214792763911
 "ECA","Zotero","conferencePaper",39,0.893061598351271
 "ECA","Zotero","thesis",19,0.435081291504465
 "ECA","Zotero","manuscript",18,0.412182276162125
@@ -162,56 +160,56 @@
 "ECA","Zotero","document",3,0.0686970460270208
 "ECA","Zotero","map",1,0.0228990153423403
 "ECA","Zotero","webpage",1,0.0228990153423403
-"LDR","OpenAlex","article",2550,80.9010152284264
-"LDR","OpenAlex","review",242,7.67766497461929
-"LDR","OpenAlex","book-chapter",140,4.44162436548223
-"LDR","OpenAlex","book",77,2.44289340101523
-"LDR","OpenAlex","book-review",40,1.26903553299492
-"LDR","OpenAlex","editorial",34,1.07868020304569
-"LDR","OpenAlex","report",20,0.634517766497462
-"LDR","OpenAlex","other",18,0.571065989847716
-"LDR","OpenAlex","conference-paper",9,0.285532994923858
+"LDR","OpenAlex","article",2551,80.9327411167513
+"LDR","OpenAlex","review",243,7.70939086294416
+"LDR","OpenAlex","book-chapter",144,4.56852791878173
+"LDR","OpenAlex","book",86,2.72842639593909
+"LDR","OpenAlex","book-review",36,1.14213197969543
+"LDR","OpenAlex","editorial",32,1.01522842639594
+"LDR","OpenAlex","report",21,0.666243654822335
+"LDR","OpenAlex","other",17,0.539340101522843
 "LDR","OpenAlex","preprint",7,0.222081218274112
-"LDR","OpenAlex","reference-entry",6,0.190355329949239
-"LDR","OpenAlex","dissertation",3,0.0951776649746193
+"LDR","OpenAlex","conference-paper",6,0.190355329949239
+"LDR","OpenAlex","dataset",2,0.0634517766497462
 "LDR","OpenAlex","letter",2,0.0634517766497462
+"LDR","OpenAlex","reference-entry",2,0.0634517766497462
 "LDR","OpenAlex","conference-abstract",1,0.0317258883248731
 "LDR","OpenAlex","data-paper",1,0.0317258883248731
-"LDR","OpenAlex","dataset",1,0.0317258883248731
 "LDR","OpenAlex","erratum",1,0.0317258883248731
-"LDR","Zotero","journalArticle",3123,73.2410881801126
-"LDR","Zotero","book",479,11.233583489681
-"LDR","Zotero","report",337,7.90337711069418
-"LDR","Zotero","bookSection",220,5.15947467166979
-"LDR","Zotero","conferencePaper",41,0.961538461538462
-"LDR","Zotero","manuscript",39,0.914634146341463
-"LDR","Zotero","thesis",9,0.211069418386492
-"LDR","Zotero","webpage",7,0.164165103189493
-"LDR","Zotero","document",6,0.140712945590994
-"LDR","Zotero","videoRecording",2,0.0469043151969981
-"LDR","Zotero","blogPost",1,0.0234521575984991
-"GA1","OpenAlex","article",4990,85.0374914792093
-"GA1","OpenAlex","review",540,9.20245398773006
-"GA1","OpenAlex","book",100,1.70415814587594
-"GA1","OpenAlex","book-chapter",96,1.6359918200409
-"GA1","OpenAlex","editorial",54,0.920245398773006
-"GA1","OpenAlex","other",19,0.323790047716428
-"GA1","OpenAlex","book-review",13,0.221540558963872
-"GA1","OpenAlex","conference-paper",10,0.170415814587594
-"GA1","OpenAlex","letter",10,0.170415814587594
-"GA1","OpenAlex","reference-entry",9,0.153374233128834
-"GA1","OpenAlex","preprint",8,0.136332651670075
-"GA1","OpenAlex","report",7,0.119291070211316
-"GA1","OpenAlex","erratum",6,0.102249488752556
-"GA1","OpenAlex","data-paper",2,0.0340831629175187
-"GA1","OpenAlex","dissertation",2,0.0340831629175187
-"GA1","OpenAlex","dataset",1,0.0170415814587594
-"GA1","OpenAlex","paratext",1,0.0170415814587594
-"GA1","Zotero","journalArticle",6091,76.3953342531042
-"GA1","Zotero","book",892,11.1877586855638
-"GA1","Zotero","bookSection",351,4.40235795810862
+"LDR","Zotero","journalArticle",3119,73.1644381890687
+"LDR","Zotero","book",479,11.2362186253812
+"LDR","Zotero","report",335,7.85831574008914
+"LDR","Zotero","bookSection",223,5.23105794041755
+"LDR","Zotero","conferencePaper",41,0.961764015951208
+"LDR","Zotero","manuscript",39,0.91484869809993
+"LDR","Zotero","thesis",9,0.211118930330753
+"LDR","Zotero","webpage",9,0.211118930330753
+"LDR","Zotero","document",6,0.140745953553835
+"LDR","Zotero","videoRecording",2,0.0469153178512784
+"LDR","Zotero","blogPost",1,0.0234576589256392
+"GA1","OpenAlex","article",5105,81.4714331311842
+"GA1","OpenAlex","review",567,9.04883498244494
+"GA1","OpenAlex","book",215,3.43121608681775
+"GA1","OpenAlex","book-chapter",215,3.43121608681775
+"GA1","OpenAlex","editorial",57,0.909671241621449
+"GA1","OpenAlex","report",23,0.36706032556655
+"GA1","OpenAlex","preprint",17,0.27130545802745
+"GA1","OpenAlex","conference-paper",13,0.20746887966805
+"GA1","OpenAlex","other",13,0.20746887966805
+"GA1","OpenAlex","book-review",12,0.1915097350782
+"GA1","OpenAlex","letter",10,0.1595914458985
+"GA1","OpenAlex","reference-entry",7,0.11171401212895
+"GA1","OpenAlex","erratum",4,0.0638365783593999
+"GA1","OpenAlex","dissertation",3,0.04787743376955
+"GA1","OpenAlex","data-paper",2,0.0319182891797
+"GA1","OpenAlex","conference-abstract",1,0.01595914458985
+"GA1","OpenAlex","dataset",1,0.01595914458985
+"GA1","OpenAlex","paratext",1,0.01595914458985
+"GA1","Zotero","journalArticle",6096,76.4580459049291
+"GA1","Zotero","book",881,11.049793051549
+"GA1","Zotero","bookSection",355,4.45252727956854
 "GA1","Zotero","document",250,3.13558259124545
-"GA1","Zotero","report",189,2.37050043898156
+"GA1","Zotero","report",191,2.39558509971153
 "GA1","Zotero","webpage",98,1.22914837576822
 "GA1","Zotero","manuscript",48,0.602031857519127
 "GA1","Zotero","conferencePaper",31,0.388812241314436
@@ -259,26 +257,27 @@
 "IPCC","Zotero","report",40,3.05576776165011
 "IPCC","Zotero","webpage",6,0.458365164247517
 "IPCC","Zotero","conferencePaper",2,0.152788388082506
-"SUA","OpenAlex","article",2653,88.4333333333333
-"SUA","OpenAlex","review",179,5.96666666666667
-"SUA","OpenAlex","book-chapter",68,2.26666666666667
-"SUA","OpenAlex","book",30,1
-"SUA","OpenAlex","editorial",16,0.533333333333333
-"SUA","OpenAlex","reference-entry",14,0.466666666666667
-"SUA","OpenAlex","other",12,0.4
-"SUA","OpenAlex","conference-paper",7,0.233333333333333
-"SUA","OpenAlex","report",7,0.233333333333333
-"SUA","OpenAlex","erratum",3,0.1
-"SUA","OpenAlex","letter",3,0.1
-"SUA","OpenAlex","data-paper",2,0.0666666666666667
-"SUA","OpenAlex","paratext",2,0.0666666666666667
-"SUA","OpenAlex","preprint",2,0.0666666666666667
-"SUA","OpenAlex","book-review",1,0.0333333333333333
-"SUA","OpenAlex","dataset",1,0.0333333333333333
-"SUA","Zotero","journalArticle",4739,75.7391721272175
+"SUA","OpenAlex","article",3756,85.2280462899932
+"SUA","OpenAlex","review",269,6.10392557295212
+"SUA","OpenAlex","book-chapter",172,3.90288177898797
+"SUA","OpenAlex","book",109,2.47333787156796
+"SUA","OpenAlex","editorial",26,0.589970501474926
+"SUA","OpenAlex","report",18,0.408441116405718
+"SUA","OpenAlex","conference-paper",10,0.22691173133651
+"SUA","OpenAlex","letter",8,0.181529385069208
+"SUA","OpenAlex","other",8,0.181529385069208
+"SUA","OpenAlex","preprint",8,0.181529385069208
+"SUA","OpenAlex","reference-entry",8,0.181529385069208
+"SUA","OpenAlex","dissertation",3,0.068073519400953
+"SUA","OpenAlex","erratum",3,0.068073519400953
+"SUA","OpenAlex","paratext",3,0.068073519400953
+"SUA","OpenAlex","book-review",2,0.045382346267302
+"SUA","OpenAlex","data-paper",2,0.045382346267302
+"SUA","OpenAlex","dataset",2,0.045382346267302
+"SUA","Zotero","journalArticle",4735,75.6752437270257
 "SUA","Zotero","book",579,9.25363592776091
-"SUA","Zotero","bookSection",347,5.54578871663737
-"SUA","Zotero","report",242,3.867668211603
+"SUA","Zotero","bookSection",351,5.60971711682915
+"SUA","Zotero","report",243,3.88365031165095
 "SUA","Zotero","document",162,2.5891002077673
 "SUA","Zotero","webpage",58,0.926961802780885
 "SUA","Zotero","conferencePaper",40,0.639284001917852
@@ -286,31 +285,31 @@
 "SUA","Zotero","email",23,0.367588301102765
 "SUA","Zotero","newspaperArticle",19,0.30365990091098
 "SUA","Zotero","presentation",8,0.12785680038357
-"SUA","Zotero","dataset",4,0.0639284001917852
 "SUA","Zotero","blogPost",3,0.0479463001438389
+"SUA","Zotero","dataset",3,0.0479463001438389
 "SUA","Zotero","magazineArticle",2,0.0319642000958926
 "SUA","Zotero","manuscript",2,0.0319642000958926
 "SUA","Zotero","artwork",1,0.0159821000479463
 "SUA","Zotero","encyclopediaArticle",1,0.0159821000479463
 "SUA","Zotero","statute",1,0.0159821000479463
-"VA","OpenAlex","article",1708,84.9328692192939
-"VA","OpenAlex","review",140,6.9617105917454
-"VA","OpenAlex","book-chapter",63,3.13276976628543
-"VA","OpenAlex","book",51,2.5360517155644
-"VA","OpenAlex","editorial",22,1.09398309298856
-"VA","OpenAlex","reference-entry",8,0.397812033814023
-"VA","OpenAlex","preprint",6,0.298359025360517
-"VA","OpenAlex","book-review",3,0.149179512680259
-"VA","OpenAlex","other",3,0.149179512680259
-"VA","OpenAlex","conference-paper",2,0.0994530084535057
-"VA","OpenAlex","dissertation",2,0.0994530084535057
-"VA","OpenAlex","dataset",1,0.0497265042267529
-"VA","OpenAlex","letter",1,0.0497265042267529
-"VA","OpenAlex","report",1,0.0497265042267529
+"VA","OpenAlex","article",1774,80.7832422586521
+"VA","OpenAlex","review",144,6.55737704918033
+"VA","OpenAlex","book-chapter",116,5.28233151183971
+"VA","OpenAlex","book",108,4.91803278688525
+"VA","OpenAlex","editorial",21,0.956284153005464
+"VA","OpenAlex","preprint",9,0.40983606557377
+"VA","OpenAlex","report",9,0.40983606557377
+"VA","OpenAlex","book-review",5,0.227686703096539
+"VA","OpenAlex","other",3,0.136612021857924
+"VA","OpenAlex","conference-paper",2,0.0910746812386157
+"VA","OpenAlex","dissertation",2,0.0910746812386157
+"VA","OpenAlex","conference-abstract",1,0.0455373406193078
+"VA","OpenAlex","letter",1,0.0455373406193078
+"VA","OpenAlex","reference-entry",1,0.0455373406193078
 "VA","Zotero","journalArticle",2251,72.4027018333869
-"VA","Zotero","book",338,10.8716629141203
-"VA","Zotero","report",213,6.85107751688646
-"VA","Zotero","bookSection",181,5.8218076551946
+"VA","Zotero","book",337,10.8394982309424
+"VA","Zotero","report",212,6.81891283370859
+"VA","Zotero","bookSection",183,5.88613702155034
 "VA","Zotero","webpage",48,1.54390479253779
 "VA","Zotero","document",46,1.47957542618205
 "VA","Zotero","conferencePaper",11,0.353811514956578
@@ -319,27 +318,28 @@
 "VA","Zotero","newspaperArticle",3,0.0964940495336121
 "VA","Zotero","bill",1,0.0321646831778707
 "VA","Zotero","dataset",1,0.0321646831778707
-"IAS","OpenAlex","article",3408,83.8789072114201
-"IAS","OpenAlex","review",332,8.17130199360079
-"IAS","OpenAlex","book-chapter",148,3.64262859955698
-"IAS","OpenAlex","book",55,1.35367954713266
-"IAS","OpenAlex","editorial",23,0.566084174255476
-"IAS","OpenAlex","conference-paper",21,0.516859463450652
-"IAS","OpenAlex","other",21,0.516859463450652
-"IAS","OpenAlex","report",11,0.270735909426532
-"IAS","OpenAlex","letter",10,0.24612355402412
-"IAS","OpenAlex","dataset",8,0.196898843219296
-"IAS","OpenAlex","reference-entry",8,0.196898843219296
-"IAS","OpenAlex","data-paper",7,0.172286487816884
-"IAS","OpenAlex","preprint",5,0.12306177701206
-"IAS","OpenAlex","dissertation",2,0.049224710804824
-"IAS","OpenAlex","book-review",1,0.024612355402412
-"IAS","OpenAlex","conference-abstract",1,0.024612355402412
-"IAS","OpenAlex","erratum",1,0.024612355402412
-"IAS","OpenAlex","paratext",1,0.024612355402412
+"IAS","OpenAlex","article",3525,79.6250282358256
+"IAS","OpenAlex","review",338,7.63496724644229
+"IAS","OpenAlex","book-chapter",232,5.24056923424441
+"IAS","OpenAlex","book",122,2.7558165800768
+"IAS","OpenAlex","report",87,1.96521346284165
+"IAS","OpenAlex","conference-paper",45,1.01648972215948
+"IAS","OpenAlex","editorial",23,0.519539191325954
+"IAS","OpenAlex","letter",10,0.225886604924328
+"IAS","OpenAlex","dataset",8,0.180709283939462
+"IAS","OpenAlex","dissertation",8,0.180709283939462
+"IAS","OpenAlex","data-paper",7,0.15812062344703
+"IAS","OpenAlex","other",7,0.15812062344703
+"IAS","OpenAlex","preprint",5,0.112943302462164
+"IAS","OpenAlex","reference-entry",4,0.0903546419697312
+"IAS","OpenAlex","book-review",2,0.0451773209848656
+"IAS","OpenAlex","conference-abstract",1,0.0225886604924328
+"IAS","OpenAlex","erratum",1,0.0225886604924328
+"IAS","OpenAlex","paratext",1,0.0225886604924328
+"IAS","OpenAlex","peer-review",1,0.0225886604924328
 "IAS","Zotero","journalArticle",4157,79.4533639143731
-"IAS","Zotero","bookSection",305,5.82951070336391
-"IAS","Zotero","book",244,4.66360856269113
+"IAS","Zotero","bookSection",306,5.84862385321101
+"IAS","Zotero","book",243,4.64449541284404
 "IAS","Zotero","report",237,4.52981651376147
 "IAS","Zotero","webpage",97,1.8539755351682
 "IAS","Zotero","conferencePaper",83,1.58639143730887
@@ -372,28 +372,129 @@
 "NFF","Zotero","magazineArticle",2,0.649350649350649
 "NFF","Zotero","webpage",2,0.649350649350649
 "NFF","Zotero","conferencePaper",1,0.324675324675325
-"NXS","OpenAlex","article",4089,78.6346153846154
-"NXS","OpenAlex","review",599,11.5192307692308
-"NXS","OpenAlex","book-chapter",217,4.17307692307692
-"NXS","OpenAlex","book",135,2.59615384615385
-"NXS","OpenAlex","editorial",51,0.980769230769231
-"NXS","OpenAlex","report",27,0.519230769230769
-"NXS","OpenAlex","conference-paper",20,0.384615384615385
-"NXS","OpenAlex","other",14,0.269230769230769
-"NXS","OpenAlex","preprint",14,0.269230769230769
-"NXS","OpenAlex","letter",9,0.173076923076923
-"NXS","OpenAlex","data-paper",7,0.134615384615385
-"NXS","OpenAlex","reference-entry",6,0.115384615384615
-"NXS","OpenAlex","erratum",4,0.0769230769230769
-"NXS","OpenAlex","dataset",3,0.0576923076923077
-"NXS","OpenAlex","paratext",2,0.0384615384615385
-"NXS","OpenAlex","book-review",1,0.0192307692307692
-"NXS","OpenAlex","conference-abstract",1,0.0192307692307692
-"NXS","OpenAlex","dissertation",1,0.0192307692307692
-"NXS","Zotero","journalArticle",5047,76.0204850128031
+"TCA","OpenAlex","article",1498,76.978417266187
+"TCA","OpenAlex","review",144,7.39979445015416
+"TCA","OpenAlex","book-chapter",118,6.06372045220966
+"TCA","OpenAlex","book",103,5.2929085303186
+"TCA","OpenAlex","editorial",27,1.38746145940391
+"TCA","OpenAlex","report",23,1.18191161356629
+"TCA","OpenAlex","preprint",14,0.719424460431655
+"TCA","OpenAlex","conference-paper",9,0.462487153134635
+"TCA","OpenAlex","dissertation",3,0.154162384378212
+"TCA","OpenAlex","book-review",2,0.102774922918808
+"TCA","OpenAlex","other",2,0.102774922918808
+"TCA","OpenAlex","paratext",2,0.102774922918808
+"TCA","OpenAlex","erratum",1,0.0513874614594039
+"TCA","Zotero","journalArticle",1803,64.8327939590075
+"TCA","Zotero","book",275,9.88852930600503
+"TCA","Zotero","webpage",243,8.7378640776699
+"TCA","Zotero","report",164,5.89715929521755
+"TCA","Zotero","bookSection",132,4.74649406688242
+"TCA","Zotero","blogPost",78,2.80474649406688
+"TCA","Zotero","videoRecording",17,0.611290902553039
+"TCA","Zotero","document",16,0.575332614167566
+"TCA","Zotero","thesis",13,0.467457749011147
+"TCA","Zotero","newspaperArticle",10,0.359582883854729
+"TCA","Zotero","conferencePaper",9,0.323624595469256
+"TCA","Zotero","encyclopediaArticle",7,0.25170801869831
+"TCA","Zotero","preprint",7,0.25170801869831
+"TCA","Zotero","dataset",5,0.179791441927364
+"TCA","Zotero","presentation",1,0.0359582883854729
+"TCA","Zotero","statute",1,0.0359582883854729
+"BBA","OpenAlex","article",892,80.2880288028803
+"BBA","OpenAlex","review",91,8.19081908190819
+"BBA","OpenAlex","book",40,3.6003600360036
+"BBA","OpenAlex","book-chapter",35,3.15031503150315
+"BBA","OpenAlex","preprint",14,1.26012601260126
+"BBA","OpenAlex","report",14,1.26012601260126
+"BBA","OpenAlex","editorial",8,0.72007200720072
+"BBA","OpenAlex","conference-paper",7,0.63006300630063
+"BBA","OpenAlex","other",4,0.36003600360036
+"BBA","OpenAlex","data-paper",3,0.27002700270027
+"BBA","OpenAlex","book-review",1,0.09000900090009
+"BBA","OpenAlex","letter",1,0.09000900090009
+"BBA","OpenAlex","reference-entry",1,0.09000900090009
+"BBA","Zotero","journalArticle",1082,56.9174118884797
+"BBA","Zotero","report",380,19.9894792214624
+"BBA","Zotero","webpage",159,8.36401893740137
+"BBA","Zotero","document",123,6.47027880063125
+"BBA","Zotero","book",72,3.78748027354024
+"BBA","Zotero","bookSection",44,2.31457127827459
+"BBA","Zotero","preprint",14,0.736454497632825
+"BBA","Zotero","standard",9,0.47343503419253
+"BBA","Zotero","thesis",6,0.315623356128354
+"BBA","Zotero","conferencePaper",5,0.263019463440295
+"BBA","Zotero","blogPost",2,0.105207785376118
+"BBA","Zotero","statute",2,0.105207785376118
+"BBA","Zotero","forumPost",1,0.0526038926880589
+"BBA","Zotero","magazineArticle",1,0.0526038926880589
+"BBA","Zotero","manuscript",1,0.0526038926880589
+"ILK","OpenAlex","article",6237,81.8074501573977
+"ILK","OpenAlex","review",452,5.9286463798531
+"ILK","OpenAlex","book-chapter",367,4.81374606505771
+"ILK","OpenAlex","book",275,3.60703043022036
+"ILK","OpenAlex","editorial",53,0.695173137460651
+"ILK","OpenAlex","report",49,0.642707240293809
+"ILK","OpenAlex","conference-paper",42,0.550891920251836
+"ILK","OpenAlex","book-review",37,0.485309548793284
+"ILK","OpenAlex","preprint",24,0.314795383001049
+"ILK","OpenAlex","reference-entry",22,0.288562434417629
+"ILK","OpenAlex","other",20,0.262329485834208
+"ILK","OpenAlex","dissertation",13,0.170514165792235
+"ILK","OpenAlex","erratum",8,0.104931794333683
+"ILK","OpenAlex","letter",6,0.0786988457502623
+"ILK","OpenAlex","paratext",6,0.0786988457502623
+"ILK","OpenAlex","conference-abstract",4,0.0524658971668416
+"ILK","OpenAlex","data-paper",4,0.0524658971668416
+"ILK","OpenAlex","dataset",4,0.0524658971668416
+"ILK","OpenAlex","peer-review",1,0.0131164742917104
+"ILK","Zotero","journalArticle",8116,65.8926686693188
+"ILK","Zotero","book",1195,9.70203783388812
+"ILK","Zotero","report",1194,9.69391897377608
+"ILK","Zotero","bookSection",805,6.53568239019242
+"ILK","Zotero","document",388,3.15011772347162
+"ILK","Zotero","webpage",162,1.31525533815052
+"ILK","Zotero","thesis",91,0.738816270195665
+"ILK","Zotero","conferencePaper",77,0.625152228627101
+"ILK","Zotero","videoRecording",71,0.576439067954859
+"ILK","Zotero","preprint",59,0.479012746610376
+"ILK","Zotero","blogPost",48,0.389705285377933
+"ILK","Zotero","newspaperArticle",32,0.259803523585289
+"ILK","Zotero","manuscript",16,0.129901761792644
+"ILK","Zotero","dataset",13,0.105545181456524
+"ILK","Zotero","presentation",12,0.0974263213444832
+"ILK","Zotero","magazineArticle",11,0.089307461232443
+"ILK","Zotero","artwork",9,0.0730697410083624
+"ILK","Zotero","map",6,0.0487131606722416
+"ILK","Zotero","statute",6,0.0487131606722416
+"ILK","Zotero","letter",2,0.0162377202240805
+"ILK","Zotero","audioRecording",1,0.00811886011204027
+"ILK","Zotero","encyclopediaArticle",1,0.00811886011204027
+"ILK","Zotero","forumPost",1,0.00811886011204027
+"ILK","Zotero","hearing",1,0.00811886011204027
+"NXS","OpenAlex","article",4148,76.6161802733653
+"NXS","OpenAlex","review",606,11.193202807536
+"NXS","OpenAlex","book-chapter",281,5.19024750646472
+"NXS","OpenAlex","book",188,3.47247875877355
+"NXS","OpenAlex","report",53,0.978943479867011
+"NXS","OpenAlex","editorial",52,0.960472848171407
+"NXS","OpenAlex","conference-paper",20,0.36941263391208
+"NXS","OpenAlex","preprint",17,0.314000738825268
+"NXS","OpenAlex","other",15,0.27705947543406
+"NXS","OpenAlex","letter",9,0.166235685260436
+"NXS","OpenAlex","data-paper",7,0.129294421869228
+"NXS","OpenAlex","reference-entry",4,0.073882526782416
+"NXS","OpenAlex","dataset",3,0.055411895086812
+"NXS","OpenAlex","erratum",3,0.055411895086812
+"NXS","OpenAlex","book-review",2,0.036941263391208
+"NXS","OpenAlex","conference-abstract",2,0.036941263391208
+"NXS","OpenAlex","dissertation",2,0.036941263391208
+"NXS","OpenAlex","paratext",1,0.018470631695604
+"NXS","OpenAlex","standard",1,0.018470631695604
+"NXS","Zotero","journalArticle",5046,76.0054225033891
 "NXS","Zotero","report",464,6.98900436812773
-"NXS","Zotero","book",352,5.30200331375207
-"NXS","Zotero","bookSection",344,5.18150323843952
+"NXS","Zotero","book",351,5.286940804338
+"NXS","Zotero","bookSection",346,5.21162825726766
 "NXS","Zotero","webpage",210,3.16312697695436
 "NXS","Zotero","document",73,1.09956318722699
 "NXS","Zotero","dataset",29,0.436812773007983
@@ -410,149 +511,50 @@
 "NXS","Zotero","case",2,0.0301250188281368
 "NXS","Zotero","bill",1,0.0150625094140684
 "NXS","Zotero","dictionaryEntry",1,0.0150625094140684
-"TCA","OpenAlex","article",1454,80.242825607064
-"TCA","OpenAlex","review",142,7.83664459161148
-"TCA","OpenAlex","book-chapter",87,4.80132450331126
-"TCA","OpenAlex","book",53,2.92494481236203
-"TCA","OpenAlex","editorial",27,1.49006622516556
-"TCA","OpenAlex","report",14,0.772626931567329
-"TCA","OpenAlex","preprint",12,0.662251655629139
-"TCA","OpenAlex","conference-paper",7,0.386313465783664
-"TCA","OpenAlex","reference-entry",7,0.386313465783664
-"TCA","OpenAlex","other",4,0.22075055187638
-"TCA","OpenAlex","paratext",2,0.11037527593819
-"TCA","OpenAlex","book-review",1,0.0551876379690949
-"TCA","OpenAlex","dissertation",1,0.0551876379690949
-"TCA","OpenAlex","erratum",1,0.0551876379690949
-"TCA","Zotero","journalArticle",1804,64.868752247393
-"TCA","Zotero","book",275,9.88852930600503
-"TCA","Zotero","webpage",243,8.7378640776699
-"TCA","Zotero","report",164,5.89715929521755
-"TCA","Zotero","bookSection",132,4.74649406688242
-"TCA","Zotero","blogPost",78,2.80474649406688
-"TCA","Zotero","videoRecording",17,0.611290902553039
-"TCA","Zotero","document",16,0.575332614167566
-"TCA","Zotero","thesis",12,0.431499460625674
-"TCA","Zotero","newspaperArticle",10,0.359582883854729
-"TCA","Zotero","conferencePaper",9,0.323624595469256
-"TCA","Zotero","encyclopediaArticle",7,0.25170801869831
-"TCA","Zotero","preprint",7,0.25170801869831
-"TCA","Zotero","dataset",5,0.179791441927364
-"TCA","Zotero","presentation",1,0.0359582883854729
-"TCA","Zotero","statute",1,0.0359582883854729
-"BBA","OpenAlex","article",860,81.9047619047619
-"BBA","OpenAlex","review",89,8.47619047619048
-"BBA","OpenAlex","book-chapter",29,2.76190476190476
-"BBA","OpenAlex","book",28,2.66666666666667
-"BBA","OpenAlex","report",13,1.23809523809524
-"BBA","OpenAlex","preprint",9,0.857142857142857
-"BBA","OpenAlex","editorial",8,0.761904761904762
-"BBA","OpenAlex","other",4,0.380952380952381
-"BBA","OpenAlex","conference-paper",3,0.285714285714286
-"BBA","OpenAlex","data-paper",3,0.285714285714286
-"BBA","OpenAlex","reference-entry",2,0.19047619047619
-"BBA","OpenAlex","letter",1,0.0952380952380952
-"BBA","OpenAlex","paratext",1,0.0952380952380952
-"BBA","Zotero","journalArticle",1082,56.9174118884797
-"BBA","Zotero","report",380,19.9894792214624
-"BBA","Zotero","webpage",159,8.36401893740137
-"BBA","Zotero","document",123,6.47027880063125
-"BBA","Zotero","book",72,3.78748027354024
-"BBA","Zotero","bookSection",44,2.31457127827459
-"BBA","Zotero","preprint",14,0.736454497632825
-"BBA","Zotero","standard",9,0.47343503419253
-"BBA","Zotero","thesis",6,0.315623356128354
-"BBA","Zotero","conferencePaper",5,0.263019463440295
-"BBA","Zotero","blogPost",2,0.105207785376118
-"BBA","Zotero","statute",2,0.105207785376118
-"BBA","Zotero","forumPost",1,0.0526038926880589
-"BBA","Zotero","magazineArticle",1,0.0526038926880589
-"BBA","Zotero","manuscript",1,0.0526038926880589
-"ILK","OpenAlex","article",5813,83.664363845711
-"ILK","OpenAlex","review",348,5.00863557858376
-"ILK","OpenAlex","book-chapter",306,4.40414507772021
-"ILK","OpenAlex","book",224,3.22394933793898
-"ILK","OpenAlex","editorial",51,0.734024179620035
-"ILK","OpenAlex","conference-paper",43,0.6188831318365
-"ILK","OpenAlex","report",40,0.575705238917674
-"ILK","OpenAlex","book-review",30,0.431778929188256
-"ILK","OpenAlex","reference-entry",20,0.287852619458837
-"ILK","OpenAlex","preprint",19,0.273459988485895
-"ILK","OpenAlex","other",18,0.259067357512953
-"ILK","OpenAlex","dissertation",9,0.129533678756477
-"ILK","OpenAlex","erratum",7,0.100748416810593
-"ILK","OpenAlex","letter",5,0.0719631548647093
-"ILK","OpenAlex","paratext",5,0.0719631548647093
-"ILK","OpenAlex","dataset",4,0.0575705238917674
-"ILK","OpenAlex","data-paper",3,0.0431778929188256
-"ILK","OpenAlex","conference-abstract",2,0.0287852619458837
-"ILK","OpenAlex","peer-review",1,0.0143926309729419
-"ILK","Zotero","journalArticle",7505,68.6328303612254
-"ILK","Zotero","book",964,8.81572930955647
-"ILK","Zotero","report",928,8.48651120256059
-"ILK","Zotero","bookSection",628,5.74302697759488
-"ILK","Zotero","document",363,3.3196159122085
-"ILK","Zotero","webpage",150,1.37174211248285
-"ILK","Zotero","videoRecording",68,0.62185642432556
-"ILK","Zotero","thesis",66,0.603566529492455
-"ILK","Zotero","conferencePaper",63,0.576131687242798
-"ILK","Zotero","preprint",51,0.46639231824417
-"ILK","Zotero","blogPost",46,0.420667581161408
-"ILK","Zotero","newspaperArticle",32,0.292638317329675
-"ILK","Zotero","manuscript",16,0.146319158664838
-"ILK","Zotero","dataset",13,0.118884316415181
-"ILK","Zotero","presentation",12,0.109739368998628
-"ILK","Zotero","artwork",8,0.0731595793324188
-"ILK","Zotero","statute",6,0.0548696844993141
-"ILK","Zotero","magazineArticle",5,0.0457247370827618
-"ILK","Zotero","map",5,0.0457247370827618
-"ILK","Zotero","letter",2,0.0182898948331047
-"ILK","Zotero","audioRecording",1,0.00914494741655236
-"ILK","Zotero","encyclopediaArticle",1,0.00914494741655236
-"ILK","Zotero","forumPost",1,0.00914494741655236
-"ILK","Zotero","hearing",1,0.00914494741655236
-"All Assessments","OpenAlex","article",26644,83.9974779319042
-"All Assessments","OpenAlex","review",2318,7.30769230769231
-"All Assessments","OpenAlex","book-chapter",1062,3.34804539722573
-"All Assessments","OpenAlex","book",687,2.16582597730139
-"All Assessments","OpenAlex","editorial",263,0.829129886506936
-"All Assessments","OpenAlex","book-review",129,0.406683480453972
-"All Assessments","OpenAlex","other",118,0.372005044136192
-"All Assessments","OpenAlex","report",105,0.331021437578815
-"All Assessments","OpenAlex","reference-entry",97,0.305800756620429
-"All Assessments","OpenAlex","conference-paper",92,0.290037831021438
-"All Assessments","OpenAlex","preprint",70,0.220680958385876
-"All Assessments","OpenAlex","letter",45,0.141866330390921
-"All Assessments","OpenAlex","erratum",25,0.0788146279949559
-"All Assessments","OpenAlex","data-paper",21,0.0662042875157629
-"All Assessments","OpenAlex","dataset",19,0.0598991172761665
-"All Assessments","OpenAlex","paratext",13,0.040983606557377
-"All Assessments","OpenAlex","dissertation",9,0.0283732660781841
-"All Assessments","OpenAlex","conference-abstract",3,0.0094577553593947
-"All Assessments","Zotero","journalArticle",34599,69.6858006042296
-"All Assessments","Zotero","book",4885,9.83887210473313
-"All Assessments","Zotero","report",4409,8.88016112789527
-"All Assessments","Zotero","bookSection",2818,5.67573011077543
-"All Assessments","Zotero","webpage",948,1.90936555891239
-"All Assessments","Zotero","document",787,1.58509566968781
-"All Assessments","Zotero","conferencePaper",351,0.706948640483384
-"All Assessments","Zotero","manuscript",185,0.372608257804632
-"All Assessments","Zotero","thesis",170,0.342396777442095
-"All Assessments","Zotero","blogPost",130,0.261832829808661
-"All Assessments","Zotero","dataset",93,0.187311178247734
-"All Assessments","Zotero","presentation",59,0.118831822759315
-"All Assessments","Zotero","newspaperArticle",48,0.0966767371601208
-"All Assessments","Zotero","preprint",48,0.0966767371601208
-"All Assessments","Zotero","videoRecording",41,0.0825780463242699
-"All Assessments","Zotero","email",23,0.0463242698892246
-"All Assessments","Zotero","magazineArticle",15,0.0302114803625378
-"All Assessments","Zotero","statute",10,0.0201409869083585
-"All Assessments","Zotero","standard",9,0.0181268882175227
-"All Assessments","Zotero","encyclopediaArticle",8,0.0161127895266868
-"All Assessments","Zotero","artwork",3,0.00604229607250755
-"All Assessments","Zotero","bill",3,0.00604229607250755
-"All Assessments","Zotero","case",3,0.00604229607250755
-"All Assessments","Zotero","computerProgram",2,0.0040281973816717
-"All Assessments","Zotero","dictionaryEntry",1,0.00201409869083585
-"All Assessments","Zotero","forumPost",1,0.00201409869083585
-"All Assessments","Zotero","map",1,0.00201409869083585
+"All Assessments","OpenAlex","article",28111,81.504783995361
+"All Assessments","OpenAlex","review",2411,6.99043200927805
+"All Assessments","OpenAlex","book-chapter",1624,4.70861119164975
+"All Assessments","OpenAlex","book",1152,3.34009857929835
+"All Assessments","OpenAlex","editorial",270,0.78283560452305
+"All Assessments","OpenAlex","report",268,0.777036822267324
+"All Assessments","OpenAlex","conference-paper",124,0.35952449985503
+"All Assessments","OpenAlex","book-review",110,0.318933024064946
+"All Assessments","OpenAlex","preprint",106,0.307335459553494
+"All Assessments","OpenAlex","other",85,0.246448245868368
+"All Assessments","OpenAlex","reference-entry",66,0.191359814438968
+"All Assessments","OpenAlex","letter",48,0.139170774137431
+"All Assessments","OpenAlex","dissertation",34,0.0985792983473471
+"All Assessments","OpenAlex","erratum",22,0.0637866048129893
+"All Assessments","OpenAlex","data-paper",21,0.0608872136851261
+"All Assessments","OpenAlex","dataset",21,0.0608872136851261
+"All Assessments","OpenAlex","paratext",9,0.0260945201507683
+"All Assessments","OpenAlex","conference-abstract",6,0.0173963467671789
+"All Assessments","OpenAlex","peer-review",1,0.00289939112786315
+"All Assessments","OpenAlex","standard",1,0.00289939112786315
+"All Assessments","Zotero","journalArticle",34044,69.6794793073806
+"All Assessments","Zotero","book",4721,9.66269597609399
+"All Assessments","Zotero","report",4376,8.95656801342666
+"All Assessments","Zotero","bookSection",2786,5.70223914200336
+"All Assessments","Zotero","webpage",944,1.93212984567522
+"All Assessments","Zotero","document",788,1.61283720168652
+"All Assessments","Zotero","conferencePaper",348,0.71226820582095
+"All Assessments","Zotero","manuscript",184,0.376601580089238
+"All Assessments","Zotero","thesis",172,0.352040607474723
+"All Assessments","Zotero","blogPost",130,0.266077203323918
+"All Assessments","Zotero","dataset",93,0.190347537762495
+"All Assessments","Zotero","presentation",59,0.120758115354701
+"All Assessments","Zotero","newspaperArticle",48,0.0982438904580621
+"All Assessments","Zotero","preprint",45,0.0921036473044333
+"All Assessments","Zotero","videoRecording",41,0.0839166564329281
+"All Assessments","Zotero","email",23,0.0470751975111548
+"All Assessments","Zotero","magazineArticle",15,0.0307012157681444
+"All Assessments","Zotero","statute",10,0.0204674771787629
+"All Assessments","Zotero","standard",9,0.0184207294608867
+"All Assessments","Zotero","encyclopediaArticle",8,0.0163739817430104
+"All Assessments","Zotero","artwork",3,0.00614024315362888
+"All Assessments","Zotero","bill",3,0.00614024315362888
+"All Assessments","Zotero","case",3,0.00614024315362888
+"All Assessments","Zotero","computerProgram",2,0.00409349543575259
+"All Assessments","Zotero","dictionaryEntry",1,0.00204674771787629
+"All Assessments","Zotero","forumPost",1,0.00204674771787629
+"All Assessments","Zotero","map",1,0.00204674771787629

@@ -36,10 +36,10 @@ groups:
   - {name: VA,   id: 2345372, year: 2022, in_total: true, title: "Methodological assessment of the diverse values and valuation of nature"}
   - {name: IAS,  id: 2352922, year: 2023, in_total: true, title: "Assessment on invasive alien species and their control"}
   - {name: NFF,  id: 4937409, year: 2023, in_total: true, title: "Nature Futures Framework"}
-  - {name: NXS,  id: 4596166, year: 2024, in_total: true, title: "Thematic assessment of the interlinkages among biodiversity, water, food and health (nexus assessment)"}
   - {name: TCA,  id: 4589462, year: 2024, in_total: true, title: "Transformative change assessment"}
-  - {name: BBA,  id: 5081872, year: 2025, in_total: true, title: "Methodological assessment of the impact and dependence of business on biodiversity and nature's contributions to people (business and biodiversity assessment)"}
+  - {name: BBA,  id: 5081872, year: null, in_total: true, title: null}
   - {name: ILK,  id: 2344322, year: null, in_total: false, title: "Indigenous and local knowledge library (references of several assessments)"}
+  - {name: NXS,  id: 4596166, year: null, in_total: true, title: null}
 
 # Metrics, one function each in R/met_<name>.R; one target and one report
 # section each, in this order.

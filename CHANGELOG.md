@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
+
+- Snapshot of IPBES.LiteratureReport v0.8.0. openalexPro 0.20.0 (0.14.1 is no longer on r-universe); `RemoteSubdir` removed from openalexStandard in `renv.lock`, as Posit Connect Cloud applies it to the r-universe package and fails.
+- App redeployed to Posit Connect Cloud as a new, public app (Publisher config `Literature use in IPBES-LBUE`).
+- App: the sidebar shows the version (`VERSION`, now deployed with the app) and when the results were computed.
+- Overlap of references: new table `references`, one row per reference (author, year, title, DOI or Zotero key), with the number of assessments citing it and their names, most widely cited first; in the app limited to the references cited in the selected assessments.
+- Fix: reading the OpenAlex works failed with snapshot v0.8.0 (new field `contributor_roles` in `authorships` in some groups); only the fields the metrics use are kept.
 
 - Author countries: as a map (new default) or bars, and for all or only the corresponding authors.
 - New metrics: funders (top funders; funder countries as a map), funded works (one, several or no funder), institution types (education, facility, government, ...), topics (OpenAlex primary topic as domain, field, subfield or topic; heatmap of the 30 largest across the assessments), keywords (heatmap of the 30 largest), field-weighted citation impact (boxplot, world average marked).
