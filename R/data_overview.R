@@ -20,8 +20,19 @@
 #' assessments counts once; references without DOI cannot be matched across
 #' libraries and count per assessment. The LOD references are added up.
 #'
+#' **Duplicates.** For one assessment, `references` counts every Zotero item,
+#' also items with the same DOI as another item of the library (the same work
+#' entered twice). The Zotero side of the metrics counts them in the same way.
+#' For All Assessments, a DOI counts once, also when one library holds it
+#' twice. The OpenAlex side has one work per DOI and assessment, so there each
+#' work counts once.
+#'
 #' Columns:
-#' - `references`: Zotero items (references of the assessment);
+#' - `references`: Zotero items (references of the assessment); for All
+#'   Assessments the distinct references (by DOI where there is one);
+#' - `duplicates`: of these, items whose DOI is also in another item of the
+#'   library; for All Assessments the items left out because their DOI is
+#'   already counted (in the same or another library);
 #' - `in_lod`, `pc_lod`: references in the LOD (empty without LOD), and their
 #'   number as share of the Zotero references. It can be above 100 %: the LOD
 #'   lists all references of the report, also some that are not (or no longer)
@@ -40,8 +51,17 @@ data_overview <- function(
   snapshot
 ) {
   g <- data$groups
-  zotero <- with_all(dplyr::select(data$zotero, group, item_id, doi), g, id = "item_id") |>
-    dplyr::summarise(references = dplyr::n(), with_doi = sum(!is.na(doi)), .by = group)
+  z <- dplyr::select(data$zotero, group, item_id, doi)
+  zotero <- with_all(z, g, id = "item_id") |>
+    dplyr::summarise(
+      references = dplyr::n(),
+      duplicates = sum(duplicated(item_id)),
+      with_doi = sum(!is.na(doi)),
+      .by = group
+    )
+  # All Assessments: items of the included libraries not counted
+  zotero$duplicates[zotero$group == "All Assessments"] <-
+    sum(z$group %in% g$group[g$in_total]) - zotero$references[zotero$group == "All Assessments"]
   works <- with_all(dplyr::select(data$works, group, id), g, id = "id") |>
     dplyr::count(group, name = "in_openalex")
   lod <- data$lod$references |>
@@ -62,7 +82,7 @@ data_overview <- function(
       zotero_downloaded = c(downloaded, NA)[match(group, c(g$group, "All Assessments"))]
     ) |>
     dplyr::select(
-      group, references, in_lod, pc_lod, in_openalex, pc_openalex, with_doi, pc_doi,
+      group, references, duplicates, in_lod, pc_lod, in_openalex, pc_openalex, with_doi, pc_doi,
       zotero_downloaded
     ) |>
     dplyr::arrange(group)

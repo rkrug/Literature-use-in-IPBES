@@ -8,6 +8,10 @@ for (f in list.files("R", "\\.R$", full.names = TRUE)) source(f)
 metrics <- targets::tar_read(metrics)
 snapshot <- targets::tar_read(snapshot)
 overview <- targets::tar_read(overview)
+# shown in the sidebar, to see which version is deployed: app version and the
+# time the results were computed (last tar_make() that changed them)
+version <- readLines("VERSION", warn = FALSE)[1]
+computed <- format(targets::tar_meta(metrics, time)$time, "%Y-%m-%d %H:%M %Z")
 choices <- levels(metrics[[1]]$summary$group)
 
 # full names of the assessments, shown on mouse over in the selectors
@@ -25,7 +29,9 @@ sources <- c("OpenAlex", "Zotero")
 
 # metrics drawn as one bar per assessment: any number of assessments can be
 # selected (check boxes instead of the two sides)
-multi_tabs <- c("met_bib_overlap", "met_bib_oa", "met_bib_sdgs", "met_bib_nodoi", "met_use_citations")
+multi_tabs <- c(
+  "met_bib_overlap", "met_bib_oa", "met_bib_sdgs", "met_bib_institution_types", "met_bib_funded",
+  "met_bib_topics", "met_bib_keywords", "met_bib_fwci", "met_bib_nodoi", "met_use_citations")
 multi_js <- paste0("[", paste0("'", multi_tabs, "'", collapse = ","), "].includes(input.tab)")
 
 # options of a plot function: its arguments with a choice of values as default,
@@ -154,6 +160,7 @@ ui <- bslib::page_navbar(
     ),
     shiny::p(
       shiny::tags$small(
+        "Version ", version, ", results of ", computed, ". ",
         "Snapshot of ", snapshot$date, ". IPBES.LiteratureReport ",
         substr(snapshot$report_repository$commit, 1, 7), ", LOD ",
         substr(snapshot$lod$commit, 1, 7), "."
@@ -204,7 +211,8 @@ server <- function(input, output, session) {
       has_text <- !is.null(p$mapping$text) || any(vapply(p$layers, function(l) !is.null(l$mapping$text), TRUE))
       plotly::ggplotly(p, tooltip = if (has_text) "text" else "all") |>
         # small legend, so that long ones (19 SDG entries) fit without scrolling
-        plotly::layout(legend = list(font = list(size = 9), tracegroupgap = 0, itemsizing = "constant"))
+        plotly::layout(legend = list(font = list(size = 9), tracegroupgap = 0, itemsizing = "constant")) |>
+        (\(w) if (isTRUE(attr(p, "mirror"))) mirror_panels(w) else w)()
     })
     for (t in names(Filter(is.data.frame, metrics[[m]]))) local({
       t <- t

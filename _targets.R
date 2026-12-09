@@ -37,8 +37,12 @@ list(
     read_works_all(groups)
   }),
   tar_target(lod, read_lod(grep("\\.ttl$", snapshot_files, value = TRUE))),
+  tar_target(funders, {
+    snapshot
+    read_funders()
+  }),
 
-  tar_target(data, list(groups = groups, zotero = zotero, works = works, lod = lod)),
+  tar_target(data, list(groups = groups, zotero = zotero, works = works, lod = lod, funders = funders)),
 
   metric_targets,
   tar_target_raw(

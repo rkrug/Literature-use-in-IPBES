@@ -15,7 +15,10 @@ read_zotero <- function(
     files,
     arrow::read_csv_arrow,
     col_names = cols,
-    col_types = arrow::schema(stats::setNames(rep(list(arrow::string()), length(cols)), cols)),
+    col_types = arrow::schema(stats::setNames(
+      rep(list(arrow::string()), length(cols)),
+      cols
+    )),
     skip = 1,
     na = character()
   ) |>
@@ -36,7 +39,11 @@ read_groups <- function(
     group = vapply(config$groups, `[[`, "", "name"),
     group_id = vapply(config$groups, function(g) as.character(g$id), ""),
     in_total = vapply(config$groups, `[[`, TRUE, "in_total"),
-    title = vapply(config$groups, function(g) if (is.null(g$title)) g$name else g$title, "")
+    title = vapply(
+      config$groups,
+      function(g) if (is.null(g$title)) g$name else g$title,
+      ""
+    )
   ) |>
     dplyr::mutate(folder = paste0("IPBES_", group, "_", group_id))
 }
@@ -65,12 +72,19 @@ read_zotero_all <- function(
   lapply(seq_len(nrow(groups)), function(i) {
     z <- read_zotero(file.path(dir, "zotero_groups", groups$folder[i]))
     names(z) <- make.names(names(z), unique = TRUE)
-    z$doi <- tolower(openalexPro::extract_doi(z$DOI, non_doi_value = NA_character_, what = "doi"))
+    z$doi <- tolower(openalexPro::extract_doi(
+      z$DOI,
+      non_doi_value = NA_character_,
+      what = "doi"
+    ))
     check <- file.path(dir, "doi_check", paste0(groups$folder[i], ".rds"))
     if (file.exists(check)) {
       alias <- readRDS(check)
       alias <- alias[alias$found %in% TRUE & alias$oa_doi != alias$doi, ]
-      z$doi <- dplyr::coalesce(tolower(alias$oa_doi[match(z$doi, alias$doi)]), z$doi)
+      z$doi <- dplyr::coalesce(
+        tolower(alias$oa_doi[match(z$doi, alias$doi)]),
+        z$doi
+      )
     }
     z <- z[!z$Item.Type %in% c("annotation", "note", "attachment"), ]
     dplyr::mutate(
@@ -97,23 +111,46 @@ read_zotero_all <- function(
 #'   `cited_by_count`, `percentile` (citation percentile among works of the
 #'   same year and field, 0-1), `top_1`, `top_10` (in the top 1 % / 10 %),
 #'   `sdgs` (SDGs assigned by OpenAlex: `id`, `score`, `display_name`, highest
-#'   score first), `authorships`, `funders`.
+#'   score first), `fwci` (field-weighted citation impact), `domain`, `field`,
+#'   `subfield`, `topic` (names of the primary topic and its parents),
+#'   `keywords` (`display_name`, `score`), `authorships`, `funders`.
 read_works_all <- function(
   groups,
   dir = "input/snapshot"
 ) {
   lapply(seq_len(nrow(groups)), function(i) {
-    w <- arrow::open_dataset(file.path(dir, "zotero_works", groups$folder[i])) |>
+    w <- arrow::open_dataset(file.path(
+      dir,
+      "zotero_works",
+      groups$folder[i]
+    )) |>
       dplyr::select(
-        id, doi, title, publication_year, type, language, open_access, primary_location,
-        cited_by_count, citation_normalized_percentile, sustainable_development_goals,
-        authorships, funders
+        id,
+        doi,
+        title,
+        publication_year,
+        type,
+        language,
+        open_access,
+        primary_location,
+        cited_by_count,
+        citation_normalized_percentile,
+        sustainable_development_goals,
+        fwci,
+        primary_topic,
+        keywords,
+        authorships,
+        funders
       ) |>
       dplyr::collect()
     tibble::tibble(
       group = groups$group[i],
       id = w$id,
-      doi = tolower(openalexPro::extract_doi(w$doi, non_doi_value = NA_character_, what = "doi")),
+      doi = tolower(openalexPro::extract_doi(
+        w$doi,
+        non_doi_value = NA_character_,
+        what = "doi"
+      )),
       title = w$title,
       year = as.integer(w$publication_year),
       type = w$type,
@@ -128,14 +165,71 @@ read_works_all <- function(
       top_10 = w$citation_normalized_percentile$is_in_top_10_percent,
       # same column order in all groups (the parquet files differ)
       sdgs = lapply(w$sustainable_development_goals, function(x) {
-        if (is.null(x)) NULL else tibble::as_tibble(x)[c("id", "score", "display_name")]
+        if (is.null(x)) {
+          NULL
+        } else {
+          tibble::as_tibble(x)[c("id", "score", "display_name")]
+        }
       }),
-      authorships = w$authorships,
+      fwci = as.numeric(w$fwci),
+      domain = w$primary_topic$domain$display_name,
+      field = w$primary_topic$field$display_name,
+      subfield = w$primary_topic$subfield$display_name,
+      topic = w$primary_topic$display_name,
+      keywords = lapply(w$keywords, function(x) {
+        if (is.null(x)) {
+          NULL
+        } else {
+          tibble::as_tibble(x)[c("display_name", "score")]
+        }
+      }),
+      # only the fields the metrics use: newer OpenAlex data adds fields
+      # (contributor_roles), which bind_rows() cannot combine with older groups
+      authorships = lapply(w$authorships, function(x) {
+        if (is.null(x)) {
+          NULL
+        } else {
+          tibble::as_tibble(x)[c(
+            "author",
+            "institutions",
+            "countries",
+            "is_corresponding"
+          )]
+        }
+      }),
       funders = w$funders
     ) |>
       dplyr::distinct(id, .keep_all = TRUE)
   }) |>
     dplyr::bind_rows()
+}
+
+#' Funders of the works, with their country
+#'
+#' Looked up in OpenAlex by `update_snapshot()` (the works give only the
+#' funder's id and name). An older snapshot without the lookup gives an empty
+#' table: funder countries are then unknown.
+#'
+#' @param dir The snapshot directory.
+#'
+#' @return A tibble with `funder_id`, `funder`, `country` (ISO 3166-1
+#'   alpha-2).
+read_funders <- function(
+  dir = "input/snapshot"
+) {
+  file <- file.path(dir, "funders.csv")
+  if (!file.exists(file)) {
+    warning(
+      "No funders.csv in the snapshot: run update_snapshot() for funder countries."
+    )
+    return(tibble::tibble(
+      funder_id = character(),
+      funder = character(),
+      country = character()
+    ))
+  }
+  utils::read.csv(file, colClasses = "character", na.strings = "") |>
+    tibble::as_tibble()
 }
 
 #' Add "All Assessments" to per-group rows
@@ -157,7 +251,11 @@ with_all <- function(
 ) {
   all <- x[x$group %in% groups$group[groups$in_total], ]
   if (!is.null(id)) {
-    all <- dplyr::distinct(all, dplyr::across(dplyr::all_of(id)), .keep_all = TRUE)
+    all <- dplyr::distinct(
+      all,
+      dplyr::across(dplyr::all_of(id)),
+      .keep_all = TRUE
+    )
   }
   all$group <- "All Assessments"
   x <- dplyr::bind_rows(x, all)

@@ -8,6 +8,7 @@ title = "Literature use in IPBES"
 files = [
     "/app.R",
     "/renv.lock",
+    "/VERSION",
     "/R",
     "/_targets/meta/meta",
     "/_targets/objects/metrics",
