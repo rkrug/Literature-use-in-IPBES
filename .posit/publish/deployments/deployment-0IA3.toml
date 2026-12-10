@@ -10,8 +10,8 @@ id = "01a25a69-0b67-89bf-8e00-2c24aff3bfbc"
 dashboard_url = "https://connect.posit.cloud/ipbes-data/content/01a25a69-0b67-89bf-8e00-2c24aff3bfbc"
 direct_url = "https://01a25a69-0b67-89bf-8e00-2c24aff3bfbc.share.connect.posit.cloud"
 logs_url = "https://connect.posit.cloud/ipbes-data/content/01a25a69-0b67-89bf-8e00-2c24aff3bfbc/history"
-deployed_at = "2026-12-10T14:32:07.965Z"
-bundle_id = "01a2605d-e563-760a-2fa8-e198a8955b09"
+deployed_at = "2026-12-10T14:56:12.581Z"
+bundle_id = "01a26073-f10e-2ab9-9a6d-2053ceeb120a"
 files = [
     ".posit/publish/Literature use in IPBES-LBUE.toml",
     ".posit/publish/deployments/deployment-0IA3.toml",
