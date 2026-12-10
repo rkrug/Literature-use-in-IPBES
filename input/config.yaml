@@ -60,6 +60,7 @@ metrics:
   - met_bib_years
   - met_bib_types
   - met_bib_authors
+  - met_bib_cited_authors
   - met_bib_language
   - met_bib_theses
   - met_bib_nodoi

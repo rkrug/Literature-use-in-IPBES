@@ -216,6 +216,10 @@ euler_plot <- function(
 
 #' UpSet chart: references per combination of sets, largest first
 #'
+#' Each bar counts the references in exactly the marked sets and in none of
+#' the other selected; the total of each set (all its references, also those
+#' in other sets) is given with its name.
+#'
 #' @inheritParams euler_plot
 #' @param top Number of combinations shown.
 upset_plot <- function(
@@ -225,6 +229,8 @@ upset_plot <- function(
   top = 30
 ) {
   k <- length(sets)
+  # totals over all combinations, before keeping the largest
+  total <- vapply(seq_len(k), function(i) sum(combos$n[vapply(combos$members, function(m) i %in% m, TRUE)]), 1)
   combos <- utils::head(combos[order(-combos$n), ], top)
   combos$x <- seq_len(nrow(combos))
   combos$text <- paste0(combos$label, ": ", combos$n, " ", unit)
@@ -241,9 +247,9 @@ upset_plot <- function(
     ggplot2::geom_segment(data = lines, ggplot2::aes(x = x, xend = x, y = ymin, yend = ymax)) +
     ggplot2::geom_point(data = dots, ggplot2::aes(x, y, colour = member, text = text), size = 2.5) +
     ggplot2::scale_colour_manual(values = c("TRUE" = "black", "FALSE" = "grey85"), guide = "none") +
-    ggplot2::scale_y_continuous(breaks = c(breaks, -seq_len(k) * h), labels = c(breaks, sets)) +
+    ggplot2::scale_y_continuous(breaks = c(breaks, -seq_len(k) * h), labels = c(breaks, paste0(sets, " (", format(total, big.mark = ",", trim = TRUE), ")"))) +
     ggplot2::labs(
-      x = paste("Combinations:", unit, "in exactly these of the selected"),
+      x = paste("Bars:", unit, "in exactly the marked assessments and in none of the other selected; total of each in brackets"),
       y = paste0(toupper(substr(unit, 1, 1)), substring(unit, 2))
     ) +
     ggplot2::theme(axis.text.x = ggplot2::element_blank(), axis.ticks.x = ggplot2::element_blank())

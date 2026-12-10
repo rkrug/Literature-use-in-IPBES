@@ -2,7 +2,8 @@
 #'
 #' For internal use: differences between the LOD files of the assessments, and
 #' problems in single files, to report to the LOD maintainers. A tab of the
-#' app, not part of the report.
+#' local app only: not in the report, and not deployed (the target
+#' `lod_checks` is not in the app's Posit file list).
 #'
 #' Checks:
 #' - **No LOD:** an assessment counted in All Assessments has no LOD file.

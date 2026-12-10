@@ -90,8 +90,9 @@ info_tab <- function() {
   )
 }
 
-# Internal: inconsistencies in the LOD (check_lod()), not in the report
-lod_checks <- targets::tar_read(lod_checks)
+# Internal: inconsistencies in the LOD (check_lod()); only where the target
+# exists, i.e. not in the deployed app, whose files do not include it
+lod_checks <- if (file.exists("_targets/objects/lod_checks")) targets::tar_read(lod_checks)
 lod_tab <- function() {
   doc <- strsplit(metric_doc("check_lod"), "\n")[[1]]
   s <- lod_checks$summary
@@ -104,7 +105,7 @@ lod_tab <- function() {
   bslib::nav_panel(
     "LOD checks",
     value = "lod_checks",
-    shiny::p(shiny::em("Internal: for the LOD maintainers, not in the report.")),
+    shiny::p(shiny::em("Internal: for the LOD maintainers; not in the report or the deployed app.")),
     bslib::card(
       bslib::card_header("Findings per assessment (red: to fix or check)"),
       DT::datatable(
@@ -123,6 +124,24 @@ lod_tab <- function() {
     ),
     bslib::card(bslib::card_header("Checks"), shiny::markdown(doc[-1]))
   )
+}
+
+# legend entries of plots with several mapped aesthetics: plotly names them
+# "(CLA,ECA,1)"; shown as "CLA · ECA"
+legend_names <- function(w) {
+  w <- plotly::plotly_build(w)
+  merged <- vapply(w$x$data, function(t) !is.null(t$name) && grepl("^\\(.*\\)$", t$name), TRUE)
+  if (!any(merged)) return(w)
+  w$x$data <- lapply(w$x$data, function(t) {
+    if (!is.null(t$name) && grepl("^\\(.*\\)$", t$name)) {
+      parts <- strsplit(sub("^\\((.*)\\)$", "\\1", t$name), ",")[[1]]
+      t$name <- paste(setdiff(parts, c("1", "NA")), collapse = " · ")
+    }
+    t
+  })
+  # the merged title ("Role<br>Expert in") would not fit the entries
+  w$x$layout$legend$title$text <- NULL
+  w
 }
 
 has_source <- function(m) any(vapply(metrics[[m]], function(t) is.data.frame(t) && "source" %in% names(t), TRUE))
@@ -205,8 +224,7 @@ ui <- bslib::page_navbar(
     )
   ),
   info_tab(),
-  lod_tab(),
-  !!!lapply(names(metrics), metric_tab)
+  !!!c(if (!is.null(lod_checks)) list(lod_tab()), lapply(names(metrics), metric_tab))
 )
 
 server <- function(input, output, session) {
@@ -251,7 +269,8 @@ server <- function(input, output, session) {
       plotly::ggplotly(p, tooltip = if (has_text) "text" else "all") |>
         # small legend, so that long ones (19 SDG entries) fit without scrolling
         plotly::layout(legend = list(font = list(size = 9), tracegroupgap = 0, itemsizing = "constant")) |>
-        (\(w) if (isTRUE(attr(p, "mirror"))) mirror_panels(w) else w)()
+        (\(w) if (isTRUE(attr(p, "mirror"))) mirror_panels(w) else w)() |>
+        legend_names()
     })
     for (t in names(Filter(is.data.frame, metrics[[m]]))) local({
       t <- t

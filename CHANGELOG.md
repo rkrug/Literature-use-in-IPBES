@@ -1,13 +1,21 @@
 # Changelog
 
+## 0.2.3
+
+- New metric most cited authors (`met_bib_cited_authors`, OpenAlex authors of the references): the 100 most cited authors per assessment, with their roles in IPBES assessments (LOD; matched by first and last name), shown as the top 20 bars with, left in the same rows, a matrix of the assessments (columns, in order of time) giving the author's roles there (abbreviations, coloured by the highest role; the citing assessment's column shaded) and a filter of the roles shown; table `own_authors` with the share of references that have an author of the citing assessment, and of any assessment.
+- The LOD checks tab is again in the local app only (not deployed).
+- App: legend entries of figures with several mapped aesthetics read "CLA · ECA" instead of plotly's "(CLA,ECA,1)".
+- Citations in the assessment: counted by subchapters or by chapters (subchapters are divided to different depths in different assessments, chapters compare better); new views of the 20 most cited references of the selected assessments, and of their OpenAlex citations by how often the assessment cites them; `items` gains `author`, `chapters` and `cited_by_count`, `summary` gains `mean_chapters` and `several_chapters`.
+
 ## 0.2.2
 
 - The Nature Futures Framework (NFF) is no longer counted in All Assessments (`in_total: false`), as it is not an assessment.
 - The Info tab of the app and the Data section of the report name the groups left out of All Assessments at the top.
 - New metric authors of the assessments (`met_use_experts`, from the LOD): co-chairs, CLAs, LAs, CAs, fellows and review editors of the assessments counted in All Assessments, as roles per assessment, overlap of the people between assessments (Euler/UpSet), or a Sankey of the people in more than one assessment, from their role in one to their role in the next, in order of time; check boxes select the roles shown. People are matched by name, as the LOD identifiers differ between assessments; PPA and SCM have no name fields (name from the identifier).
 - App: a plot function can return a plotly figure (used as it is, without `ggplotly()`): the Sankey, whose nodes can be moved and whose links are highlighted on mouse over.
-- Internal tab "LOD checks" in the app (target `lod_checks`, `check_lod()`): inconsistencies of the LOD per assessment (identifier formats, role labels, chapter formats, missing roles and names, `//items/` links, references not in Zotero, Zotero items not in the LOD, subchapters ending with a dot). Cells to fix or check are red. Not in the report.
+- Internal tab "LOD checks" in the local app (target `lod_checks`, `check_lod()`): inconsistencies of the LOD per assessment (identifier formats, role labels, chapter formats, missing roles and names, `//items/` links, references not in Zotero, Zotero items not in the LOD, subchapters ending with a dot). Cells to fix or check are red. Not in the report, and not deployed.
 - The overlap figure takes the unit it counts (`unit`), for its labels.
+- UpSet chart (overlap of references and of people): the total of each assessment next to its name, as the bars count only the references (people) in exactly the marked assessments.
 - `read_lod()`: keeps the Zotero link as written (`zotero`); its documentation said `country` is an ISO code, it is the country name.
 
 ## 0.2.1

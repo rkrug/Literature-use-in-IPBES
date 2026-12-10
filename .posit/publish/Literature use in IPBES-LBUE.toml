@@ -14,7 +14,6 @@ files = [
     "/_targets/objects/metrics",
     "/_targets/objects/snapshot",
     "/_targets/objects/overview",
-    "/_targets/objects/lod_checks",
     "/_targets/objects/groups",
     "/.posit/publish/Literature use in IPBES-LBUE.toml",
     "/.posit/publish/deployments/deployment-0IA3.toml",
