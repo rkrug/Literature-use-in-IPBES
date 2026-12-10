@@ -192,7 +192,10 @@ metric_tab <- function(m) {
 }
 
 ui <- bslib::page_navbar(
-  title = "Literature use in IPBES",
+  title = paste0(
+    "Literature use in IPBES (v", version, ", data ",
+    snapshot$report_repository$release %||% substr(snapshot$report_repository$commit, 1, 7), ")"
+  ),
   id = "tab",
   fillable = FALSE,
   header = shiny::tags$script(shiny::HTML(
