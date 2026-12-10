@@ -15,7 +15,8 @@
 #'
 #' "All Assessments" combines the assessments; left out are the groups with
 #' `in_total: false` in the configuration: the ILK library (which collects ILK
-#' references of several assessments) and the workshop reports (PAND, IPCC).
+#' references of several assessments), the workshop reports (PAND, IPCC) and
+#' the Nature Futures Framework (NFF), which is not an assessment.
 #' A reference with a DOI cited in several
 #' assessments counts once; references without DOI cannot be matched across
 #' libraries and count per assessment. The LOD references are added up.
@@ -46,6 +47,15 @@
 #' @param snapshot The snapshot manifest (download dates).
 #'
 #' @return A tibble with one row per group and All Assessments.
+# One sentence naming the groups left out of All Assessments (app and report).
+excluded_text <- function(groups) {
+  x <- groups[!groups$in_total, ]
+  paste0(
+    "**All Assessments** combines the assessments, without: ",
+    paste0(x$group, " (", x$title, ")", collapse = "; "), "."
+  )
+}
+
 data_overview <- function(
   data,
   snapshot

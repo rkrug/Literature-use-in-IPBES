@@ -7,11 +7,12 @@
 #'   reference is the Zotero item it is the same as
 #'   (`owl:sameAs <http://zotero.org/groups/<group_id>/items/<key>>`). The LOD
 #'   records in which subchapters a reference is cited, not how often within
-#'   one subchapter.
+#'   one subchapter. `zotero` is the link as written in the LOD, `group_id`
+#'   and `key` are taken from it.
 #' - `authors`: one row per person, role and chapter. Roles are coded in the
 #'   LOD as `cl` (coordinating lead author), `la` (lead author), `ca`
 #'   (contributing author), `fl` (fellow), `re` (review editor) and `cs`
-#'   (co-chair). `country` is the ISO 3166-1 alpha-3 code(s), `;`-separated.
+#'   (co-chair). `country` is the country name(s), `;`-separated.
 #'
 #' `group_id` of the authors is the Zotero group most of the report's
 #' references belong to.
@@ -39,6 +40,7 @@ read_lod <- function(
     references <- tibble::tibble(
       lod = basename(f),
       ref = zot$s,
+      zotero = zot$o,
       # some files have ".../groups/<id>//items/<key>"
       group_id = sub("^.*/groups/([0-9]+)/+items/.*$", "\\1", zot$o),
       key = sub("^.*/items/", "", zot$o)

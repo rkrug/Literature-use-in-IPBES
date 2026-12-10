@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.2
+
+- The Nature Futures Framework (NFF) is no longer counted in All Assessments (`in_total: false`), as it is not an assessment.
+- The Info tab of the app and the Data section of the report name the groups left out of All Assessments at the top.
+- New metric authors of the assessments (`met_use_experts`, from the LOD): co-chairs, CLAs, LAs, CAs, fellows and review editors of the assessments counted in All Assessments, as roles per assessment, overlap of the people between assessments (Euler/UpSet), or a Sankey of the people in more than one assessment, from their role in one to their role in the next, in order of time; check boxes select the roles shown. People are matched by name, as the LOD identifiers differ between assessments; PPA and SCM have no name fields (name from the identifier).
+- App: a plot function can return a plotly figure (used as it is, without `ggplotly()`): the Sankey, whose nodes can be moved and whose links are highlighted on mouse over.
+- Internal tab "LOD checks" in the app (target `lod_checks`, `check_lod()`): inconsistencies of the LOD per assessment (identifier formats, role labels, chapter formats, missing roles and names, `//items/` links, references not in Zotero, Zotero items not in the LOD, subchapters ending with a dot). Cells to fix or check are red. Not in the report.
+- The overlap figure takes the unit it counts (`unit`), for its labels.
+- `read_lod()`: keeps the Zotero link as written (`zotero`); its documentation said `country` is an ISO code, it is the country name.
+
 ## 0.2.1
 
 - Data overview: new column `duplicates` (Zotero items whose DOI is also in another item of the library; for All Assessments the items not counted because their DOI is already counted), and the definition explains that single assessments count every Zotero item while All Assessments counts each DOI once.

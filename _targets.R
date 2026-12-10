@@ -55,6 +55,9 @@ list(
   # depend on itself)
   tar_target(overview, data_overview(data, snapshot)),
 
+  # internal: inconsistencies in the LOD, a tab of the app (not in the report)
+  tar_target(lod_checks, check_lod(data)),
+
   tar_target(metric_code, file.path("R", c(paste0(metric_names, ".R"), "data_overview.R")), format = "file"),
   tar_target(report_files, c("input/supplement.qmd", "input/_metric.qmd"), format = "file"),
   tar_target(

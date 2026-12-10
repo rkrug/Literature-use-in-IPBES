@@ -74,10 +74,12 @@ met_bib_overlap <- function(
 #'   references only in that group (its single black dot; "All Assessments",
 #'   which contains the assessments, is not counted as a second group),
 #'   largest first.
+#' @param unit What is counted, for the labels (not an option of the app).
 plot_met_bib_overlap <- function(
   result,
   chart = c("Euler (Venn)" = "euler", "UpSet" = "upset"),
-  sort = c("None" = "none", "Size" = "size")
+  sort = c("None" = "none", "Size" = "size"),
+  unit = "references"
 ) {
   chart <- match.arg(chart)
   sort <- match.arg(sort)
@@ -101,7 +103,7 @@ plot_met_bib_overlap <- function(
     dplyr::count(key)
   combos$members <- lapply(strsplit(combos$key, ","), as.integer)
   combos$label <- vapply(combos$members, function(i) paste(sets[i], collapse = " & "), "")
-  if (chart == "euler" && length(sets) %in% 2:5) euler_plot(combos, sets) else upset_plot(combos, sets)
+  if (chart == "euler" && length(sets) %in% 2:5) euler_plot(combos, sets, unit) else upset_plot(combos, sets, unit)
 }
 
 #' Area-proportional Euler diagram of two to five sets
@@ -116,7 +118,8 @@ plot_met_bib_overlap <- function(
 #' @param sets Names of the sets.
 euler_plot <- function(
   combos,
-  sets
+  sets,
+  unit = "references"
 ) {
   k <- length(sets)
   total <- vapply(seq_len(k), function(i) sum(combos$n[vapply(combos$members, function(m) i %in% m, TRUE)]), 1)
@@ -159,7 +162,7 @@ euler_plot <- function(
   }, c(0, 0)))
   labels <- data.frame(
     x = pos[, 1], y = pos[, 2], n = combos$n,
-    text = paste0(combos$label, ifelse(lengths(combos$members) == 1, " only", ""), ": ", combos$n, " references")
+    text = paste0(combos$label, ifelse(lengths(combos$members) == 1, " only", ""), ": ", combos$n, " ", unit)
   )
   missing <- labels$n[is.na(labels$x) & labels$n > 0]
   labels <- labels[!is.na(labels$x), ]
@@ -184,11 +187,11 @@ euler_plot <- function(
     label = paste0(sets, " (", format(total, big.mark = ",", trim = TRUE), ")")[match(tips$set, sets)]
   )
   note <- paste0(
-    if (k == 2) "Areas exact." else sprintf("Areas fitted (ellipses); largest error of a region: %.1f %% of all references.", 100 * fit$diagError),
+    if (k == 2) "Areas exact." else sprintf("Areas fitted (ellipses); largest error of a region: %.1f %% of all %s.", 100 * fit$diagError, unit),
     if (length(missing)) {
       sprintf(
-        "\n%d small region%s not drawn (%s references; see the table, or select fewer).",
-        length(missing), if (length(missing) == 1) "" else "s", format(sum(missing), big.mark = ",")
+        "\n%d small region%s not drawn (%s %s; see the table, or select fewer).",
+        length(missing), if (length(missing) == 1) "" else "s", format(sum(missing), big.mark = ","), unit
       )
     }
   )
@@ -218,12 +221,13 @@ euler_plot <- function(
 upset_plot <- function(
   combos,
   sets,
+  unit = "references",
   top = 30
 ) {
   k <- length(sets)
   combos <- utils::head(combos[order(-combos$n), ], top)
   combos$x <- seq_len(nrow(combos))
-  combos$text <- paste0(combos$label, ": ", combos$n, " references")
+  combos$text <- paste0(combos$label, ": ", combos$n, " ", unit)
   h <- max(combos$n) * 0.06
   dots <- expand.grid(x = combos$x, s = seq_len(k))
   dots$member <- mapply(function(x, s) s %in% combos$members[[x]], dots$x, dots$s)
@@ -238,6 +242,9 @@ upset_plot <- function(
     ggplot2::geom_point(data = dots, ggplot2::aes(x, y, colour = member, text = text), size = 2.5) +
     ggplot2::scale_colour_manual(values = c("TRUE" = "black", "FALSE" = "grey85"), guide = "none") +
     ggplot2::scale_y_continuous(breaks = c(breaks, -seq_len(k) * h), labels = c(breaks, sets)) +
-    ggplot2::labs(x = "Combinations: references cited in exactly these of the selected", y = "References") +
+    ggplot2::labs(
+      x = paste("Combinations:", unit, "in exactly these of the selected"),
+      y = paste0(toupper(substr(unit, 1, 1)), substring(unit, 2))
+    ) +
     ggplot2::theme(axis.text.x = ggplot2::element_blank(), axis.ticks.x = ggplot2::element_blank())
 }

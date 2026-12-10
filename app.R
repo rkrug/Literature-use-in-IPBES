@@ -31,7 +31,7 @@ sources <- c("OpenAlex", "Zotero")
 # selected (check boxes instead of the two sides)
 multi_tabs <- c(
   "met_bib_overlap", "met_bib_oa", "met_bib_sdgs", "met_bib_institution_types", "met_bib_funded",
-  "met_bib_topics", "met_bib_keywords", "met_bib_fwci", "met_bib_nodoi", "met_use_citations")
+  "met_bib_topics", "met_bib_keywords", "met_bib_fwci", "met_bib_nodoi", "met_use_citations", "met_use_experts")
 multi_js <- paste0("[", paste0("'", multi_tabs, "'", collapse = ","), "].includes(input.tab)")
 
 # options of a plot function: its arguments with a choice of values as default,
@@ -46,7 +46,7 @@ is_multi <- function(x) inherits(x, "AsIs")
 option_label <- function(o) if (is.na(option_labels[o])) o else option_labels[[o]]
 option_labels <- c(
   order = "Sorting of the bars", view = "Show", sort = "Order of the assessments",
-  counting = "Count", sdgs = "SDGs shown", chart = "Chart (Euler: 2 to 5 groups)"
+  counting = "Count", sdgs = "SDGs shown", roles = "Roles shown", chart = "Chart (Euler: 2 to 5 groups)"
 )
 
 # Info: the data of all assessments, not filtered by the selection
@@ -69,7 +69,9 @@ info_tab <- function() {
         paste0(
           "- IPBES Linked Open Data: ", snapshot$lod$repository, ", commit `", substr(snapshot$lod$commit, 1, 7),
           "`: ", paste(unlist(snapshot$lod$files), collapse = ", ")
-        )
+        ),
+        "",
+        excluded_text(groups)
       ))
     ),
     bslib::card(
@@ -85,6 +87,41 @@ info_tab <- function() {
       bslib::card_header("Sources"),
       shiny::markdown(doc[-1])
     )
+  )
+}
+
+# Internal: inconsistencies in the LOD (check_lod()), not in the report
+lod_checks <- targets::tar_read(lod_checks)
+lod_tab <- function() {
+  doc <- strsplit(metric_doc("check_lod"), "\n")[[1]]
+  s <- lod_checks$summary
+  groups <- levels(s$group)
+  # counts, and hidden flag columns that colour them: red where to fix or check
+  wide <- cbind(
+    tidyr::pivot_wider(s[c("check", "group", "n")], names_from = group, values_from = n),
+    tidyr::pivot_wider(s[c("check", "group", "flag")], names_from = group, values_from = flag, names_prefix = "flag_")[-1]
+  )
+  bslib::nav_panel(
+    "LOD checks",
+    value = "lod_checks",
+    shiny::p(shiny::em("Internal: for the LOD maintainers, not in the report.")),
+    bslib::card(
+      bslib::card_header("Findings per assessment (red: to fix or check)"),
+      DT::datatable(
+        wide,
+        rownames = FALSE,
+        options = list(
+          pageLength = 20, dom = "t", scrollX = TRUE,
+          columnDefs = list(list(visible = FALSE, targets = which(startsWith(names(wide), "flag_")) - 1))
+        )
+      ) |>
+        DT::formatStyle(groups, valueColumns = paste0("flag_", groups), backgroundColor = DT::styleEqual(TRUE, "#f4b6b6"))
+    ),
+    bslib::card(
+      bslib::card_header("Details"),
+      DT::datatable(lod_checks$items, rownames = FALSE, filter = "top", options = list(pageLength = 20, scrollX = TRUE))
+    ),
+    bslib::card(bslib::card_header("Checks"), shiny::markdown(doc[-1]))
   )
 }
 
@@ -168,6 +205,7 @@ ui <- bslib::page_navbar(
     )
   ),
   info_tab(),
+  lod_tab(),
   !!!lapply(names(metrics), metric_tab)
 )
 
@@ -208,6 +246,7 @@ server <- function(input, output, session) {
         if (!is.null(value)) args[[o]] <- value
       }
       p <- do.call(plot_fun, args)
+      if (inherits(p, "plotly")) return(p) # drawn with plotly already (Sankey)
       has_text <- !is.null(p$mapping$text) || any(vapply(p$layers, function(l) !is.null(l$mapping$text), TRUE))
       plotly::ggplotly(p, tooltip = if (has_text) "text" else "all") |>
         # small legend, so that long ones (19 SDG entries) fit without scrolling

@@ -19,7 +19,8 @@ snapshot:
 # are sorted by year, then name, in all tables and figures (no year: last).
 # title: full name, shown on mouse over in the app.
 # in_total: counted in "All Assessments"; false for the ILK library, which collects
-# ILK references of several assessments, and for the workshop reports (PAND, IPCC).
+# ILK references of several assessments, for the workshop reports (PAND, IPCC) and for
+# the Nature Futures Framework (NFF), which is not an assessment.
 # update_snapshot() never changes year, in_total or title of an existing group.
 groups:
   - {name: PPA,  id: 2333088, year: 2016, in_total: true, title: "Assessment on pollinators, pollination and food production"}
@@ -35,11 +36,11 @@ groups:
   - {name: SUA,  id: 2344805, year: 2022, in_total: true, title: "Assessment on the sustainable use of wild species"}
   - {name: VA,   id: 2345372, year: 2022, in_total: true, title: "Methodological assessment of the diverse values and valuation of nature"}
   - {name: IAS,  id: 2352922, year: 2023, in_total: true, title: "Assessment on invasive alien species and their control"}
-  - {name: NFF,  id: 4937409, year: 2023, in_total: true, title: "Nature Futures Framework"}
+  - {name: NFF,  id: 4937409, year: 2023, in_total: false, title: "Nature Futures Framework"}
   - {name: TCA,  id: 4589462, year: 2024, in_total: true, title: "Transformative change assessment"}
-  - {name: BBA,  id: 5081872, year: null, in_total: true, title: null}
-  - {name: ILK,  id: 2344322, year: null, in_total: false, title: "Indigenous and local knowledge library (references of several assessments)"}
-  - {name: NXS,  id: 4596166, year: null, in_total: true, title: null}
+  - {name: BBA,  id: 5081872, year: 2025, in_total: true, title: "Business and biodiversity assessment"}
+  - {name: ILK,  id: 2344322, year: 2024, in_total: false, title: "Indigenous and local knowledge library (references of several assessments)"}
+  - {name: NXS,  id: 4596166, year: 2024, in_total: true, title: "Nexus assessment"}
 
 # Metrics, one function each in R/met_<name>.R; one target and one report
 # section each, in this order.
@@ -63,3 +64,4 @@ metrics:
   - met_bib_theses
   - met_bib_nodoi
   - met_use_citations
+  - met_use_experts

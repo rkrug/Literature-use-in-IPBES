@@ -43,13 +43,13 @@
 "PPA","all","CO",6,0.330214639515685,12
 "PPA","all","TZ",6,0.330214639515685,7
 "PPA","all","FJ",4,0.220143093010457,11
-"PPA","all","TR",4,0.220143093010457,5
 "PPA","all","NP",4,0.220143093010457,8
+"PPA","all","TR",4,0.220143093010457,5
 "PPA","all","BG",4,0.220143093010457,21
 "PPA","all","PE",4,0.220143093010457,5
 "PPA","all","MY",4,0.220143093010457,7
-"PPA","all","TW",4,0.220143093010457,10
 "PPA","all","SI",4,0.220143093010457,7
+"PPA","all","TW",4,0.220143093010457,10
 "PPA","all","UG",3,0.165107319757843,5
 "PPA","all","ET",3,0.165107319757843,5
 "PPA","all","VE",3,0.165107319757843,3
@@ -58,8 +58,8 @@
 "PPA","all","BF",3,0.165107319757843,8
 "PPA","all","HR",3,0.165107319757843,3
 "PPA","all","LV",3,0.165107319757843,3
-"PPA","all","CY",2,0.110071546505228,2
 "PPA","all","MA",2,0.110071546505228,2
+"PPA","all","CY",2,0.110071546505228,2
 "PPA","all","BO",2,0.110071546505228,3
 "PPA","all","SA",2,0.110071546505228,3
 "PPA","all","GH",2,0.110071546505228,3
@@ -186,15 +186,15 @@
 "SCM","all","IL",7,0.880503144654088,13
 "SCM","all","ID",7,0.880503144654088,19
 "SCM","all","SG",6,0.754716981132076,11
-"SCM","all","IE",6,0.754716981132076,6
 "SCM","all","GR",6,0.754716981132076,11
+"SCM","all","IE",6,0.754716981132076,6
 "SCM","all","MY",5,0.628930817610063,10
 "SCM","all","HU",5,0.628930817610063,9
+"SCM","all","RU",4,0.50314465408805,7
+"SCM","all","NP",4,0.50314465408805,14
 "SCM","all","GH",4,0.50314465408805,4
 "SCM","all","CZ",4,0.50314465408805,5
 "SCM","all","TW",4,0.50314465408805,4
-"SCM","all","RU",4,0.50314465408805,7
-"SCM","all","NP",4,0.50314465408805,14
 "SCM","all","SA",3,0.377358490566038,3
 "SCM","all","CO",3,0.377358490566038,6
 "SCM","all","PL",3,0.377358490566038,4
@@ -210,15 +210,15 @@
 "SCM","all","EG",2,0.251572327044025,3
 "SCM","all","PK",2,0.251572327044025,7
 "SCM","all","BG",2,0.251572327044025,18
+"SCM","all","UA",1,0.125786163522013,3
+"SCM","all","BT",1,0.125786163522013,1
+"SCM","all","CM",1,0.125786163522013,5
 "SCM","all","BD",1,0.125786163522013,2
 "SCM","all","UY",1,0.125786163522013,1
 "SCM","all","GY",1,0.125786163522013,1
 "SCM","all","GF",1,0.125786163522013,1
 "SCM","all","ZW",1,0.125786163522013,2
 "SCM","all","UG",1,0.125786163522013,2
-"SCM","all","UA",1,0.125786163522013,3
-"SCM","all","BT",1,0.125786163522013,1
-"SCM","all","CM",1,0.125786163522013,5
 "SCM","all","EC",1,0.125786163522013,2
 "SCM","all","TT",1,0.125786163522013,1
 "SCM","all","PR",1,0.125786163522013,1
@@ -267,9 +267,9 @@
 "SCM","corresponding","CZ",2,0.335570469798658,2
 "SCM","corresponding","EG",2,0.335570469798658,2
 "SCM","corresponding","LU",2,0.335570469798658,2
-"SCM","corresponding","UG",1,0.167785234899329,1
 "SCM","corresponding","CM",1,0.167785234899329,1
 "SCM","corresponding","ID",1,0.167785234899329,1
+"SCM","corresponding","UG",1,0.167785234899329,1
 "SCM","corresponding","RU",1,0.167785234899329,1
 "SCM","corresponding","CL",1,0.167785234899329,1
 "SCM","corresponding","TW",1,0.167785234899329,1
@@ -317,8 +317,8 @@
 "AFA","all","AR",11,1.21012101210121,17
 "AFA","all","SN",11,1.21012101210121,24
 "AFA","all","GH",11,1.21012101210121,25
-"AFA","all","EG",10,1.1001100110011,22
 "AFA","all","ZW",10,1.1001100110011,20
+"AFA","all","EG",10,1.1001100110011,22
 "AFA","all","SG",10,1.1001100110011,17
 "AFA","all","IE",9,0.99009900990099,10
 "AFA","all","CM",9,0.99009900990099,16
@@ -342,10 +342,10 @@
 "AFA","all","LB",4,0.44004400440044,10
 "AFA","all","CO",4,0.44004400440044,5
 "AFA","all","CD",4,0.44004400440044,8
-"AFA","all","BF",4,0.44004400440044,8
-"AFA","all","ML",4,0.44004400440044,8
 "AFA","all","RW",4,0.44004400440044,7
 "AFA","all","JE",4,0.44004400440044,7
+"AFA","all","BF",4,0.44004400440044,8
+"AFA","all","ML",4,0.44004400440044,8
 "AFA","all","KR",4,0.44004400440044,4
 "AFA","all","SD",4,0.44004400440044,6
 "AFA","all","MW",4,0.44004400440044,5
@@ -419,8 +419,8 @@
 "AFA","corresponding","SE",10,1.43266475644699,10
 "AFA","corresponding","CN",9,1.28939828080229,10
 "AFA","corresponding","UG",8,1.14613180515759,8
-"AFA","corresponding","NO",8,1.14613180515759,9
 "AFA","corresponding","EG",8,1.14613180515759,8
+"AFA","corresponding","NO",8,1.14613180515759,9
 "AFA","corresponding","BR",7,1.00286532951289,7
 "AFA","corresponding","NG",6,0.859598853868195,6
 "AFA","corresponding","PT",6,0.859598853868195,6
@@ -430,11 +430,11 @@
 "AFA","corresponding","ZW",4,0.573065902578797,4
 "AFA","corresponding","IE",4,0.573065902578797,4
 "AFA","corresponding","PH",3,0.429799426934097,3
+"AFA","corresponding","IN",3,0.429799426934097,3
+"AFA","corresponding","MA",3,0.429799426934097,3
 "AFA","corresponding","ML",3,0.429799426934097,3
 "AFA","corresponding","SN",3,0.429799426934097,3
 "AFA","corresponding","CM",3,0.429799426934097,3
-"AFA","corresponding","IN",3,0.429799426934097,3
-"AFA","corresponding","MA",3,0.429799426934097,3
 "AFA","corresponding","BW",3,0.429799426934097,3
 "AFA","corresponding","CI",3,0.429799426934097,3
 "AFA","corresponding","FI",3,0.429799426934097,3
@@ -693,9 +693,9 @@
 "APA","all","PA",10,0.604960677555959,13
 "APA","all","FJ",10,0.604960677555959,18
 "APA","all","SA",10,0.604960677555959,15
+"APA","all","IL",9,0.544464609800363,14
 "APA","all","MN",9,0.544464609800363,20
 "APA","all","IE",9,0.544464609800363,10
-"APA","all","IL",9,0.544464609800363,14
 "APA","all","CL",9,0.544464609800363,12
 "APA","all","GR",7,0.423472474289171,9
 "APA","all","PE",7,0.423472474289171,13
@@ -703,10 +703,10 @@
 "APA","all","KH",6,0.362976406533575,13
 "APA","all","CM",6,0.362976406533575,12
 "APA","all","PK",5,0.302480338777979,8
-"APA","all","ET",5,0.302480338777979,8
-"APA","all","LA",5,0.302480338777979,7
 "APA","all","EC",5,0.302480338777979,6
 "APA","all","CO",5,0.302480338777979,9
+"APA","all","ET",5,0.302480338777979,8
+"APA","all","LA",5,0.302480338777979,7
 "APA","all","TR",5,0.302480338777979,6
 "APA","all","HU",5,0.302480338777979,15
 "APA","all","PF",5,0.302480338777979,9
@@ -788,8 +788,8 @@
 "APA","corresponding","MY",17,1.28012048192771,17
 "APA","corresponding","NP",15,1.12951807228916,15
 "APA","corresponding","IT",14,1.05421686746988,14
-"APA","corresponding","TW",14,1.05421686746988,15
 "APA","corresponding","PH",14,1.05421686746988,14
+"APA","corresponding","TW",14,1.05421686746988,15
 "APA","corresponding","DK",13,0.978915662650602,14
 "APA","corresponding","ID",13,0.978915662650602,13
 "APA","corresponding","HK",13,0.978915662650602,14
@@ -804,12 +804,12 @@
 "APA","corresponding","BD",7,0.52710843373494,7
 "APA","corresponding","IR",6,0.451807228915663,6
 "APA","corresponding","SA",5,0.376506024096386,5
+"APA","corresponding","BR",4,0.301204819277108,4
 "APA","corresponding","VN",4,0.301204819277108,4
 "APA","corresponding","NC",4,0.301204819277108,4
-"APA","corresponding","BR",4,0.301204819277108,4
 "APA","corresponding","FI",4,0.301204819277108,4
-"APA","corresponding","MX",3,0.225903614457831,3
 "APA","corresponding","FJ",3,0.225903614457831,3
+"APA","corresponding","MX",3,0.225903614457831,3
 "APA","corresponding","PK",3,0.225903614457831,3
 "APA","corresponding","PA",3,0.225903614457831,3
 "APA","corresponding","PT",3,0.225903614457831,4
@@ -891,8 +891,8 @@
 "ECA","all","IR",8,0.302800908402725,13
 "ECA","all","SJ",7,0.264950794852385,14
 "ECA","all","UY",7,0.264950794852385,22
-"ECA","all","HR",7,0.264950794852385,18
 "ECA","all","ID",7,0.264950794852385,23
+"ECA","all","HR",7,0.264950794852385,18
 "ECA","all","EC",7,0.264950794852385,8
 "ECA","all","TN",7,0.264950794852385,8
 "ECA","all","KR",7,0.264950794852385,7
@@ -903,8 +903,8 @@
 "ECA","all","PF",5,0.189250567751703,6
 "ECA","all","TH",5,0.189250567751703,5
 "ECA","all","PA",4,0.151400454201363,4
-"ECA","all","MK",4,0.151400454201363,6
 "ECA","all","KG",4,0.151400454201363,5
+"ECA","all","MK",4,0.151400454201363,6
 "ECA","all","UZ",4,0.151400454201363,6
 "ECA","all","GH",4,0.151400454201363,4
 "ECA","all","VE",4,0.151400454201363,7
@@ -937,8 +937,8 @@
 "ECA","all","AL",2,0.0757002271006813,3
 "ECA","all","LY",1,0.0378501135503407,1
 "ECA","all","LK",1,0.0378501135503407,3
-"ECA","all","AS",1,0.0378501135503407,1
 "ECA","all","BJ",1,0.0378501135503407,2
+"ECA","all","AS",1,0.0378501135503407,1
 "ECA","all","NA",1,0.0378501135503407,1
 "ECA","all","JE",1,0.0378501135503407,1
 "ECA","all","MO",1,0.0378501135503407,2
@@ -1501,73 +1501,73 @@
 "PAND","all","BE",16,3.18091451292247,48
 "PAND","all","SG",13,2.5844930417495,38
 "PAND","all","AT",12,2.38568588469185,31
-"PAND","all","PT",11,2.18687872763419,15
 "PAND","all","DK",11,2.18687872763419,27
+"PAND","all","PT",11,2.18687872763419,15
 "PAND","all","MX",10,1.98807157057654,20
 "PAND","all","HU",10,1.98807157057654,25
 "PAND","all","VN",9,1.78926441351889,45
-"PAND","all","MY",8,1.59045725646123,31
 "PAND","all","FI",8,1.59045725646123,33
-"PAND","all","AR",7,1.39165009940358,7
-"PAND","all","IN",7,1.39165009940358,13
-"PAND","all","CL",7,1.39165009940358,14
+"PAND","all","MY",8,1.59045725646123,31
 "PAND","all","UG",7,1.39165009940358,30
-"PAND","all","KE",6,1.19284294234592,6
+"PAND","all","CL",7,1.39165009940358,14
+"PAND","all","IN",7,1.39165009940358,13
+"PAND","all","AR",7,1.39165009940358,7
 "PAND","all","IE",6,1.19284294234592,18
-"PAND","all","CZ",5,0.99403578528827,11
+"PAND","all","KE",6,1.19284294234592,6
 "PAND","all","VE",5,0.99403578528827,5
 "PAND","all","GA",5,0.99403578528827,25
-"PAND","all","GH",5,0.99403578528827,7
+"PAND","all","CZ",5,0.99403578528827,11
 "PAND","all","PA",5,0.99403578528827,8
+"PAND","all","GH",5,0.99403578528827,7
 "PAND","all","ID",4,0.795228628230616,5
+"PAND","all","TZ",4,0.795228628230616,16
 "PAND","all","CG",4,0.795228628230616,5
 "PAND","all","SA",4,0.795228628230616,17
-"PAND","all","TZ",4,0.795228628230616,16
 "PAND","all","TH",4,0.795228628230616,4
 "PAND","all","JP",4,0.795228628230616,5
-"PAND","all","IL",3,0.596421471172962,7
-"PAND","all","GF",3,0.596421471172962,3
-"PAND","all","CD",3,0.596421471172962,4
 "PAND","all","ZW",3,0.596421471172962,7
-"PAND","all","TW",3,0.596421471172962,5
-"PAND","all","PE",3,0.596421471172962,11
 "PAND","all","BD",3,0.596421471172962,4
 "PAND","all","LA",3,0.596421471172962,8
 "PAND","all","JE",3,0.596421471172962,4
+"PAND","all","PE",3,0.596421471172962,11
+"PAND","all","TW",3,0.596421471172962,5
+"PAND","all","GF",3,0.596421471172962,3
+"PAND","all","IL",3,0.596421471172962,7
+"PAND","all","CD",3,0.596421471172962,4
 "PAND","all","EE",3,0.596421471172962,3
 "PAND","all","TR",3,0.596421471172962,3
 "PAND","all","CO",3,0.596421471172962,5
-"PAND","all","PR",2,0.397614314115308,2
-"PAND","all","BO",2,0.397614314115308,3
-"PAND","all","RU",2,0.397614314115308,3
 "PAND","all","EG",2,0.397614314115308,2
 "PAND","all","PH",2,0.397614314115308,2
+"PAND","all","EC",2,0.397614314115308,3
+"PAND","all","BO",2,0.397614314115308,3
 "PAND","all","SK",2,0.397614314115308,3
 "PAND","all","GR",2,0.397614314115308,2
-"PAND","all","EC",2,0.397614314115308,3
+"PAND","all","PR",2,0.397614314115308,2
+"PAND","all","RU",2,0.397614314115308,3
 "PAND","all","RS",2,0.397614314115308,2
 "PAND","all","UY",2,0.397614314115308,2
 "PAND","all","UZ",2,0.397614314115308,2
 "PAND","all","KH",2,0.397614314115308,2
 "PAND","all","KZ",2,0.397614314115308,13
 "PAND","all","RE",2,0.397614314115308,2
-"PAND","all","MN",1,0.198807157057654,1
-"PAND","all","OM",1,0.198807157057654,2
-"PAND","all","IS",1,0.198807157057654,1
-"PAND","all","CF",1,0.198807157057654,1
 "PAND","all","SD",1,0.198807157057654,2
-"PAND","all","BJ",1,0.198807157057654,1
-"PAND","all","SL",1,0.198807157057654,2
-"PAND","all","SI",1,0.198807157057654,1
-"PAND","all","MK",1,0.198807157057654,1
 "PAND","all","NP",1,0.198807157057654,2
 "PAND","all","LK",1,0.198807157057654,1
 "PAND","all","AF",1,0.198807157057654,2
 "PAND","all","SR",1,0.198807157057654,2
-"PAND","all","ZM",1,0.198807157057654,1
+"PAND","all","BJ",1,0.198807157057654,1
+"PAND","all","SL",1,0.198807157057654,2
+"PAND","all","SI",1,0.198807157057654,1
+"PAND","all","MK",1,0.198807157057654,1
+"PAND","all","MN",1,0.198807157057654,1
+"PAND","all","OM",1,0.198807157057654,2
+"PAND","all","IS",1,0.198807157057654,1
+"PAND","all","CF",1,0.198807157057654,1
 "PAND","all","BG",1,0.198807157057654,1
 "PAND","all","MU",1,0.198807157057654,1
 "PAND","all","SN",1,0.198807157057654,7
+"PAND","all","ZM",1,0.198807157057654,1
 "PAND","all","LB",1,0.198807157057654,1
 "PAND","all","TT",1,0.198807157057654,1
 "PAND","all","CU",1,0.198807157057654,1
@@ -1585,40 +1585,40 @@
 "PAND","corresponding","GB",82,19.9513381995134,94
 "PAND","corresponding","CN",39,9.48905109489051,58
 "PAND","corresponding","FR",19,4.62287104622871,22
-"PAND","corresponding","AU",17,4.13625304136253,19
 "PAND","corresponding","BR",17,4.13625304136253,57
+"PAND","corresponding","AU",17,4.13625304136253,19
 "PAND","corresponding","DE",15,3.64963503649635,18
 "PAND","corresponding","CA",14,3.40632603406326,14
-"PAND","corresponding","NL",11,2.67639902676399,15
 "PAND","corresponding","CH",11,2.67639902676399,13
+"PAND","corresponding","NL",11,2.67639902676399,15
 "PAND","corresponding","HK",10,2.4330900243309,11
 "PAND","corresponding","NZ",8,1.94647201946472,8
 "PAND","corresponding","SG",6,1.45985401459854,10
+"PAND","corresponding","ZA",5,1.21654501216545,5
+"PAND","corresponding","FI",5,1.21654501216545,6
 "PAND","corresponding","IT",5,1.21654501216545,5
 "PAND","corresponding","ES",5,1.21654501216545,5
 "PAND","corresponding","SE",5,1.21654501216545,5
-"PAND","corresponding","ZA",5,1.21654501216545,5
-"PAND","corresponding","FI",5,1.21654501216545,6
-"PAND","corresponding","NO",4,0.97323600973236,4
 "PAND","corresponding","BE",4,0.97323600973236,7
+"PAND","corresponding","NO",4,0.97323600973236,4
 "PAND","corresponding","VN",4,0.97323600973236,4
-"PAND","corresponding","PT",4,0.97323600973236,4
 "PAND","corresponding","DK",4,0.97323600973236,4
-"PAND","corresponding","GA",3,0.72992700729927,5
+"PAND","corresponding","PT",4,0.97323600973236,4
 "PAND","corresponding","UG",3,0.72992700729927,3
 "PAND","corresponding","CL",3,0.72992700729927,3
 "PAND","corresponding","LA",3,0.72992700729927,4
 "PAND","corresponding","HU",3,0.72992700729927,3
+"PAND","corresponding","GA",3,0.72992700729927,5
 "PAND","corresponding","AT",3,0.72992700729927,3
-"PAND","corresponding","IN",2,0.48661800486618,2
 "PAND","corresponding","ZW",2,0.48661800486618,2
+"PAND","corresponding","AR",2,0.48661800486618,2
 "PAND","corresponding","IE",2,0.48661800486618,5
 "PAND","corresponding","MY",2,0.48661800486618,2
-"PAND","corresponding","AR",2,0.48661800486618,2
-"PAND","corresponding","MX",2,0.48661800486618,2
+"PAND","corresponding","IN",2,0.48661800486618,2
 "PAND","corresponding","GH",2,0.48661800486618,2
-"PAND","corresponding","GR",1,0.24330900243309,1
+"PAND","corresponding","MX",2,0.48661800486618,2
 "PAND","corresponding","PE",1,0.24330900243309,1
+"PAND","corresponding","GR",1,0.24330900243309,1
 "PAND","corresponding","TH",1,0.24330900243309,1
 "PAND","corresponding","JE",1,0.24330900243309,1
 "PAND","corresponding","EE",1,0.24330900243309,1
@@ -1707,8 +1707,8 @@
 "IPCC","all","EG",2,0.185873605947955,2
 "IPCC","all","AE",2,0.185873605947955,3
 "IPCC","all","TN",2,0.185873605947955,3
-"IPCC","all","SJ",2,0.185873605947955,2
 "IPCC","all","CR",2,0.185873605947955,4
+"IPCC","all","SJ",2,0.185873605947955,2
 "IPCC","all","MZ",2,0.185873605947955,3
 "IPCC","all","CD",2,0.185873605947955,10
 "IPCC","all","TZ",2,0.185873605947955,2
@@ -1834,8 +1834,8 @@
 "SUA","all","PL",36,0.914634146341463,70
 "SUA","all","SG",34,0.863821138211382,85
 "SUA","all","PH",33,0.838414634146341,59
-"SUA","all","CM",28,0.711382113821138,58
 "SUA","all","RU",28,0.711382113821138,42
+"SUA","all","CM",28,0.711382113821138,58
 "SUA","all","NP",28,0.711382113821138,42
 "SUA","all","HK",27,0.685975609756098,57
 "SUA","all","GH",26,0.660569105691057,57
@@ -2008,8 +2008,8 @@
 "SUA","corresponding","KR",8,0.249221183800623,8
 "SUA","corresponding","GR",7,0.218068535825545,7
 "SUA","corresponding","ZW",6,0.186915887850467,6
-"SUA","corresponding","UG",6,0.186915887850467,6
 "SUA","corresponding","IS",6,0.186915887850467,6
+"SUA","corresponding","UG",6,0.186915887850467,6
 "SUA","corresponding","EC",6,0.186915887850467,8
 "SUA","corresponding","RU",6,0.186915887850467,6
 "SUA","corresponding","NG",6,0.186915887850467,6
@@ -2120,9 +2120,9 @@
 "VA","all","TZ",8,0.419067574646412,16
 "VA","all","GR",7,0.36668412781561,14
 "VA","all","FJ",7,0.36668412781561,8
-"VA","all","CM",6,0.314300680984809,9
 "VA","all","ET",6,0.314300680984809,17
 "VA","all","SK",6,0.314300680984809,9
+"VA","all","CM",6,0.314300680984809,9
 "VA","all","BD",6,0.314300680984809,7
 "VA","all","TT",5,0.261917234154007,5
 "VA","all","NG",5,0.261917234154007,7
@@ -2231,9 +2231,9 @@
 "VA","corresponding","CR",3,0.195058517555267,3
 "VA","corresponding","HU",3,0.195058517555267,4
 "VA","corresponding","TH",2,0.130039011703511,2
+"VA","corresponding","ET",2,0.130039011703511,2
 "VA","corresponding","GH",2,0.130039011703511,2
 "VA","corresponding","PH",2,0.130039011703511,2
-"VA","corresponding","ET",2,0.130039011703511,2
 "VA","corresponding","TZ",2,0.130039011703511,2
 "VA","corresponding","NG",2,0.130039011703511,2
 "VA","corresponding","FJ",2,0.130039011703511,3
@@ -2311,8 +2311,8 @@
 "IAS","all","ET",13,0.335137922144883,38
 "IAS","all","RE",13,0.335137922144883,17
 "IAS","all","TW",12,0.309358081979892,41
-"IAS","all","UG",12,0.309358081979892,25
 "IAS","all","PH",12,0.309358081979892,29
+"IAS","all","UG",12,0.309358081979892,25
 "IAS","all","NP",11,0.283578241814901,21
 "IAS","all","SI",11,0.283578241814901,13
 "IAS","all","MY",11,0.283578241814901,15
@@ -2348,8 +2348,8 @@
 "IAS","all","GU",5,0.128899200824955,6
 "IAS","all","MT",5,0.128899200824955,6
 "IAS","all","MU",4,0.103119360659964,8
-"IAS","all","MK",3,0.0773395204949729,4
 "IAS","all","AL",3,0.0773395204949729,4
+"IAS","all","MK",3,0.0773395204949729,4
 "IAS","all","GF",3,0.0773395204949729,3
 "IAS","all","KZ",3,0.0773395204949729,5
 "IAS","all","JE",3,0.0773395204949729,6
@@ -2533,8 +2533,8 @@
 "NFF","all","PL",4,2.87769784172662,5
 "NFF","all","NP",3,2.15827338129496,5
 "NFF","all","KR",3,2.15827338129496,13
-"NFF","all","HR",3,2.15827338129496,3
 "NFF","all","PF",3,2.15827338129496,8
+"NFF","all","HR",3,2.15827338129496,3
 "NFF","all","UA",2,1.43884892086331,2
 "NFF","all","HK",2,1.43884892086331,2
 "NFF","all","HU",2,1.43884892086331,2
@@ -2557,6 +2557,10 @@
 "NFF","all","DO",1,0.719424460431655,1
 "NFF","all","MZ",1,0.719424460431655,1
 "NFF","all","NG",1,0.719424460431655,1
+"NFF","all","PR",1,0.719424460431655,1
+"NFF","all","EC",1,0.719424460431655,4
+"NFF","all","NC",1,0.719424460431655,1
+"NFF","all","RE",1,0.719424460431655,1
 "NFF","all","KZ",1,0.719424460431655,1
 "NFF","all","MC",1,0.719424460431655,2
 "NFF","all","AE",1,0.719424460431655,2
@@ -2565,10 +2569,6 @@
 "NFF","all","LT",1,0.719424460431655,1
 "NFF","all","LU",1,0.719424460431655,2
 "NFF","all","UY",1,0.719424460431655,1
-"NFF","all","PR",1,0.719424460431655,1
-"NFF","all","EC",1,0.719424460431655,4
-"NFF","all","NC",1,0.719424460431655,1
-"NFF","all","RE",1,0.719424460431655,1
 "NFF","corresponding","NL",21,17.5,21
 "NFF","corresponding","DE",15,12.5,23
 "NFF","corresponding","SE",14,11.6666666666667,16
@@ -2585,14 +2585,11 @@
 "NFF","corresponding","PT",3,2.5,3
 "NFF","corresponding","CZ",2,1.66666666666667,2
 "NFF","corresponding","BE",2,1.66666666666667,2
-"NFF","corresponding","ES",2,1.66666666666667,2
 "NFF","corresponding","DK",2,1.66666666666667,2
 "NFF","corresponding","AT",2,1.66666666666667,2
+"NFF","corresponding","ES",2,1.66666666666667,2
 "NFF","corresponding","CL",1,0.833333333333333,1
 "NFF","corresponding","EG",1,0.833333333333333,1
-"NFF","corresponding","MC",1,0.833333333333333,1
-"NFF","corresponding","KR",1,0.833333333333333,1
-"NFF","corresponding","TW",1,0.833333333333333,1
 "NFF","corresponding","IE",1,0.833333333333333,1
 "NFF","corresponding","IT",1,0.833333333333333,1
 "NFF","corresponding","SG",1,0.833333333333333,1
@@ -2601,6 +2598,9 @@
 "NFF","corresponding","NP",1,0.833333333333333,1
 "NFF","corresponding","PF",1,0.833333333333333,1
 "NFF","corresponding","BR",1,0.833333333333333,1
+"NFF","corresponding","MC",1,0.833333333333333,1
+"NFF","corresponding","KR",1,0.833333333333333,1
+"NFF","corresponding","TW",1,0.833333333333333,1
 "TCA","all","US",583,34.5174659561871,1520
 "TCA","all","GB",463,27.4126702190645,1115
 "TCA","all","DE",263,15.5713439905269,734
@@ -2851,9 +2851,9 @@
 "BBA","all","MG",4,0.394088669950739,6
 "BBA","all","UG",3,0.295566502463054,4
 "BBA","all","NG",3,0.295566502463054,5
-"BBA","all","RO",2,0.197044334975369,2
 "BBA","all","MA",2,0.197044334975369,2
 "BBA","all","KG",2,0.197044334975369,2
+"BBA","all","RO",2,0.197044334975369,2
 "BBA","all","MT",2,0.197044334975369,2
 "BBA","all","RS",2,0.197044334975369,8
 "BBA","all","SK",2,0.197044334975369,2
@@ -2926,13 +2926,13 @@
 "BBA","corresponding","JP",6,0.691244239631336,6
 "BBA","corresponding","IN",6,0.691244239631336,6
 "BBA","corresponding","AR",5,0.576036866359447,5
-"BBA","corresponding","SG",5,0.576036866359447,5
 "BBA","corresponding","CO",5,0.576036866359447,5
 "BBA","corresponding","MY",5,0.576036866359447,6
+"BBA","corresponding","SG",5,0.576036866359447,5
 "BBA","corresponding","TW",5,0.576036866359447,6
+"BBA","corresponding","MX",4,0.460829493087558,7
 "BBA","corresponding","ET",4,0.460829493087558,4
 "BBA","corresponding","CL",4,0.460829493087558,4
-"BBA","corresponding","MX",4,0.460829493087558,7
 "BBA","corresponding","ID",3,0.345622119815668,3
 "BBA","corresponding","TH",3,0.345622119815668,3
 "BBA","corresponding","KR",3,0.345622119815668,4
@@ -3553,359 +3553,358 @@
 "NXS","corresponding","LY",1,0.0236183278223902,1
 "NXS","corresponding","MU",1,0.0236183278223902,1
 "NXS","corresponding","PR",1,0.0236183278223902,1
-"All Assessments","all","US",11671,38.0646423795701,38419
-"All Assessments","all","GB",6545,21.3463357359512,19411
-"All Assessments","all","AU",4121,13.4405270539121,11699
-"All Assessments","all","DE",3648,11.8978506898014,10307
-"All Assessments","all","CA",3222,10.5084635204331,7391
-"All Assessments","all","NL",2572,8.38850657186654,5990
-"All Assessments","all","FR",2490,8.12106584912429,6299
-"All Assessments","all","SE",1882,6.1380907341574,4380
-"All Assessments","all","ES",1845,6.01741626170053,4557
-"All Assessments","all","CH",1646,5.3683832882163,3814
-"All Assessments","all","IT",1630,5.31619973255928,4161
-"All Assessments","all","ZA",1600,5.21835556570236,3696
-"All Assessments","all","BR",1534,5.00309839861714,5074
-"All Assessments","all","CN",1300,4.23991389713317,4151
-"All Assessments","all","NO",995,3.24516486742115,2110
-"All Assessments","all","DK",976,3.18319689507844,1955
-"All Assessments","all","BE",967,3.15384364502136,2417
-"All Assessments","all","NZ",891,2.9059717556505,1849
-"All Assessments","all","AT",834,2.72006783862235,2056
-"All Assessments","all","IN",824,2.68745311633671,1906
-"All Assessments","all","FI",803,2.61896219953687,1780
-"All Assessments","all","JP",783,2.55373275496559,1869
-"All Assessments","all","KE",733,2.39065914353739,1609
-"All Assessments","all","MX",626,2.04168161508105,1556
-"All Assessments","all","AR",613,1.99928247610972,1404
-"All Assessments","all","PT",581,1.89491536479567,1336
-"All Assessments","all","ID",514,1.67639672548188,1144
-"All Assessments","all","CL",487,1.58833697531066,1107
-"All Assessments","all","CZ",437,1.42526336388246,981
-"All Assessments","all","CO",352,1.14803822445452,760
-"All Assessments","all","PL",302,0.98496461302632,553
-"All Assessments","all","RU",286,0.932781057369297,529
-"All Assessments","all","IE",260,0.847982779426633,469
-"All Assessments","all","SG",255,0.831675418283813,472
-"All Assessments","all","GR",253,0.825152473826685,534
-"All Assessments","all","MY",252,0.821891001598121,555
-"All Assessments","all","PE",230,0.750138612569714,508
-"All Assessments","all","IL",220,0.717523890284074,429
-"All Assessments","all","PH",195,0.635987084569975,348
-"All Assessments","all","HU",183,0.596849417827207,402
-"All Assessments","all","TH",178,0.580542056684387,324
-"All Assessments","all","TZ",151,0.49248230651316,250
-"All Assessments","all","EE",148,0.482697889827468,302
-"All Assessments","all","KR",144,0.469652000913212,265
-"All Assessments","all","ET",138,0.450083167541828,248
-"All Assessments","all","GH",138,0.450083167541828,255
-"All Assessments","all","NP",137,0.446821695313264,249
-"All Assessments","all","TR",136,0.4435602230847,240
-"All Assessments","all","EC",136,0.4435602230847,284
-"All Assessments","all","TW",135,0.440298750856136,296
-"All Assessments","all","HK",129,0.420729917484753,207
-"All Assessments","all","CR",129,0.420729917484753,257
-"All Assessments","all","BD",114,0.371807834056293,191
-"All Assessments","all","RO",109,0.355500472913473,203
-"All Assessments","all","NG",109,0.355500472913473,181
-"All Assessments","all","PA",107,0.348977528456345,222
-"All Assessments","all","VN",103,0.335931639542089,177
-"All Assessments","all","UG",98,0.319624278399269,187
-"All Assessments","all","SA",96,0.313101333942141,170
-"All Assessments","all","PR",96,0.313101333942141,160
-"All Assessments","all","CM",94,0.306578389485014,216
-"All Assessments","all","LK",90,0.293532500570758,148
-"All Assessments","all","VE",85,0.277225139427938,179
-"All Assessments","all","SI",76,0.247871889370862,123
-"All Assessments","all","FJ",71,0.231564528228042,143
-"All Assessments","all","BO",71,0.231564528228042,142
-"All Assessments","all","IR",71,0.231564528228042,179
-"All Assessments","all","SK",71,0.231564528228042,122
-"All Assessments","all","UY",66,0.215257167085222,143
-"All Assessments","all","LT",62,0.202211278170966,114
-"All Assessments","all","PK",61,0.198949805942402,118
-"All Assessments","all","EG",59,0.192426861485274,100
-"All Assessments","all","HR",56,0.182642444799583,107
-"All Assessments","all","PF",55,0.179380972571019,82
-"All Assessments","all","BJ",54,0.176119500342455,137
-"All Assessments","all","ZW",54,0.176119500342455,92
-"All Assessments","all","NC",53,0.172858028113891,100
-"All Assessments","all","IS",52,0.169596555885327,93
-"All Assessments","all","MA",50,0.163073611428199,85
-"All Assessments","all","LB",50,0.163073611428199,80
-"All Assessments","all","SN",49,0.159812139199635,83
-"All Assessments","all","UA",48,0.156550666971071,77
-"All Assessments","all","BG",41,0.133720361371123,73
-"All Assessments","all","BW",40,0.130458889142559,77
-"All Assessments","all","RE",39,0.127197416913995,56
-"All Assessments","all","CY",38,0.123935944685431,96
-"All Assessments","all","AE",36,0.117413000228303,52
-"All Assessments","all","RS",34,0.110890055771175,53
-"All Assessments","all","BF",32,0.104367111314047,70
-"All Assessments","all","LU",31,0.101105639085483,51
-"All Assessments","all","CI",31,0.101105639085483,41
-"All Assessments","all","LV",31,0.101105639085483,40
-"All Assessments","all","KZ",31,0.101105639085483,57
-"All Assessments","all","MG",29,0.0945826946283552,45
-"All Assessments","all","TN",28,0.0913212223997913,52
-"All Assessments","all","MZ",28,0.0913212223997913,46
-"All Assessments","all","NA",26,0.0847982779426633,48
-"All Assessments","all","RW",26,0.0847982779426633,58
-"All Assessments","all","CG",23,0.0750138612569714,47
-"All Assessments","all","CD",23,0.0750138612569714,42
-"All Assessments","all","GL",23,0.0750138612569714,40
-"All Assessments","all","JM",22,0.0717523890284074,55
-"All Assessments","all","JE",21,0.0684909167998435,31
-"All Assessments","all","ML",21,0.0684909167998435,41
-"All Assessments","all","GF",20,0.0652294445712795,37
-"All Assessments","all","LA",19,0.0619679723427155,30
-"All Assessments","all","MW",19,0.0619679723427155,31
-"All Assessments","all","GP",19,0.0619679723427155,27
-"All Assessments","all","TT",18,0.0587065001141515,24
-"All Assessments","all","KH",18,0.0587065001141515,36
-"All Assessments","all","MT",18,0.0587065001141515,32
-"All Assessments","all","CU",17,0.0554450278855876,31
-"All Assessments","all","JO",17,0.0554450278855876,28
-"All Assessments","all","MC",17,0.0554450278855876,27
-"All Assessments","all","MN",16,0.0521835556570236,30
-"All Assessments","all","NI",16,0.0521835556570236,28
-"All Assessments","all","QA",16,0.0521835556570236,31
-"All Assessments","all","SD",15,0.0489220834284596,19
-"All Assessments","all","MK",15,0.0489220834284596,25
-"All Assessments","all","DZ",14,0.0456606111998956,18
-"All Assessments","all","PG",13,0.0423991389713317,25
-"All Assessments","all","KG",13,0.0423991389713317,29
-"All Assessments","all","BB",13,0.0423991389713317,20
-"All Assessments","all","BN",12,0.0391376667427677,23
-"All Assessments","all","ZM",12,0.0391376667427677,20
-"All Assessments","all","GE",12,0.0391376667427677,16
-"All Assessments","all","MU",11,0.0358761945142037,17
-"All Assessments","all","GY",11,0.0358761945142037,15
-"All Assessments","all","GA",11,0.0358761945142037,23
-"All Assessments","all","SC",11,0.0358761945142037,12
-"All Assessments","all","SL",11,0.0358761945142037,15
-"All Assessments","all","NE",11,0.0358761945142037,17
-"All Assessments","all","GT",11,0.0358761945142037,22
-"All Assessments","all","BY",10,0.0326147222856397,20
-"All Assessments","all","UZ",10,0.0326147222856397,13
-"All Assessments","all","KW",10,0.0326147222856397,19
-"All Assessments","all","SJ",10,0.0326147222856397,17
-"All Assessments","all","OM",9,0.0293532500570758,17
-"All Assessments","all","BT",9,0.0293532500570758,12
-"All Assessments","all","AL",9,0.0293532500570758,11
-"All Assessments","all","GU",8,0.0260917778285118,9
-"All Assessments","all","BM",7,0.0228303055999478,14
-"All Assessments","all","BI",7,0.0228303055999478,8
-"All Assessments","all","AM",7,0.0228303055999478,9
-"All Assessments","all","BA",7,0.0228303055999478,8
-"All Assessments","all","MR",6,0.0195688333713838,7
-"All Assessments","all","BS",6,0.0195688333713838,17
-"All Assessments","all","MO",6,0.0195688333713838,12
-"All Assessments","all","PS",6,0.0195688333713838,23
-"All Assessments","all","GW",5,0.0163073611428199,6
-"All Assessments","all","TG",5,0.0163073611428199,13
-"All Assessments","all","PY",5,0.0163073611428199,5
-"All Assessments","all","SV",5,0.0163073611428199,7
-"All Assessments","all","MM",5,0.0163073611428199,11
-"All Assessments","all","WS",5,0.0163073611428199,7
-"All Assessments","all","LY",5,0.0163073611428199,5
-"All Assessments","all","ME",5,0.0163073611428199,8
-"All Assessments","all","GM",5,0.0163073611428199,5
-"All Assessments","all","FO",4,0.0130458889142559,4
-"All Assessments","all","BH",4,0.0130458889142559,7
-"All Assessments","all","AZ",4,0.0130458889142559,5
-"All Assessments","all","HN",4,0.0130458889142559,5
-"All Assessments","all","PW",4,0.0130458889142559,4
-"All Assessments","all","CV",3,0.00978441668569192,3
-"All Assessments","all","XK",3,0.00978441668569192,5
-"All Assessments","all","MQ",3,0.00978441668569192,3
-"All Assessments","all","IQ",3,0.00978441668569192,5
-"All Assessments","all","VI",3,0.00978441668569192,23
-"All Assessments","all","DO",2,0.00652294445712795,2
-"All Assessments","all","AS",2,0.00652294445712795,2
-"All Assessments","all","VU",2,0.00652294445712795,2
-"All Assessments","all","TO",2,0.00652294445712795,7
-"All Assessments","all","SB",2,0.00652294445712795,2
-"All Assessments","all","TJ",2,0.00652294445712795,3
-"All Assessments","all","FM",2,0.00652294445712795,2
-"All Assessments","all","GN",2,0.00652294445712795,3
-"All Assessments","all","FK",2,0.00652294445712795,2
-"All Assessments","all","LS",2,0.00652294445712795,2
-"All Assessments","all","GD",2,0.00652294445712795,2
-"All Assessments","all","AO",2,0.00652294445712795,2
-"All Assessments","all","KN",2,0.00652294445712795,2
-"All Assessments","all","HT",2,0.00652294445712795,2
-"All Assessments","all","CF",2,0.00652294445712795,3
-"All Assessments","all","SZ",1,0.00326147222856397,1
-"All Assessments","all","BZ",1,0.00326147222856397,1
-"All Assessments","all","SO",1,0.00326147222856397,2
-"All Assessments","all","MV",1,0.00326147222856397,2
-"All Assessments","all","CK",1,0.00326147222856397,1
-"All Assessments","all","KI",1,0.00326147222856397,1
-"All Assessments","all","ST",1,0.00326147222856397,1
-"All Assessments","all","GI",1,0.00326147222856397,3
-"All Assessments","all","YE",1,0.00326147222856397,1
-"All Assessments","all","SS",1,0.00326147222856397,2
-"All Assessments","all","DJ",1,0.00326147222856397,1
-"All Assessments","all","ER",1,0.00326147222856397,1
-"All Assessments","corresponding","US",6439,25.7900428565707,6838
-"All Assessments","corresponding","GB",3310,13.2574998998678,3483
-"All Assessments","corresponding","AU",2195,8.79160491849241,2325
-"All Assessments","corresponding","DE",1632,6.53662834942124,1748
-"All Assessments","corresponding","CA",1440,5.76761324948933,1483
-"All Assessments","corresponding","NL",1138,4.55801658188809,1189
-"All Assessments","corresponding","FR",929,3.72091160331638,996
-"All Assessments","corresponding","ES",762,3.05202867785477,785
-"All Assessments","corresponding","SE",752,3.01197580806665,799
-"All Assessments","corresponding","BR",729,2.91985420755397,781
-"All Assessments","corresponding","ZA",728,2.91584892057516,755
-"All Assessments","corresponding","CN",655,2.62346297112188,755
-"All Assessments","corresponding","CH",640,2.5633836664397,674
-"All Assessments","corresponding","IT",600,2.40317218728722,614
-"All Assessments","corresponding","NO",385,1.54203548684263,397
-"All Assessments","corresponding","IN",360,1.44190331237233,387
-"All Assessments","corresponding","BE",355,1.42187687747827,374
-"All Assessments","corresponding","NZ",347,1.38983458164778,358
-"All Assessments","corresponding","FI",329,1.31773941602916,345
-"All Assessments","corresponding","JP",328,1.31373412905035,343
-"All Assessments","corresponding","DK",325,1.30171826811391,336
-"All Assessments","corresponding","AT",260,1.04137461449113,286
-"All Assessments","corresponding","AR",235,0.941242440020827,239
-"All Assessments","corresponding","MX",233,0.933231866063203,242
-"All Assessments","corresponding","KE",228,0.913205431169143,244
-"All Assessments","corresponding","PT",211,0.845115552529339,244
-"All Assessments","corresponding","CL",183,0.732967517122602,188
-"All Assessments","corresponding","ID",151,0.604798333800617,151
-"All Assessments","corresponding","CZ",135,0.540713742139624,136
-"All Assessments","corresponding","SG",99,0.396523410902391,110
-"All Assessments","corresponding","CO",98,0.392518123923579,103
-"All Assessments","corresponding","PL",96,0.384507549965955,99
-"All Assessments","corresponding","MY",89,0.356470541114271,96
-"All Assessments","corresponding","IE",88,0.352465254135459,91
-"All Assessments","corresponding","IL",87,0.348459967156647,91
-"All Assessments","corresponding","RU",79,0.31641767132615,82
-"All Assessments","corresponding","GR",76,0.304401810389714,78
-"All Assessments","corresponding","TW",56,0.224296070813474,62
-"All Assessments","corresponding","KR",56,0.224296070813474,59
-"All Assessments","corresponding","NP",54,0.21628549685585,56
-"All Assessments","corresponding","HK",53,0.212280209877038,55
-"All Assessments","corresponding","ET",50,0.200264348940602,50
-"All Assessments","corresponding","TH",47,0.188248488004165,52
-"All Assessments","corresponding","HU",46,0.184243201025353,47
-"All Assessments","corresponding","PH",45,0.180237914046541,47
-"All Assessments","corresponding","GH",42,0.168222053110105,42
-"All Assessments","corresponding","TR",41,0.164216766131293,42
-"All Assessments","corresponding","EC",41,0.164216766131293,47
-"All Assessments","corresponding","PE",38,0.152200905194857,38
-"All Assessments","corresponding","CR",37,0.148195618216045,37
-"All Assessments","corresponding","EE",35,0.140185044258421,36
-"All Assessments","corresponding","TZ",34,0.136179757279609,34
-"All Assessments","corresponding","PA",32,0.128169183321985,34
-"All Assessments","corresponding","PR",32,0.128169183321985,32
-"All Assessments","corresponding","NG",32,0.128169183321985,32
-"All Assessments","corresponding","SA",32,0.128169183321985,32
-"All Assessments","corresponding","IR",31,0.124163896343173,33
-"All Assessments","corresponding","BD",30,0.120158609364361,33
-"All Assessments","corresponding","CM",29,0.116153322385549,30
-"All Assessments","corresponding","UG",26,0.104137461449113,26
-"All Assessments","corresponding","BJ",25,0.100132174470301,25
-"All Assessments","corresponding","EG",23,0.0921216005126767,23
-"All Assessments","corresponding","VN",23,0.0921216005126767,24
-"All Assessments","corresponding","PK",22,0.0881163135338647,25
-"All Assessments","corresponding","LK",20,0.0801057395762406,20
-"All Assessments","corresponding","ZW",19,0.0761004525974286,19
-"All Assessments","corresponding","UY",19,0.0761004525974286,20
-"All Assessments","corresponding","VE",16,0.0640845916609925,18
-"All Assessments","corresponding","LB",15,0.0600793046821805,15
-"All Assessments","corresponding","LT",15,0.0600793046821805,15
-"All Assessments","corresponding","SI",14,0.0560740177033684,14
-"All Assessments","corresponding","BW",14,0.0560740177033684,14
-"All Assessments","corresponding","IS",14,0.0560740177033684,14
-"All Assessments","corresponding","NC",14,0.0560740177033684,14
-"All Assessments","corresponding","UA",14,0.0560740177033684,16
-"All Assessments","corresponding","FJ",13,0.0520687307245564,32
-"All Assessments","corresponding","SK",12,0.0480634437457444,13
-"All Assessments","corresponding","RO",12,0.0480634437457444,14
-"All Assessments","corresponding","CY",11,0.0440581567669324,11
-"All Assessments","corresponding","MA",10,0.0400528697881203,10
-"All Assessments","corresponding","AE",10,0.0400528697881203,10
-"All Assessments","corresponding","PF",9,0.0360475828093083,9
-"All Assessments","corresponding","BG",9,0.0360475828093083,9
-"All Assessments","corresponding","LU",8,0.0320422958304963,8
-"All Assessments","corresponding","ML",8,0.0320422958304963,8
-"All Assessments","corresponding","BO",8,0.0320422958304963,10
-"All Assessments","corresponding","RS",8,0.0320422958304963,8
-"All Assessments","corresponding","HR",8,0.0320422958304963,9
-"All Assessments","corresponding","RW",8,0.0320422958304963,8
-"All Assessments","corresponding","JO",7,0.0280370088516842,7
-"All Assessments","corresponding","QA",7,0.0280370088516842,8
-"All Assessments","corresponding","BF",6,0.0240317218728722,6
-"All Assessments","corresponding","SN",6,0.0240317218728722,6
-"All Assessments","corresponding","CI",6,0.0240317218728722,6
-"All Assessments","corresponding","RE",6,0.0240317218728722,7
-"All Assessments","corresponding","JM",6,0.0240317218728722,6
-"All Assessments","corresponding","MZ",6,0.0240317218728722,6
-"All Assessments","corresponding","ZM",5,0.0200264348940602,5
-"All Assessments","corresponding","GP",5,0.0200264348940602,5
-"All Assessments","corresponding","GL",5,0.0200264348940602,5
-"All Assessments","corresponding","SJ",5,0.0200264348940602,5
-"All Assessments","corresponding","NA",5,0.0200264348940602,5
-"All Assessments","corresponding","KH",5,0.0200264348940602,5
-"All Assessments","corresponding","OM",4,0.0160211479152481,5
-"All Assessments","corresponding","TN",4,0.0160211479152481,4
-"All Assessments","corresponding","MU",4,0.0160211479152481,4
-"All Assessments","corresponding","JE",4,0.0160211479152481,4
-"All Assessments","corresponding","CG",4,0.0160211479152481,4
-"All Assessments","corresponding","NI",4,0.0160211479152481,4
-"All Assessments","corresponding","KZ",4,0.0160211479152481,4
-"All Assessments","corresponding","GE",4,0.0160211479152481,4
-"All Assessments","corresponding","MW",4,0.0160211479152481,4
-"All Assessments","corresponding","SD",3,0.0120158609364361,3
-"All Assessments","corresponding","TT",3,0.0120158609364361,3
-"All Assessments","corresponding","BB",3,0.0120158609364361,3
-"All Assessments","corresponding","CU",3,0.0120158609364361,3
-"All Assessments","corresponding","GU",3,0.0120158609364361,3
-"All Assessments","corresponding","LV",3,0.0120158609364361,3
-"All Assessments","corresponding","LA",3,0.0120158609364361,3
-"All Assessments","corresponding","PG",3,0.0120158609364361,3
-"All Assessments","corresponding","MO",3,0.0120158609364361,3
-"All Assessments","corresponding","SL",2,0.00801057395762406,2
-"All Assessments","corresponding","BH",2,0.00801057395762406,2
-"All Assessments","corresponding","AZ",2,0.00801057395762406,2
-"All Assessments","corresponding","GF",2,0.00801057395762406,2
-"All Assessments","corresponding","GY",2,0.00801057395762406,2
-"All Assessments","corresponding","GT",2,0.00801057395762406,2
-"All Assessments","corresponding","MT",2,0.00801057395762406,2
-"All Assessments","corresponding","SV",2,0.00801057395762406,3
-"All Assessments","corresponding","DZ",2,0.00801057395762406,2
-"All Assessments","corresponding","VI",2,0.00801057395762406,19
-"All Assessments","corresponding","LY",2,0.00801057395762406,2
-"All Assessments","corresponding","BN",2,0.00801057395762406,2
-"All Assessments","corresponding","SZ",1,0.00400528697881203,1
-"All Assessments","corresponding","BI",1,0.00400528697881203,1
-"All Assessments","corresponding","BM",1,0.00400528697881203,1
-"All Assessments","corresponding","BS",1,0.00400528697881203,1
-"All Assessments","corresponding","WS",1,0.00400528697881203,1
-"All Assessments","corresponding","SB",1,0.00400528697881203,1
-"All Assessments","corresponding","BY",1,0.00400528697881203,1
-"All Assessments","corresponding","PY",1,0.00400528697881203,1
-"All Assessments","corresponding","TG",1,0.00400528697881203,1
-"All Assessments","corresponding","MM",1,0.00400528697881203,1
-"All Assessments","corresponding","LS",1,0.00400528697881203,1
-"All Assessments","corresponding","NE",1,0.00400528697881203,1
-"All Assessments","corresponding","TO",1,0.00400528697881203,1
-"All Assessments","corresponding","CD",1,0.00400528697881203,1
-"All Assessments","corresponding","MQ",1,0.00400528697881203,1
-"All Assessments","corresponding","ST",1,0.00400528697881203,1
-"All Assessments","corresponding","PS",1,0.00400528697881203,1
-"All Assessments","corresponding","PW",1,0.00400528697881203,1
-"All Assessments","corresponding","BT",1,0.00400528697881203,1
-"All Assessments","corresponding","HN",1,0.00400528697881203,1
-"All Assessments","corresponding","AO",1,0.00400528697881203,1
-"All Assessments","corresponding","SC",1,0.00400528697881203,1
-"All Assessments","corresponding","KW",1,0.00400528697881203,1
-"All Assessments","corresponding","MC",1,0.00400528697881203,1
-"All Assessments","corresponding","DJ",1,0.00400528697881203,1
-"All Assessments","corresponding","MK",1,0.00400528697881203,1
-"All Assessments","corresponding","ER",1,0.00400528697881203,1
-"All Assessments","corresponding","MN",1,0.00400528697881203,1
+"All Assessments","all","US",11644,38.1095764875303,38325
+"All Assessments","all","GB",6511,21.3098121358906,19322
+"All Assessments","all","AU",4102,13.4254107481835,11647
+"All Assessments","all","DE",3617,11.8380572101852,10181
+"All Assessments","all","CA",3205,10.4896249263599,7359
+"All Assessments","all","NL",2538,8.30660469987563,5903
+"All Assessments","all","FR",2465,8.06768344570269,6240
+"All Assessments","all","SE",1850,6.05485370164299,4318
+"All Assessments","all","ES",1829,5.98612292989461,4517
+"All Assessments","all","CH",1633,5.34463572690973,3773
+"All Assessments","all","IT",1623,5.31190678798193,4148
+"All Assessments","all","ZA",1581,5.17444524448517,3651
+"All Assessments","all","BR",1525,4.99116318648949,5047
+"All Assessments","all","CN",1297,4.24494337893565,4146
+"All Assessments","all","NO",992,3.24671074163776,2104
+"All Assessments","all","DK",970,3.1747070759966,1941
+"All Assessments","all","BE",960,3.1419781370688,2406
+"All Assessments","all","NZ",884,2.89323820121752,1826
+"All Assessments","all","AT",823,2.69359167375794,2037
+"All Assessments","all","IN",820,2.6837729920796,1901
+"All Assessments","all","FI",795,2.6019506447601,1766
+"All Assessments","all","JP",769,2.51685540354782,1817
+"All Assessments","all","KE",729,2.38593964783662,1605
+"All Assessments","all","MX",623,2.03901289520194,1553
+"All Assessments","all","AR",609,1.99319238070302,1399
+"All Assessments","all","PT",569,1.86227662499182,1318
+"All Assessments","all","ID",513,1.67899456699614,1143
+"All Assessments","all","CL",481,1.57426196242718,1100
+"All Assessments","all","CZ",430,1.4073443738954,968
+"All Assessments","all","CO",348,1.13896707468744,756
+"All Assessments","all","PL",298,0.975322380048439,548
+"All Assessments","all","RU",286,0.936047653335079,529
+"All Assessments","all","IE",258,0.844406624337239,467
+"All Assessments","all","GR",252,0.824769260980559,533
+"All Assessments","all","MY",252,0.824769260980559,555
+"All Assessments","all","SG",251,0.821496367087779,466
+"All Assessments","all","PE",230,0.752765595339399,508
+"All Assessments","all","IL",220,0.720036656411599,429
+"All Assessments","all","PH",192,0.628395627413759,339
+"All Assessments","all","HU",181,0.592393794593179,400
+"All Assessments","all","TH",176,0.576029325129279,321
+"All Assessments","all","TZ",149,0.487661190024219,248
+"All Assessments","all","EE",148,0.484388296131439,302
+"All Assessments","all","KR",143,0.468023826667539,254
+"All Assessments","all","NP",136,0.445113569418079,246
+"All Assessments","all","ET",136,0.445113569418079,244
+"All Assessments","all","GH",136,0.445113569418079,253
+"All Assessments","all","EC",135,0.4418406755253,280
+"All Assessments","all","TW",134,0.43856778163252,295
+"All Assessments","all","TR",133,0.435294887739739,237
+"All Assessments","all","HK",128,0.41893041827584,206
+"All Assessments","all","CR",127,0.41565752438306,254
+"All Assessments","all","BD",114,0.37310990377692,191
+"All Assessments","all","NG",109,0.35674543431302,181
+"All Assessments","all","PA",107,0.35019964652746,222
+"All Assessments","all","RO",105,0.3436538587419,199
+"All Assessments","all","VN",102,0.33383517706356,176
+"All Assessments","all","UG",97,0.31747070759966,186
+"All Assessments","all","SA",96,0.31419781370688,170
+"All Assessments","all","PR",95,0.3109249198141,159
+"All Assessments","all","CM",93,0.30437913202854,215
+"All Assessments","all","LK",90,0.2945604503502,148
+"All Assessments","all","VE",85,0.2781959808863,179
+"All Assessments","all","SI",76,0.24873993585128,123
+"All Assessments","all","BO",71,0.23237546638738,142
+"All Assessments","all","IR",71,0.23237546638738,179
+"All Assessments","all","SK",71,0.23237546638738,122
+"All Assessments","all","FJ",70,0.2291025724946,142
+"All Assessments","all","UY",65,0.2127381030307,142
+"All Assessments","all","PK",61,0.19964652745958,118
+"All Assessments","all","LT",61,0.19964652745958,113
+"All Assessments","all","EG",58,0.18982784578124,99
+"All Assessments","all","BJ",54,0.17673627021012,137
+"All Assessments","all","ZW",54,0.17673627021012,92
+"All Assessments","all","HR",53,0.17346337631734,104
+"All Assessments","all","PF",52,0.17019048242456,74
+"All Assessments","all","NC",52,0.17019048242456,99
+"All Assessments","all","IS",52,0.17019048242456,93
+"All Assessments","all","MA",50,0.163644694639,85
+"All Assessments","all","LB",50,0.163644694639,80
+"All Assessments","all","SN",49,0.16037180074622,83
+"All Assessments","all","UA",48,0.15709890685344,77
+"All Assessments","all","BG",41,0.13418864960398,73
+"All Assessments","all","BW",40,0.1309157557112,77
+"All Assessments","all","CY",38,0.12436996792564,96
+"All Assessments","all","RE",38,0.12436996792564,55
+"All Assessments","all","AE",35,0.1145512862473,50
+"All Assessments","all","RS",34,0.11127839235452,53
+"All Assessments","all","BF",32,0.10473260456896,70
+"All Assessments","all","CI",31,0.10145971067618,41
+"All Assessments","all","LU",30,0.0981868167833999,49
+"All Assessments","all","LV",30,0.0981868167833999,39
+"All Assessments","all","KZ",30,0.0981868167833999,56
+"All Assessments","all","MG",29,0.0949139228906199,45
+"All Assessments","all","TN",28,0.0916410289978399,52
+"All Assessments","all","MZ",28,0.0916410289978399,46
+"All Assessments","all","NA",26,0.0850952412122799,48
+"All Assessments","all","RW",26,0.0850952412122799,58
+"All Assessments","all","CG",23,0.0752765595339399,47
+"All Assessments","all","CD",23,0.0752765595339399,42
+"All Assessments","all","GL",23,0.0752765595339399,40
+"All Assessments","all","JM",22,0.0720036656411599,55
+"All Assessments","all","JE",21,0.0687307717483799,31
+"All Assessments","all","ML",21,0.0687307717483799,41
+"All Assessments","all","GF",20,0.0654578778555999,37
+"All Assessments","all","LA",19,0.0621849839628199,30
+"All Assessments","all","MW",19,0.0621849839628199,31
+"All Assessments","all","GP",19,0.0621849839628199,27
+"All Assessments","all","TT",18,0.0589120900700399,24
+"All Assessments","all","KH",18,0.0589120900700399,36
+"All Assessments","all","MT",18,0.0589120900700399,32
+"All Assessments","all","CU",17,0.0556391961772599,31
+"All Assessments","all","JO",17,0.0556391961772599,28
+"All Assessments","all","MN",16,0.0523663022844799,30
+"All Assessments","all","MC",16,0.0523663022844799,25
+"All Assessments","all","NI",16,0.0523663022844799,28
+"All Assessments","all","QA",16,0.0523663022844799,31
+"All Assessments","all","SD",15,0.0490934083916999,19
+"All Assessments","all","MK",15,0.0490934083916999,25
+"All Assessments","all","DZ",14,0.0458205144989199,18
+"All Assessments","all","PG",13,0.04254762060614,25
+"All Assessments","all","KG",13,0.04254762060614,29
+"All Assessments","all","BB",13,0.04254762060614,20
+"All Assessments","all","BN",12,0.03927472671336,23
+"All Assessments","all","ZM",12,0.03927472671336,20
+"All Assessments","all","MU",11,0.03600183282058,17
+"All Assessments","all","GY",11,0.03600183282058,15
+"All Assessments","all","GA",11,0.03600183282058,23
+"All Assessments","all","SC",11,0.03600183282058,12
+"All Assessments","all","SL",11,0.03600183282058,15
+"All Assessments","all","NE",11,0.03600183282058,17
+"All Assessments","all","GT",11,0.03600183282058,22
+"All Assessments","all","GE",11,0.03600183282058,15
+"All Assessments","all","BY",10,0.0327289389278,20
+"All Assessments","all","KW",10,0.0327289389278,19
+"All Assessments","all","SJ",10,0.0327289389278,17
+"All Assessments","all","OM",9,0.02945604503502,17
+"All Assessments","all","BT",9,0.02945604503502,12
+"All Assessments","all","AL",9,0.02945604503502,11
+"All Assessments","all","UZ",9,0.02945604503502,12
+"All Assessments","all","GU",8,0.02618315114224,9
+"All Assessments","all","BM",7,0.02291025724946,14
+"All Assessments","all","BI",7,0.02291025724946,8
+"All Assessments","all","AM",7,0.02291025724946,9
+"All Assessments","all","BA",7,0.02291025724946,8
+"All Assessments","all","MR",6,0.01963736335668,7
+"All Assessments","all","BS",6,0.01963736335668,17
+"All Assessments","all","MO",6,0.01963736335668,12
+"All Assessments","all","PS",6,0.01963736335668,23
+"All Assessments","all","GW",5,0.0163644694639,6
+"All Assessments","all","TG",5,0.0163644694639,13
+"All Assessments","all","PY",5,0.0163644694639,5
+"All Assessments","all","SV",5,0.0163644694639,7
+"All Assessments","all","MM",5,0.0163644694639,11
+"All Assessments","all","WS",5,0.0163644694639,7
+"All Assessments","all","LY",5,0.0163644694639,5
+"All Assessments","all","ME",5,0.0163644694639,8
+"All Assessments","all","GM",5,0.0163644694639,5
+"All Assessments","all","FO",4,0.01309157557112,4
+"All Assessments","all","BH",4,0.01309157557112,7
+"All Assessments","all","AZ",4,0.01309157557112,5
+"All Assessments","all","HN",4,0.01309157557112,5
+"All Assessments","all","PW",4,0.01309157557112,4
+"All Assessments","all","CV",3,0.00981868167833999,3
+"All Assessments","all","XK",3,0.00981868167833999,5
+"All Assessments","all","MQ",3,0.00981868167833999,3
+"All Assessments","all","IQ",3,0.00981868167833999,5
+"All Assessments","all","VI",3,0.00981868167833999,23
+"All Assessments","all","DO",2,0.00654578778555999,2
+"All Assessments","all","AS",2,0.00654578778555999,2
+"All Assessments","all","VU",2,0.00654578778555999,2
+"All Assessments","all","TO",2,0.00654578778555999,7
+"All Assessments","all","SB",2,0.00654578778555999,2
+"All Assessments","all","TJ",2,0.00654578778555999,3
+"All Assessments","all","FM",2,0.00654578778555999,2
+"All Assessments","all","GN",2,0.00654578778555999,3
+"All Assessments","all","FK",2,0.00654578778555999,2
+"All Assessments","all","LS",2,0.00654578778555999,2
+"All Assessments","all","GD",2,0.00654578778555999,2
+"All Assessments","all","AO",2,0.00654578778555999,2
+"All Assessments","all","KN",2,0.00654578778555999,2
+"All Assessments","all","HT",2,0.00654578778555999,2
+"All Assessments","all","CF",2,0.00654578778555999,3
+"All Assessments","all","SZ",1,0.00327289389278,1
+"All Assessments","all","BZ",1,0.00327289389278,1
+"All Assessments","all","SO",1,0.00327289389278,2
+"All Assessments","all","MV",1,0.00327289389278,2
+"All Assessments","all","CK",1,0.00327289389278,1
+"All Assessments","all","KI",1,0.00327289389278,1
+"All Assessments","all","ST",1,0.00327289389278,1
+"All Assessments","all","GI",1,0.00327289389278,3
+"All Assessments","all","YE",1,0.00327289389278,1
+"All Assessments","all","SS",1,0.00327289389278,2
+"All Assessments","all","DJ",1,0.00327289389278,1
+"All Assessments","all","ER",1,0.00327289389278,1
+"All Assessments","corresponding","US",6434,25.862207572956,6833
+"All Assessments","corresponding","GB",3300,13.2647318916312,3473
+"All Assessments","corresponding","AU",2185,8.78286035854972,2315
+"All Assessments","corresponding","DE",1620,6.51177747407348,1728
+"All Assessments","corresponding","CA",1437,5.77618779644666,1480
+"All Assessments","corresponding","NL",1123,4.51402845887933,1174
+"All Assessments","corresponding","FR",924,3.71412492965672,991
+"All Assessments","corresponding","ES",760,3.0549079507999,783
+"All Assessments","corresponding","SE",746,2.99863333065359,791
+"All Assessments","corresponding","BR",729,2.93029986333307,781
+"All Assessments","corresponding","ZA",725,2.91422140043412,747
+"All Assessments","corresponding","CN",655,2.63284829970255,755
+"All Assessments","corresponding","CH",635,2.55245598520781,667
+"All Assessments","corresponding","IT",599,2.40774981911729,613
+"All Assessments","corresponding","NO",385,1.54755205402364,397
+"All Assessments","corresponding","IN",361,1.45108127662995,388
+"All Assessments","corresponding","BE",353,1.41892435083206,372
+"All Assessments","corresponding","NZ",344,1.38274780930943,355
+"All Assessments","corresponding","FI",327,1.31441434198891,343
+"All Assessments","corresponding","DK",323,1.29833587908996,334
+"All Assessments","corresponding","JP",319,1.28225741619101,333
+"All Assessments","corresponding","AT",258,1.03706085698207,284
+"All Assessments","corresponding","AR",235,0.944609695313128,239
+"All Assessments","corresponding","MX",233,0.936570463863655,242
+"All Assessments","corresponding","KE",228,0.916472385239971,244
+"All Assessments","corresponding","PT",209,0.840099686469973,242
+"All Assessments","corresponding","CL",183,0.735589677626819,188
+"All Assessments","corresponding","ID",151,0.606961974435244,151
+"All Assessments","corresponding","CZ",135,0.542648122839457,136
+"All Assessments","corresponding","SG",99,0.397941956748935,110
+"All Assessments","corresponding","CO",98,0.393922341024198,103
+"All Assessments","corresponding","PL",96,0.385883109574725,99
+"All Assessments","corresponding","MY",89,0.357745799501568,96
+"All Assessments","corresponding","IL",87,0.349706568052094,91
+"All Assessments","corresponding","IE",87,0.349706568052094,90
+"All Assessments","corresponding","RU",79,0.3175496422542,82
+"All Assessments","corresponding","GR",76,0.30549079507999,78
+"All Assessments","corresponding","TW",55,0.221078864860519,61
+"All Assessments","corresponding","KR",55,0.221078864860519,58
+"All Assessments","corresponding","NP",54,0.217059249135783,56
+"All Assessments","corresponding","HK",53,0.213039633411046,55
+"All Assessments","corresponding","ET",50,0.200980786236836,50
+"All Assessments","corresponding","TH",47,0.188921939062626,52
+"All Assessments","corresponding","HU",46,0.184902323337889,47
+"All Assessments","corresponding","PH",45,0.180882707613152,47
+"All Assessments","corresponding","GH",42,0.168823860438942,42
+"All Assessments","corresponding","TR",41,0.164804244714205,42
+"All Assessments","corresponding","EC",40,0.160784628989469,45
+"All Assessments","corresponding","PE",38,0.152745397539995,38
+"All Assessments","corresponding","CR",37,0.148725781815258,37
+"All Assessments","corresponding","EE",35,0.140686550365785,36
+"All Assessments","corresponding","TZ",34,0.136666934641048,34
+"All Assessments","corresponding","PA",32,0.128627703191575,34
+"All Assessments","corresponding","PR",32,0.128627703191575,32
+"All Assessments","corresponding","NG",32,0.128627703191575,32
+"All Assessments","corresponding","SA",32,0.128627703191575,32
+"All Assessments","corresponding","IR",31,0.124608087466838,33
+"All Assessments","corresponding","BD",30,0.120588471742101,33
+"All Assessments","corresponding","CM",29,0.116568856017365,30
+"All Assessments","corresponding","UG",26,0.104510008843155,26
+"All Assessments","corresponding","BJ",25,0.100490393118418,25
+"All Assessments","corresponding","VN",23,0.0924511616689444,24
+"All Assessments","corresponding","PK",22,0.0884315459442077,25
+"All Assessments","corresponding","EG",22,0.0884315459442077,22
+"All Assessments","corresponding","LK",20,0.0803923144947343,20
+"All Assessments","corresponding","ZW",19,0.0763726987699976,19
+"All Assessments","corresponding","UY",19,0.0763726987699976,20
+"All Assessments","corresponding","VE",16,0.0643138515957874,18
+"All Assessments","corresponding","LB",15,0.0602942358710507,15
+"All Assessments","corresponding","LT",15,0.0602942358710507,15
+"All Assessments","corresponding","SI",14,0.056274620146314,14
+"All Assessments","corresponding","BW",14,0.056274620146314,14
+"All Assessments","corresponding","IS",14,0.056274620146314,14
+"All Assessments","corresponding","NC",14,0.056274620146314,14
+"All Assessments","corresponding","UA",14,0.056274620146314,16
+"All Assessments","corresponding","FJ",13,0.0522550044215773,32
+"All Assessments","corresponding","SK",12,0.0482353886968406,13
+"All Assessments","corresponding","RO",12,0.0482353886968406,14
+"All Assessments","corresponding","CY",11,0.0442157729721039,11
+"All Assessments","corresponding","MA",10,0.0401961572473672,10
+"All Assessments","corresponding","AE",10,0.0401961572473672,10
+"All Assessments","corresponding","BG",9,0.0361765415226304,9
+"All Assessments","corresponding","LU",8,0.0321569257978937,8
+"All Assessments","corresponding","ML",8,0.0321569257978937,8
+"All Assessments","corresponding","BO",8,0.0321569257978937,10
+"All Assessments","corresponding","PF",8,0.0321569257978937,8
+"All Assessments","corresponding","RS",8,0.0321569257978937,8
+"All Assessments","corresponding","HR",8,0.0321569257978937,9
+"All Assessments","corresponding","RW",8,0.0321569257978937,8
+"All Assessments","corresponding","JO",7,0.028137310073157,7
+"All Assessments","corresponding","QA",7,0.028137310073157,8
+"All Assessments","corresponding","BF",6,0.0241176943484203,6
+"All Assessments","corresponding","SN",6,0.0241176943484203,6
+"All Assessments","corresponding","CI",6,0.0241176943484203,6
+"All Assessments","corresponding","RE",6,0.0241176943484203,7
+"All Assessments","corresponding","JM",6,0.0241176943484203,6
+"All Assessments","corresponding","MZ",6,0.0241176943484203,6
+"All Assessments","corresponding","ZM",5,0.0200980786236836,5
+"All Assessments","corresponding","GP",5,0.0200980786236836,5
+"All Assessments","corresponding","GL",5,0.0200980786236836,5
+"All Assessments","corresponding","SJ",5,0.0200980786236836,5
+"All Assessments","corresponding","NA",5,0.0200980786236836,5
+"All Assessments","corresponding","KH",5,0.0200980786236836,5
+"All Assessments","corresponding","OM",4,0.0160784628989469,5
+"All Assessments","corresponding","TN",4,0.0160784628989469,4
+"All Assessments","corresponding","MU",4,0.0160784628989469,4
+"All Assessments","corresponding","JE",4,0.0160784628989469,4
+"All Assessments","corresponding","CG",4,0.0160784628989469,4
+"All Assessments","corresponding","NI",4,0.0160784628989469,4
+"All Assessments","corresponding","KZ",4,0.0160784628989469,4
+"All Assessments","corresponding","GE",4,0.0160784628989469,4
+"All Assessments","corresponding","MW",4,0.0160784628989469,4
+"All Assessments","corresponding","SD",3,0.0120588471742101,3
+"All Assessments","corresponding","TT",3,0.0120588471742101,3
+"All Assessments","corresponding","BB",3,0.0120588471742101,3
+"All Assessments","corresponding","CU",3,0.0120588471742101,3
+"All Assessments","corresponding","GU",3,0.0120588471742101,3
+"All Assessments","corresponding","LV",3,0.0120588471742101,3
+"All Assessments","corresponding","LA",3,0.0120588471742101,3
+"All Assessments","corresponding","PG",3,0.0120588471742101,3
+"All Assessments","corresponding","MO",3,0.0120588471742101,3
+"All Assessments","corresponding","SL",2,0.00803923144947343,2
+"All Assessments","corresponding","BH",2,0.00803923144947343,2
+"All Assessments","corresponding","AZ",2,0.00803923144947343,2
+"All Assessments","corresponding","GF",2,0.00803923144947343,2
+"All Assessments","corresponding","GY",2,0.00803923144947343,2
+"All Assessments","corresponding","GT",2,0.00803923144947343,2
+"All Assessments","corresponding","MT",2,0.00803923144947343,2
+"All Assessments","corresponding","SV",2,0.00803923144947343,3
+"All Assessments","corresponding","DZ",2,0.00803923144947343,2
+"All Assessments","corresponding","VI",2,0.00803923144947343,19
+"All Assessments","corresponding","LY",2,0.00803923144947343,2
+"All Assessments","corresponding","BN",2,0.00803923144947343,2
+"All Assessments","corresponding","SZ",1,0.00401961572473671,1
+"All Assessments","corresponding","BI",1,0.00401961572473671,1
+"All Assessments","corresponding","BM",1,0.00401961572473671,1
+"All Assessments","corresponding","BS",1,0.00401961572473671,1
+"All Assessments","corresponding","WS",1,0.00401961572473671,1
+"All Assessments","corresponding","SB",1,0.00401961572473671,1
+"All Assessments","corresponding","BY",1,0.00401961572473671,1
+"All Assessments","corresponding","PY",1,0.00401961572473671,1
+"All Assessments","corresponding","TG",1,0.00401961572473671,1
+"All Assessments","corresponding","MM",1,0.00401961572473671,1
+"All Assessments","corresponding","LS",1,0.00401961572473671,1
+"All Assessments","corresponding","NE",1,0.00401961572473671,1
+"All Assessments","corresponding","TO",1,0.00401961572473671,1
+"All Assessments","corresponding","CD",1,0.00401961572473671,1
+"All Assessments","corresponding","MQ",1,0.00401961572473671,1
+"All Assessments","corresponding","ST",1,0.00401961572473671,1
+"All Assessments","corresponding","PS",1,0.00401961572473671,1
+"All Assessments","corresponding","PW",1,0.00401961572473671,1
+"All Assessments","corresponding","BT",1,0.00401961572473671,1
+"All Assessments","corresponding","HN",1,0.00401961572473671,1
+"All Assessments","corresponding","AO",1,0.00401961572473671,1
+"All Assessments","corresponding","SC",1,0.00401961572473671,1
+"All Assessments","corresponding","KW",1,0.00401961572473671,1
+"All Assessments","corresponding","DJ",1,0.00401961572473671,1
+"All Assessments","corresponding","MK",1,0.00401961572473671,1
+"All Assessments","corresponding","ER",1,0.00401961572473671,1
+"All Assessments","corresponding","MN",1,0.00401961572473671,1

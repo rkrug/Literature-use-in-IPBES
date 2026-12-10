@@ -35,6 +35,8 @@ All metrics are calculated from one snapshot of the data, taken on
 - the IPBES Linked Open Data (`r snapshot$lod$repository`, commit
   `r substr(snapshot$lod$commit, 1, 7)`): `r paste(snapshot$lod$files, collapse = ", ")`.
 
+`r excluded_text(targets::tar_read(groups))`
+
 ```{r}
 #| results: asis
 cat(strsplit(metric_doc("data_overview"), "\n")[[1]][-1], sep = "\n")
